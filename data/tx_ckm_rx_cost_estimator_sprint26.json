@@ -1,0 +1,150 @@
+{
+  "meta": {
+    "sprint": "Sprint 26",
+    "version": "v2.6",
+    "title": "LoneStar CareMap — 2026 Texas Uninsured CKM Medication Cost Estimator Dataset",
+    "last_verified": "2026-12-25",
+    "privacy": "Zero-PII client-side estimator; no user selections are transmitted or stored remotely.",
+    "disclaimer": "Educational cost-navigation estimates based on 2026 published cash/generic lists, manufacturer insulin caps, and Patient Assistance Programs (PAPs). Final out-of-pocket costs depend on prescription strength, pharmacy participation, and clinical eligibility."
+  },
+  "medication_classes": [
+    {
+      "id": "insulin",
+      "name": "Insulin (Basal & Mealtime — Type 1 / Type 2 Diabetes)",
+      "name_es": "Insulina (Basal y de Comidas — Diabetes Tipo 1 / Tipo 2)",
+      "examples": "Lilly insulins, NovoLog, Novolin N/R/70-30, Tresiba, Lantus, Toujeo",
+      "cash_30d": 35.0,
+      "cash_90d": 105.0,
+      "pap_30d": 0.0,
+      "pap_90d": 0.0,
+      "pap_fpl_max": 400,
+      "pricing_basis": "$35/mo uninsured cap across Lilly, NovoCare MyInsulinRx (per 35 mL, up to 3 vials or 2 pen packs), and Sanofi (any combination of Sanofi insulins); $0/mo free 12-month supply via NovoCare PAP for eligible uninsured patients <=400% FPL.",
+      "pricing_basis_es": "Tope de $35/mes sin seguro con Lilly, NovoCare MyInsulinRx (por 35 mL, hasta 3 frascos o 2 cajas de plumas) y Sanofi; $0/mes gratis por 12 meses con NovoCare PAP para pacientes sin seguro <=400% FPL.",
+      "url": "https://insulins.lilly.com/lilly-insulin-value-program",
+      "secondary_urls": [
+        {
+          "label": "NovoCare MyInsulinRx ($35/mo)",
+          "url": "https://www.novocare.com/diabetes/help-with-costs/help-with-insulin-costs/myinsulinrx.html"
+        },
+        {
+          "label": "NovoCare PAP ($0 <=400% FPL, 1-866-310-7549)",
+          "url": "https://www.novocare.com/diabetes/help-with-costs/pap.html"
+        },
+        {
+          "label": "Sanofi Insulin Savings ($35/30d, 1-833-950-1304)",
+          "url": "https://www.lantus.com/sign-up-for-savings"
+        }
+      ],
+      "alert": "",
+      "alert_es": ""
+    },
+    {
+      "id": "metformin",
+      "name": "Metformin (First-Line Type 2 Diabetes)",
+      "name_es": "Metformina (Primera Linea para Diabetes Tipo 2)",
+      "examples": "Metformin IR 500/850/1000 mg, Metformin ER 500 mg (ER 750 mg is $9/30d)",
+      "cash_30d": 4.0,
+      "cash_90d": 10.0,
+      "pap_30d": 4.0,
+      "pap_90d": 10.0,
+      "pap_fpl_max": 200,
+      "pricing_basis": "Walmart $4 / 30-day ($10 / 90-day) retail cash generic list; often $0-$4/mo via HRSA 340B FQHC or free charity pharmacies.",
+      "pricing_basis_es": "Lista generica de Walmart: $4 / 30 dias ($10 / 90 dias) en efectivo; frecuentemente $0-$4/mes en farmacias FQHC 340B o gratuitas.",
+      "url": "https://www.walmart.com/cp/4-prescriptions/1078664",
+      "secondary_urls": [
+        {
+          "label": "GoodRx Walmart $4 List Breakdown",
+          "url": "https://www.goodrx.com/drugs/savings/the-walmart-4-generic-prescriptions-list"
+        },
+        {
+          "label": "HRSA 340B Drug Pricing Program",
+          "url": "https://www.hrsa.gov/opa"
+        }
+      ],
+      "alert": "",
+      "alert_es": ""
+    },
+    {
+      "id": "acei_arb",
+      "name": "Blood Pressure ACEi / ARB (Hypertension & Kidney Protection)",
+      "name_es": "Presion Arterial IECA / ARA-II (Hipertension y Proteccion Renal)",
+      "examples": "Lisinopril (2.5-30 mg), Lisinopril/HCTZ, Losartan/HCTZ, Ramipril ($4/30d); standalone Losartan ($15/30d, $38/90d)",
+      "cash_30d": 4.0,
+      "cash_90d": 10.0,
+      "pap_30d": 4.0,
+      "pap_90d": 10.0,
+      "pap_fpl_max": 200,
+      "pricing_basis": "Walmart $4 / 30-day ($10 / 90-day) for Lisinopril, Lisinopril/HCTZ, Losartan/HCTZ, and Ramipril (standalone Losartan 25/50/100 mg is $15/30d or $38/90d); ask FQHC 340B pharmacy for sliding-fee discounts.",
+      "pricing_basis_es": "Walmart $4 / 30 dias ($10 / 90 dias) para Lisinopril, Lisinopril/HCTZ, Losartan/HCTZ y Ramipril (Losartan solo: $15/30d o $38/90d); consulta precios 340B en tu FQHC.",
+      "url": "https://www.walmart.com/cp/4-prescriptions/1078664",
+      "secondary_urls": [
+        {
+          "label": "GoodRx Walmart $4 List Breakdown",
+          "url": "https://www.goodrx.com/drugs/savings/the-walmart-4-generic-prescriptions-list"
+        },
+        {
+          "label": "HRSA 340B Drug Pricing Program",
+          "url": "https://www.hrsa.gov/opa"
+        }
+      ],
+      "alert": "",
+      "alert_es": ""
+    },
+    {
+      "id": "statin",
+      "name": "Cholesterol Statin (ASCVD & Stroke Prevention)",
+      "name_es": "Estatina para Colesterol (Prevencion Cardiovascular)",
+      "examples": "Simvastatin 10/20/40 mg ($9/30d, $24/90d) or Atorvastatin 10/20/40 mg ($15/30d, $38/90d)",
+      "cash_30d": 9.0,
+      "cash_90d": 24.0,
+      "pap_30d": 9.0,
+      "pap_90d": 24.0,
+      "pap_fpl_max": 200,
+      "pricing_basis": "Walmart retail cash: Simvastatin $9 / 30-day ($24 / 90-day) or Atorvastatin $15 / 30-day ($38 / 90-day); frequently lower via HRSA 340B FQHC pharmacies.",
+      "pricing_basis_es": "Efectivo en Walmart: Simvastatina $9 / 30 dias ($24 / 90 dias) o Atorvastatina $15 / 30 dias ($38 / 90 dias); frecuentemente menor en farmacias FQHC 340B.",
+      "url": "https://www.walmart.com/cp/4-prescriptions/1078664",
+      "secondary_urls": [
+        {
+          "label": "GoodRx Walmart $4/$9/$15 Breakdown",
+          "url": "https://www.goodrx.com/drugs/savings/the-walmart-4-generic-prescriptions-list"
+        },
+        {
+          "label": "HRSA 340B Drug Pricing Program",
+          "url": "https://www.hrsa.gov/opa"
+        }
+      ],
+      "alert": "",
+      "alert_es": ""
+    },
+    {
+      "id": "sglt2i",
+      "name": "SGLT2 Inhibitor (Cardiorenal & CKM Stage 2-4 Protection)",
+      "name_es": "Inhibidor SGLT2 (Proteccion Cardiorrenal y CKM Etapa 2-4)",
+      "examples": "Jardiance (empagliflozin) via Boehringer Cares PAP; note May 1, 2026 AZ&Me Farxiga closure",
+      "cash_30d": null,
+      "cash_90d": null,
+      "pap_30d": 0.0,
+      "pap_90d": 0.0,
+      "pap_fpl_max": 300,
+      "pricing_basis": "$0 free 90-day supply of Jardiance (empagliflozin) for eligible uninsured U.S. patients via Boehringer Cares PAP (re-apply every 12 months; EN/ES forms; 1-800-556-8317). Without PAP, ask an FQHC 340B pharmacy for discounted pricing.",
+      "pricing_basis_es": "$0 suministro gratuito de 90 dias de Jardiance (empagliflozina) para pacientes sin seguro elegibles via Boehringer Cares PAP (renovar cada 12 meses; formularios EN/ES; 1-800-556-8317). Sin PAP, consulta precios 340B en un FQHC.",
+      "url": "https://www.boehringer-ingelheim.com/us/about-us/sustainable-development/our-commitment/boehringer-cares-patient-assistance-portal",
+      "secondary_urls": [
+        {
+          "label": "RxAssist BI Cares PAP Summary",
+          "url": "https://www.rxassist.org/programs/14/bi-cares-patient-assistance-program"
+        },
+        {
+          "label": "AZ&Me Eligibility Notice (May 2026 Farxiga Update)",
+          "url": "https://www.azandmeapp.com/"
+        },
+        {
+          "label": "HRSA 340B Drug Pricing Program",
+          "url": "https://www.hrsa.gov/opa"
+        }
+      ],
+      "alert": "2026 Clinical Alert: Effective May 1, 2026, AstraZeneca AZ&Me no longer accepts new enrollments for Farxiga or Xigduo XR. Ask your FQHC clinician about Jardiance via Boehringer Cares PAP ($0) or 340B pharmacy pricing.",
+      "alert_es": "Alerta Clinica 2026: Desde el 1 de mayo de 2026, AstraZeneca AZ&Me ya no acepta nuevos pacientes para Farxiga o Xigduo XR. Pregunta a tu medico FQHC por Jardiance via Boehringer Cares PAP ($0) o farmacia 340B."
+    }
+  ]
+}

@@ -1,0 +1,59 @@
+{
+  "dataset_id": "texas_rural_cancer_screening_bccs_cprit_sprint104",
+  "sprint": 104,
+  "release_candidate": "v12.0-rc4",
+  "generated_date": "2026-12-26",
+  "title": "Texas Rural Cancer Screening, Free Mammography & Colorectal Safety-Net Layer (BCCS, MBCC & CPRIT)",
+  "programs": [
+    {
+      "program_id": "tx_hhsc_bccs",
+      "name": "Texas HHSC Breast and Cervical Cancer Services (BCCS)",
+      "scope": "Free breast and cervical cancer screening and diagnostic services for uninsured and underinsured Texas women",
+      "eligibility": {
+        "age_requirement": "18 years and older",
+        "income_limit": "Gross household income at or below 200% Federal Poverty Level (FPL)",
+        "monthly_income_benchmark_2026": "$2,660/month for a family of 1 (effective March 1, 2026)",
+        "residency_requirement": "Texas resident (no minimum length of residency required)",
+        "deductions": {
+          "dependent_care_under_age_2": "$200/month",
+          "dependent_care_ages_2_to_17_or_disabled_adult_18_plus": "$175/month"
+        },
+        "application_form": "Form 1065"
+      },
+      "source_urls": [
+        "https://www.healthytexaswomen.org/healthcare-programs/breast-cervical-cancer-services/bccs-who-can-apply",
+        "https://fhb.hhs.texas.gov/handbooks/breast-cervical-cancer-services-policy-manual/3200-client-eligibility"
+      ]
+    },
+    {
+      "program_id": "tx_hhsc_mbcc",
+      "name": "Medicaid for Breast and Cervical Cancer (MBCC)",
+      "scope": "Full cancer treatment coverage for eligible uninsured Texas women diagnosed with breast or cervical cancer",
+      "eligibility": {
+        "age_requirement": "18 to 64 years",
+        "income_limit": "At or below 200% FPL",
+        "citizenship_status": "U.S. citizen or eligible immigrant",
+        "insurance_status": "Uninsured"
+      },
+      "source_urls": [
+        "https://www.healthytexaswomen.org/healthcare-programs/breast-cervical-cancer-services/bccs-who-can-apply"
+      ]
+    },
+    {
+      "program_id": "tx_cprit_prevention",
+      "name": "Cancer Prevention and Research Institute of Texas (CPRIT) — Cancer Screening and Early Detection",
+      "scope": "State-funded grants supporting evidence-based cancer screening (including mammography and colorectal screening), diagnostic testing, and required navigation into cancer treatment for disproportionately affected rural and underserved Texas counties",
+      "funding_metrics": {
+        "authorized_general_obligation_bonds": "$6,000,000,000",
+        "total_awarded_to_date": "$4,299,265,971",
+        "grantee_institutions_count": 170,
+        "active_rfa_reference": "RFA P-27.2-CSD (Cancer Screening and Early Detection, FY 2027)"
+      },
+      "source_urls": [
+        "https://cprit.texas.gov/grants-funded",
+        "https://cprit.texas.gov/funding-opportunities",
+        "https://www.cprit.texas.gov/media/2b4pyxxg/rfa-p-272_csd_updated-09152026.pdf"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,89 @@
+{
+  "dataset_id": "tx_msaw_farmworker_health_sprint40",
+  "sprint": "Sprint 40 (v4.6 \u2014 Phase 11)",
+  "title": "Texas Migrant & Seasonal Agricultural Worker (MSAW) Health Access & Occupational Safety Layer",
+  "last_verified": "2026-12-26",
+  "scope": "Verified Texas Migrant Health Centers, cross-border mobile patient case management networks, agricultural pesticide poisoning emergency lines, and OSHA heat-illness prevention resources.",
+  "records": [
+    {
+      "id": "ncfh-buda-call-for-health",
+      "name": "National Center for Farmworker Health (NCFH) & Call for Health",
+      "category": "Statewide MSAW Navigation & Health Education",
+      "region": "Statewide (HQ: Buda, TX)",
+      "phone": "Main: (512) 312-2700 | Toll-Free: 1-800-531-5120 | Call for Health: 1-800-377-9968",
+      "address": "1645 Main Street, Suite D, PMD 26, Buda, TX 78610",
+      "url": "https://www.ncfh.org/",
+      "bilingual": true,
+      "services": "Farmworker healthcare access navigation, bilingual health education, outreach network training, and MSAW clinic referrals since 1975 (info@ncfh.org)."
+    },
+    {
+      "id": "mcn-austin-health-network",
+      "name": "Migrant Clinicians Network (MCN) \u2014 Health Network & Ventanilla de Salud",
+      "category": "Mobile Patient Care Continuity & Case Management",
+      "region": "Statewide & Cross-Border (HQ: Austin, TX)",
+      "phone": "Health Network: 1-800-825-8205 | Main: (512) 327-2017 | VdS Austin: (512) 478-2866 ext. 117 (WhatsApp: 737-329-1644)",
+      "address": "5202 East Ben White Blvd., Suite 150, Austin, TX 78741",
+      "url": "https://www.migrantclinician.org/about/staff",
+      "secondary_url": "https://www.migrantclinician.org/vds-austin",
+      "bilingual": true,
+      "services": "Free bilingual virtual case management and medical record transfer for mobile/migratory patients with diabetes, hypertension, prenatal care, or TB across Texas and U.S./Mexico clinics (hn@migrantclinician.org)."
+    },
+    {
+      "id": "chdi-uvalde-winter-garden",
+      "name": "Community Health Development, Inc. (CHDI) \u2014 Uvalde & Winter Garden",
+      "category": "Rural & Migrant Community Health Center (FQHC)",
+      "region": "South Texas / Winter Garden (Uvalde, Leakey, Camp Wood)",
+      "phone": "Clinic & After-Hours Nurse: (830) 278-7105 | Dental/BH: (830) 278-3765 | Admin: (830) 278-5604",
+      "address": "200 S. Evans St. & 1800 Garner Field Rd., Uvalde, TX 78801",
+      "url": "https://chdi4health.org/contact-us/",
+      "secondary_url": "https://chdi4health.org/garner-field-road/",
+      "bilingual": true,
+      "services": "Bilingual family medicine, chronic disease care, dental, behavioral health, and after-hours nurse triage serving agricultural communities in Uvalde, Leakey, and Camp Wood (Mon-Sat hours)."
+    },
+    {
+      "id": "ncv-rgv-migrant-health",
+      "name": "Nuestra Clinica del Valle (NCV) \u2014 Rio Grande Valley (11 Clinics)",
+      "category": "Border & Migrant Community Health Center (FQHC)",
+      "region": "South Texas / RGV (Hidalgo & Starr Counties)",
+      "phone": "(956) 787-0787 (Mon-Fri 8:00 AM-5:00 PM)",
+      "address": "801 W. 1st St., San Juan, TX 78589 (11 clinics across Hidalgo & Starr Counties)",
+      "url": "https://www.nuestraclinicadelvalle.org/about",
+      "bilingual": true,
+      "services": "Comprehensive sliding-fee family & internal medicine, OB/GYN, dental, behavioral health, and pharmacy serving insured and uninsured Valley farmworker families since 1971."
+    },
+    {
+      "id": "tx-poison-center-pesticide",
+      "name": "Texas Poison Center Network (TPCN) \u2014 24/7 Pesticide Emergency Line",
+      "category": "24/7 Acute Pesticide & Chemical Exposure Triage",
+      "region": "Statewide Texas (24/7 Free & Confidential)",
+      "phone": "1-800-222-1222 (24/7 Emergency Toxicology Line)",
+      "address": "Statewide 6-Center Texas Toxicology Network",
+      "url": "https://poisoncontrol.org/toxic-topics/pesticides-and-child-safety/",
+      "bilingual": true,
+      "services": "Immediate 24/7 clinical guidance for agricultural pesticide drift, skin/eye splash, inhalation, or chemical poisoning\u2014call immediately after emergency washing/decontamination."
+    },
+    {
+      "id": "tx-dshs-aopp-pest",
+      "name": "Texas DSHS Acute Occupational Pesticide Poisoning (AOPP / PEST)",
+      "category": "Occupational Pesticide Surveillance & Worker Safety",
+      "region": "Statewide Texas (Texas DSHS)",
+      "phone": "1-800-588-1248 (Fax: 512-776-7222)",
+      "address": "P.O. Box 149347, MC-1964, Austin, TX 78714-9347",
+      "url": "https://www.dshs.texas.gov/environmental-surveillance-toxicology/occupational-health/acute-occupational-pesticide-poisoning",
+      "bilingual": true,
+      "services": "Confidential investigation and reporting of work-related pesticide poisonings under 25 TAC Chapter 99, plus bilingual agricultural worker and clinician prevention guidance."
+    },
+    {
+      "id": "osha-heat-npic-safety",
+      "name": "OSHA Heat Illness Prevention ('Water. Rest. Shade.') & NPIC",
+      "category": "Outdoor Heat-Stroke & Pesticide Label Safety",
+      "region": "Statewide Outdoor Agricultural Workforce",
+      "phone": "NPIC Pesticide Specialists: 1-800-858-7378 (npic@ace.orst.edu)",
+      "address": "Federal OSHA & National Pesticide Information Center",
+      "url": "https://www.osha.gov/heat-exposure/water-rest-shade",
+      "secondary_url": "https://npic.orst.edu/faq/qfaq.html",
+      "bilingual": true,
+      "services": "Outdoor heat-illness prevention standards (cool potable water, electrolyte fluids for shifts >2 hrs, hourly shaded/AC rest breaks) paired with toll-free pesticide label & safety specialists."
+    }
+  ]
+}

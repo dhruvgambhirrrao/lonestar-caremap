@@ -1,0 +1,102 @@
+{
+  "metadata": {
+    "sprint": 60,
+    "version": "v8.3",
+    "title": "Permian Basin Frontier & Trans-Pecos Rural Expansion",
+    "status": "Commit-Ready Staged JSON",
+    "new_clinics_count": 6,
+    "new_counties": [
+      "Andrews County",
+      "Winkler County",
+      "Crane County",
+      "Upton County",
+      "Reagan County"
+    ]
+  },
+  "clinics": [
+    {
+      "name": "Andrews Family Medicine Rural Health Clinic (Permian Regional)",
+      "county": "Andrews County",
+      "region": "Permian Basin & Concho Valley",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "700 Hospital Dr., Andrews, TX 79714",
+      "phone": "(432) 524-4200",
+      "hours": "Mon–Fri 8:00 AM–5:00 PM",
+      "eligibility": "Hospital-district Rural Health Clinic with Sliding Fee Application, Texas Health Steps, Medicaid & Medicare",
+      "services": ["Primary Care", "OB/GYN", "Pediatrics", "Immunizations", "Chronic Disease Management"],
+      "lat": 32.3187,
+      "lng": -102.5457,
+      "url": "https://www.permianregional.com/andrews-family-medicine-rural-health-clinic"
+    },
+    {
+      "name": "Winkler County Rural Health Clinic (WCMH)",
+      "county": "Winkler County",
+      "region": "Permian Basin & Concho Valley",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "828 Myer Ln., Kermit, TX 79745",
+      "phone": "(432) 586-2040",
+      "hours": "Mon–Thu 7:30 AM–6:00 PM; Fri 7:30 AM–5:00 PM (Walk-ins & same-day appts)",
+      "eligibility": "Critical Access Hospital RHC; Texas Vaccines for Children (free), Medicaid, Medicare & self-pay; Se Habla Español",
+      "services": ["Primary Care", "Pediatrics", "Immunizations", "Walk-In Care", "Chronic Care"],
+      "lat": 31.8576,
+      "lng": -103.0929,
+      "url": "https://www.wcmh.net/getpage.php?name=Winkler_County_Rural_Health_Clinic"
+    },
+    {
+      "name": "Crane County Rural Health Clinic (Crane Memorial)",
+      "county": "Crane County",
+      "region": "Permian Basin & Concho Valley",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "1301 S. Alford St., Crane, TX 79731",
+      "phone": "(432) 558-3758",
+      "hours": "Mon–Fri 8:00 AM–12:00 PM, 1:00 PM–5:00 PM",
+      "eligibility": "Hospital-district Rural Health Clinic; Medicaid, Medicare & uninsured self-pay accepted",
+      "services": ["Primary Care", "Family Medicine", "Preventive Care", "Chronic Care"],
+      "lat": 31.3974,
+      "lng": -102.3501,
+      "url": "https://www.mchodessa.com/locations/crane-county-rural-health-clinic/"
+    },
+    {
+      "name": "Rankin County Hospital District — Rural Health Clinic",
+      "county": "Upton County",
+      "region": "Permian Basin & Concho Valley",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "1611 Spur 576, Rankin, TX 79778",
+      "phone": "(432) 693-1200",
+      "hours": "Mon–Fri 8:00 AM–12:00 PM, 1:00 PM–5:00 PM",
+      "eligibility": "County hospital-district Rural Health Clinic; Medicaid, Medicare & rural self-pay",
+      "services": ["Primary Care", "Family Medicine", "Preventive Care"],
+      "lat": 31.2215,
+      "lng": -101.9421,
+      "url": "https://rankinhealth.org/hours/"
+    },
+    {
+      "name": "Hickman Rural Health Clinic (Reagan Hospital District)",
+      "county": "Reagan County",
+      "region": "Permian Basin & Concho Valley",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "1300 N. Main Ave., Big Lake, TX 76932",
+      "phone": "(325) 884-3743",
+      "hours": "Mon–Thu 8:00 AM–7:00 PM; Fri 8:00 AM–5:00 PM (Open during lunch)",
+      "eligibility": "Medicare-certified Hospital District RHC with evening hours Mon–Thu; Medicaid, Medicare & self-pay",
+      "services": ["Primary Care", "Family Medicine", "After-Hours Acute Care", "Preventive Care"],
+      "lat": 31.1924,
+      "lng": -101.4601,
+      "url": "https://www.reaganhealth.com/getpage.php?name=Hickman_Rural_Health_Clinic"
+    },
+    {
+      "name": "Pecos County Memorial Hospital — Family Care Center Walk-In Clinic RHC",
+      "county": "Pecos County",
+      "region": "West Texas",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "511 N. Main St., Fort Stockton, TX 79735",
+      "phone": "(432) 336-2004",
+      "hours": "Daily 7:00 AM–7:00 PM",
+      "eligibility": "NHSC/CMS-certified Rural Health Clinic with 12-hour daily walk-in access; sliding-fee & Medicaid/Medicare",
+      "services": ["Primary Care", "Pediatrics", "Walk-In Urgent Care", "Chronic Care"],
+      "lat": 30.894,
+      "lng": -102.8793,
+      "url": "https://connector.hrsa.gov/connector/site-profile/DFC63BA5-5308-42AD-911B-411B70D9243E"
+    }
+  ]
+}

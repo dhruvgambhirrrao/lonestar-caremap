@@ -1,0 +1,349 @@
+{
+  "sprint": "Sprint 15 (v1.1)",
+  "region": "Central Texas & San Antonio (I-35 Corridor)",
+  "counties_added": [
+    "Bexar County",
+    "Travis County",
+    "Williamson County",
+    "Bell County",
+    "McLennan County"
+  ],
+  "verified_date": "2026-12-25",
+  "clinics": [
+    {
+      "name": "CentroMed — South Park Medical Clinic",
+      "type": "FQHC",
+      "region": "Central Texas",
+      "county": "Bexar County",
+      "city": "San Antonio",
+      "address": "6315 S Zarzamora St., San Antonio, TX 78211",
+      "phone": "(210) 922-7000",
+      "altPhone": "South Park Pharmacy (918 Wagner Ave.): (210) 977-1970",
+      "hours": "Mon–Thu 8:00 AM–7:00 PM, Fri 8:00 AM–5:00 PM, Sat 9:00 AM–1:00 PM",
+      "saturday": true,
+      "slidingFee": "FQHC sliding-fee scale based on household income & family size; accepts uninsured patients.",
+      "services": [
+        "Primary Care",
+        "Extended Weeknight & Saturday Hours",
+        "340B Pharmacy Nearby",
+        "Bilingual EN/ES"
+      ],
+      "notes": "Major South San Antonio FQHC hub with extended evening hours and Saturday morning clinic.",
+      "url": "https://centromedsa.com/all-locations/"
+    },
+    {
+      "name": "CentroMed — Southside Medical Clinic",
+      "type": "FQHC",
+      "region": "Central Texas",
+      "county": "Bexar County",
+      "city": "San Antonio",
+      "address": "3750 Commercial Ave., San Antonio, TX 78221",
+      "phone": "(210) 922-7000",
+      "hours": "Mon–Fri 8:00 AM–7:00 PM",
+      "saturday": false,
+      "slidingFee": "FQHC sliding-fee discount program for uninsured and underinsured Bexar County residents.",
+      "services": [
+        "Primary Care",
+        "Extended Hours (until 7 PM)",
+        "Preventive & Chronic Care",
+        "Bilingual EN/ES"
+      ],
+      "notes": "Weekday extended-hours FQHC serving Southside San Antonio working families.",
+      "url": "https://centromedsa.com/locations/"
+    },
+    {
+      "name": "CentroMed — Berto Guerra Jr. Clinic",
+      "type": "FQHC",
+      "region": "Central Texas",
+      "county": "Bexar County",
+      "city": "San Antonio",
+      "address": "5439 Ray Ellison Blvd., San Antonio, TX 78242",
+      "phone": "(210) 922-7000",
+      "hours": "Mon–Fri 8:00 AM–5:00 PM",
+      "saturday": false,
+      "slidingFee": "FQHC sliding-fee primary care for uninsured patients regardless of ability to pay.",
+      "services": [
+        "Primary Care",
+        "Family Medicine",
+        "Chronic Disease Management",
+        "Bilingual EN/ES"
+      ],
+      "notes": "Southwest San Antonio safety-net primary care clinic.",
+      "url": "https://centromedsa.com/locations/"
+    },
+    {
+      "name": "CentroMed — Sarah E. Davidson Clinic (Haven for Hope)",
+      "type": "FQHC",
+      "region": "Central Texas",
+      "county": "Bexar County",
+      "city": "San Antonio",
+      "address": "1 Haven for Hope Way, Bldg. 1, Ste. 300, San Antonio, TX 78207",
+      "phone": "(210) 223-2330",
+      "hours": "Mon–Fri 8:00 AM–5:00 PM",
+      "saturday": false,
+      "slidingFee": "FQHC sliding-fee & Health Care for the Homeless safety-net clinic; no patient turned away.",
+      "services": [
+        "Primary Care",
+        "Unhoused & Uninsured Care",
+        "Behavioral Health Integration",
+        "Bilingual EN/ES"
+      ],
+      "notes": "Co-located at Haven for Hope campus serving uninsured and unhoused Bexar County residents.",
+      "url": "https://centromedsa.com/all-locations/"
+    },
+    {
+      "name": "CommuniCare Health Centers — West Campus",
+      "type": "FQHC",
+      "region": "Central Texas",
+      "county": "Bexar County",
+      "city": "San Antonio",
+      "address": "1102 Barclay St., San Antonio, TX 78207",
+      "phone": "(210) 233-7000",
+      "hours": "Mon–Fri 8:00 AM–7:00 PM",
+      "saturday": false,
+      "slidingFee": "FQHC sliding-fee scale based on Federal Poverty Guidelines; accepts uninsured patients.",
+      "services": [
+        "Primary Care",
+        "Pediatrics",
+        "Women's Health",
+        "Extended Hours (until 7 PM)",
+        "Bilingual EN/ES"
+      ],
+      "notes": "Westside San Antonio CommuniCare flagship with weeknight access until 7 PM.",
+      "url": "https://communicaresa.org/locations/san-antonio-locations/west-campus/"
+    },
+    {
+      "name": "CommuniCare Health Centers — East Campus",
+      "type": "FQHC",
+      "region": "Central Texas",
+      "county": "Bexar County",
+      "city": "San Antonio",
+      "address": "3066 E Commerce St., San Antonio, TX 78220",
+      "phone": "(210) 233-7000",
+      "hours": "Mon–Fri 8:00 AM–7:00 PM",
+      "saturday": false,
+      "slidingFee": "FQHC sliding-fee discount program for uninsured and low-income Bexar County residents.",
+      "services": [
+        "Primary Care",
+        "Extended Hours (until 7 PM)",
+        "Chronic Care",
+        "Bilingual EN/ES"
+      ],
+      "notes": "Eastside San Antonio FQHC expanding evening primary care access.",
+      "url": "https://communicaresa.org/locations/san-antonio-locations/"
+    },
+    {
+      "name": "CommUnityCare — North Central Health Center",
+      "type": "FQHC",
+      "region": "Central Texas",
+      "county": "Travis County",
+      "city": "Austin",
+      "address": "1210 W Braker Ln., Austin, TX 78758",
+      "phone": "(512) 978-9300",
+      "altPhone": "Dental: (512) 978-9880 | Main Line: (512) 978-9015",
+      "hours": "Primary: Mon–Thu 7:00 AM–9:00 PM, Fri 7:00 AM–6:00 PM, Sat 8:00 AM–4:30 PM",
+      "saturday": true,
+      "slidingFee": "FQHC sliding-fee scale & MAP (Medical Access Program) for uninsured Travis County residents.",
+      "services": [
+        "Primary Care",
+        "Dental",
+        "On-Site Lab & Pharmacy",
+        "Evening & Saturday Hours",
+        "Bilingual EN/ES"
+      ],
+      "notes": "High-capacity North Austin FQHC with extended evening hours until 9 PM and Saturday care.",
+      "url": "https://communitycaretx.org/all-locations/north-central-health-center/"
+    },
+    {
+      "name": "CommUnityCare — Rundberg Health Center",
+      "type": "FQHC",
+      "region": "Central Texas",
+      "county": "Travis County",
+      "city": "Austin",
+      "address": "825 E Rundberg Ln., Ste. B-1, Austin, TX 78753",
+      "phone": "(512) 978-9600",
+      "altPhone": "Main Line: (512) 978-9015",
+      "hours": "Mon–Fri 7:00 AM–5:00 PM (Lab 8:00 AM–4:00 PM, closed 12:00–1:30 PM)",
+      "saturday": false,
+      "slidingFee": "FQHC sliding-fee scale & Central Health MAP coverage for eligible uninsured patients.",
+      "services": [
+        "Primary Care",
+        "On-Site Lab",
+        "Chronic Disease Management",
+        "Bilingual EN/ES"
+      ],
+      "notes": "Serves high-uninsured Rundberg corridor in North Austin.",
+      "url": "https://communitycaretx.org/all-locations/rundberg-health-center/"
+    },
+    {
+      "name": "CommUnityCare — Southeast Health & Wellness Center (Montopolis)",
+      "type": "FQHC",
+      "region": "Central Texas",
+      "county": "Travis County",
+      "city": "Austin",
+      "address": "2901 Montopolis Dr., Austin, TX 78741",
+      "phone": "(512) 978-9015",
+      "hours": "Mon–Sat 7:00 AM–8:00 PM",
+      "saturday": true,
+      "slidingFee": "FQHC sliding-fee scale & MAP coverage; on-site Convenient Care and Central Pharmacy.",
+      "services": [
+        "Primary Care",
+        "Convenient Care",
+        "On-Site Central Pharmacy",
+        "Extended & Saturday Hours",
+        "Bilingual EN/ES"
+      ],
+      "notes": "Southeast Austin safety-net hub open 6 days a week until 8 PM with on-site pharmacy.",
+      "url": "https://communitycaretx.org/all-locations/north-central-health-center/"
+    },
+    {
+      "name": "Volunteer Healthcare Clinic (VHC)",
+      "type": "Charity Clinic",
+      "region": "Central Texas",
+      "county": "Travis County",
+      "city": "Austin",
+      "address": "4215 Medical Parkway, Austin, TX 78756",
+      "phone": "(512) 459-6002",
+      "hours": "Daytime: Mon–Thu 10:00 AM–2:00 PM | Evening Clinics: Tue & Thu 6:00 PM–10:00 PM (Registration Mon–Fri 10 AM–4 PM)",
+      "saturday": false,
+      "slidingFee": "Free/low-cost volunteer charity clinic for uninsured Travis County residents (bring photo ID, proof of residency & monthly income).",
+      "services": [
+        "Primary Care",
+        "On-Site Lab & Pharmacy",
+        "Evening Clinics (Tue/Thu until 10 PM)",
+        "Monthly Dermatology Clinic",
+        "Bilingual EN/ES"
+      ],
+      "notes": "Longstanding Austin volunteer charity clinic with on-site pharmacy and late-evening Tue/Thu appointments.",
+      "url": "https://www.volclinic.org/faq.html"
+    },
+    {
+      "name": "Lone Star Circle of Care — Lake Aire Medical Center (Georgetown)",
+      "type": "FQHC",
+      "region": "Central Texas",
+      "county": "Williamson County",
+      "city": "Georgetown",
+      "address": "2423 Williams Dr., Ste. 105 (Family Med) / Ste. 108 (BH) / Ste. 109 (Pharmacy), Georgetown, TX 78628",
+      "phone": "(877) 800-5722",
+      "altPhone": "On-Site Pharmacy: (512) 686-0155",
+      "hours": "Mon–Thu 8:00 AM–7:00 PM, Fri 8:00 AM–5:00 PM",
+      "saturday": false,
+      "slidingFee": "FQHC sliding-fee scale for uninsured Williamson County patients; on-site 340B pharmacy.",
+      "services": [
+        "Primary Care",
+        "Behavioral Health",
+        "On-Site Pharmacy",
+        "Extended Hours (Mon–Thu until 7 PM)",
+        "Bilingual EN/ES"
+      ],
+      "notes": "Williamson County flagship FQHC combining family medicine, behavioral health, and pharmacy.",
+      "url": "https://lonestarcares.org/location/lone-star-circle-of-care-at-lake-aire-medical-center-family-medicine/"
+    },
+    {
+      "name": "Lone Star Circle of Care — Texas A&M Health Science Center (Round Rock)",
+      "type": "FQHC",
+      "region": "Central Texas",
+      "county": "Williamson County",
+      "city": "Round Rock",
+      "address": "3950 N A.W. Grimes Blvd., Ste. N301A (Family Med) / N103 (Women's) / N102 (BH) / N105 (Pharmacy), Round Rock, TX 78665",
+      "phone": "(877) 800-5722",
+      "altPhone": "On-Site Pharmacy: (512) 524-9260",
+      "hours": "Mon–Fri 8:00 AM–5:00 PM (call to confirm specialty suite hours)",
+      "saturday": false,
+      "slidingFee": "FQHC sliding-fee discount program for uninsured & underinsured patients.",
+      "services": [
+        "Primary Care",
+        "Women's Health",
+        "Behavioral Health",
+        "On-Site Pharmacy",
+        "Bilingual EN/ES"
+      ],
+      "notes": "Multi-specialty Round Rock FQHC integrated with Texas A&M Health Science Center.",
+      "url": "https://lonestarcares.org/locations/"
+    },
+    {
+      "name": "Lone Star Circle of Care — Killeen Clinic",
+      "type": "FQHC",
+      "region": "Central Texas",
+      "county": "Bell County",
+      "city": "Killeen",
+      "address": "2300 S Clear Creek Rd., Ste. 105, Killeen, TX 76549",
+      "phone": "(877) 800-5722",
+      "hours": "Mon–Fri 8:00 AM–5:00 PM (call for scheduling)",
+      "saturday": false,
+      "slidingFee": "FQHC sliding-fee scale based on household income & family size; accepts uninsured patients.",
+      "services": [
+        "Primary Care",
+        "Family Medicine",
+        "Preventive Care",
+        "Bilingual EN/ES"
+      ],
+      "notes": "Key Bell County FQHC serving uninsured families across Killeen and Fort Cavazos corridor.",
+      "url": "https://lonestarcares.org/locations/"
+    },
+    {
+      "name": "Lone Star Circle of Care — Harker Heights Clinic",
+      "type": "FQHC",
+      "region": "Central Texas",
+      "county": "Bell County",
+      "city": "Harker Heights",
+      "address": "401 Cheetah Trail, Harker Heights, TX 76548",
+      "phone": "(877) 800-5722",
+      "hours": "Mon–Fri 8:00 AM–5:00 PM (call for scheduling)",
+      "saturday": false,
+      "slidingFee": "FQHC sliding-fee scale for uninsured Bell County residents regardless of ability to pay.",
+      "services": [
+        "Primary Care",
+        "Family Medicine",
+        "Chronic Disease Management",
+        "Bilingual EN/ES"
+      ],
+      "notes": "Expands FQHC primary care access in eastern Bell County.",
+      "url": "https://lonestarcares.org/locations/"
+    },
+    {
+      "name": "Waco Family Medicine — Central Clinic",
+      "type": "FQHC",
+      "region": "Central Texas",
+      "county": "McLennan County",
+      "city": "Waco",
+      "address": "1600 Providence Dr., Waco, TX 76707",
+      "phone": "(254) 313-4200",
+      "altPhone": "New Patients/Financial Aid: (254) 313-4610 | Pharmacy: (254) 313-4307 | Dental: (254) 313-4900",
+      "hours": "Mon–Fri 8:00 AM–12:00 PM, 1:00 PM–5:00 PM; Extended Hours Mon–Thu 5:00 PM–8:00 PM & Sat 8:00 AM–12:00 PM",
+      "saturday": true,
+      "slidingFee": "Good Health Program sliding-fee scale: Medical & Behavioral Health $25–$80; Dental Urgent $65–$95; 50% prompt-pay discount on eligible tiers.",
+      "services": [
+        "Primary Care",
+        "Dental",
+        "On-Site Pharmacy",
+        "Extended & Saturday Hours",
+        "Good Health Sliding-Fee Program",
+        "Bilingual EN/ES"
+      ],
+      "notes": "Flagship McLennan County FQHC & residency clinic with on-site pharmacy, dental, and Saturday morning care.",
+      "url": "https://wacofamilymedicine.org/locations/central/"
+    },
+    {
+      "name": "Waco Family Medicine — Martin Luther King Jr. Clinic",
+      "type": "FQHC",
+      "region": "Central Texas",
+      "county": "McLennan County",
+      "city": "Waco",
+      "address": "1911 N Martin Luther King Jr. Blvd., Waco, TX 76704",
+      "phone": "(254) 313-5000",
+      "altPhone": "New Patients/Financial Aid: (254) 313-4610",
+      "hours": "Mon–Fri 8:00 AM–12:00 PM, 1:00 PM–5:00 PM",
+      "saturday": false,
+      "slidingFee": "Good Health Program sliding-fee scale ($25–$80 medical visits based on income & family size).",
+      "services": [
+        "Primary Care",
+        "Family Medicine",
+        "Good Health Sliding-Fee Program",
+        "Bilingual EN/ES"
+      ],
+      "notes": "East Waco neighborhood FQHC serving uninsured and underinsured McLennan County residents.",
+      "url": "https://wacofamilymedicine.org/contact-us/"
+    }
+  ]
+}

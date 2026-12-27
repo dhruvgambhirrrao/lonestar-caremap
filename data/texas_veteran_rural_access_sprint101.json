@@ -1,0 +1,33 @@
+{
+  "sprint": "Sprint 101",
+  "release_tag": "v12.0-rc1",
+  "module": "Veteran & Military Family Rural Access Layer (VA Community Care MISSION Act & Texas Veterans Commission)",
+  "verified_date": "2026-12-26",
+  "va_community_care_access_standards_38cfr_17_4040": {
+    "primary_and_mental_health": {"max_average_drive_time": "30 minutes", "max_wait_time": "20 days"},
+    "specialty_care": {"max_average_drive_time": "60 minutes", "max_wait_time": "28 days"},
+    "trigger_rule": "Missing EITHER the drive-time limit OR the wait-time limit qualifies an enrolled veteran for VA-paid local community care (requires prior VA authorization except urgent/emergency care).",
+    "sources": [
+      "https://www.va.gov/north-texas-health-care/programs/community-care/",
+      "https://brevy.com/va-benefits/community-care-drive-time-wait-time-standards"
+    ]
+  },
+  "texas_veterans_commission_health_care_advocacy": {
+    "statewide_toll_free": "1-800-252-VETS (8387)",
+    "direct_phone": "(512) 937-7274",
+    "email": "healthcare@tvc.texas.gov",
+    "callback_sla": "Within 3 business days",
+    "rural_serving_regional_offices": [
+      {"region": "Big Spring / Lubbock", "location": "George H. O'Brien Jr. VAMC, 300 Veterans Blvd., Rm 1202, Big Spring, TX 79720", "phone": "(432) 270-4256"},
+      {"region": "Kerrville (Hill Country)", "location": "Kerrville VAMC, 3600 Memorial Blvd., Rm 336, Kerrville, TX 78028", "phone": "(830) 285-2479"},
+      {"region": "San Angelo (Concho Valley)", "location": "Col. Charles & JoAnne Powell VA Clinic, 4240 Southwest Blvd., San Angelo, TX 76904", "phone": "(325) 812-9103"},
+      {"region": "Laredo (Border)", "location": "Laredo VA Clinic, 4602 N. Bartlett Ave., Laredo, TX 78041", "phone": "(956) 236-9745"},
+      {"region": "Lufkin / Tyler (East Texas)", "location": "Charles Wilson VA Clinic, 2206 N. John Redditt Dr., Rm A109, Lufkin, TX 75904", "phone": "(936) 671-4336"},
+      {"region": "Odessa (Permian Basin)", "location": "Wilson & Young MOH VA Clinic, 8050 E. Hwy 191, Rm B104, Odessa, TX 79765", "phone": "(432) 653-7281"}
+    ],
+    "sources": [
+      "https://tvc.texas.gov/health-care-advocacy/",
+      "https://tvc.texas.gov/health-care-advocacy/advocates/"
+    ]
+  }
+}

@@ -1,0 +1,29 @@
+{
+  "sprint": "Sprint 96",
+  "release_tag": "v11.0-rc9",
+  "module": "Community Health Worker (TX H.B. 1575) & IRS 501(r) / Texas Chapter 311 Hospital Charity Care Playbook",
+  "verified_date": "2026-12-26",
+  "federal_irs_501r_protections": {
+    "section_501r4_fap": "Tax-exempt nonprofit hospitals must maintain a widely publicized written Financial Assistance Policy (FAP) covering all emergency and medically necessary care, specifying eligibility criteria, free/discounted tiers, application methods, and covered vs. non-covered providers.",
+    "section_501r5_agb_cap": "FAP-eligible patients may not be charged more than Amounts Generally Billed (AGB) to insured individuals (calculated via look-back or prospective method) for emergency or medically necessary care — never full gross chargemaster rates.",
+    "sources": [
+      "https://www.irs.gov/charities-non-profits/financial-assistance-policy-and-emergency-medical-care-policy-section-501r4",
+      "https://www.irs.gov/charities-non-profits/limitation-on-charges-section-501r5"
+    ]
+  },
+  "texas_chapter_311_nonprofit_hospital_standards": {
+    "reporting_agency": "Texas Department of State Health Services (DSHS)",
+    "statutory_options": [
+      "Standard A (Reasonableness): Community benefits reasonable relative to community needs",
+      "Standard B (100% of Tax-Exempt Benefits): Community benefits >= 100% of tax-exempt benefits",
+      "Standard C (Charity Care & Community Benefits Mix): Combined community benefits >= 5% of net patient revenue, with charity care and government-sponsored indigent health care >= 4% of net patient revenue"
+    ],
+    "source_url": "https://www.dshs.texas.gov/sites/default/files/legislative/2025-Reports/2025-nonprofit-hospital-charity-care-and-community-benefits-report.pdf"
+  },
+  "patient_advocacy_steps": [
+    "1. Request an itemized bill with CPT/HCPCS codes and confirm whether the hospital is a 501(c)(3) nonprofit.",
+    "2. Request the hospital's written Financial Assistance Policy (FAP) and free plain-language summary (mandatory under IRS 501(r)(4)).",
+    "3. Submit proof of income (or zero-income self-attestation) and request the hospital's AGB percentage calculation in writing free of charge.",
+    "4. For high-risk pregnant Medicaid patients in rural Texas, request a H.B. 1575-authorized Community Health Worker (CHW) or doula for care navigation."
+  ]
+}

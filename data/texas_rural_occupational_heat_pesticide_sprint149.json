@@ -1,0 +1,93 @@
+{
+  "metadata": {
+    "dataset_id": "texas_rural_occupational_heat_pesticide_sprint149",
+    "title": "Texas Rural Environmental & Occupational Health Safety-Net Layer (OSHA Heat Illness Prevention & EPA Agricultural WPS)",
+    "sprint": 149,
+    "release_candidate": "v16.0-rc7",
+    "geographic_scope": "Statewide Texas (rural agricultural, ranching, nursery, forestry, greenhouse, and outdoor workforce)",
+    "last_verified": "2026-12-27",
+    "pii_contained": false,
+    "sources": [
+      {
+        "name": "OSHA Heat Illness Prevention — Water. Rest. Shade.",
+        "url": "https://www.osha.gov/heat-exposure/water-rest-shade"
+      },
+      {
+        "name": "U.S. EPA — Preventing Heat Stress in Agriculture",
+        "url": "https://www.epa.gov/pesticide-worker-safety/preventing-heat-stress-agriculture"
+      },
+      {
+        "name": "U.S. EPA — Agricultural Worker Protection Standard (WPS)",
+        "url": "https://www.epa.gov/pesticide-worker-safety/agricultural-worker-protection-standard-wps"
+      }
+    ]
+  },
+  "protection_frameworks": [
+    {
+      "id": "osha_heat_illness_prevention",
+      "framework_name": "OSHA Heat Illness Prevention (Water. Rest. Shade.)",
+      "enforcing_agency": "U.S. Occupational Safety and Health Administration (OSHA)",
+      "legal_basis": "OSHA General Duty Clause",
+      "covered_workers": "Outdoor and indoor workers exposed to hazardous heat across Texas",
+      "core_protections": [
+        {
+          "pillar": "Water & Hydration",
+          "requirement": "Employers should provide cool, potable drinking water close to the work area; for jobs lasting 2 or more hours, employers should also provide electrolyte-containing beverages."
+        },
+        {
+          "pillar": "Rest & Shade",
+          "requirement": "Require structured rest breaks in shaded or cool areas, with hourly breaks when heat stress exceeds NIOSH/ACGIH threshold limits."
+        },
+        {
+          "pillar": "Acclimatization",
+          "requirement": "Provide gradual heat acclimatization over 7 to 14 days for new or returning workers before assigning full heat workloads."
+        }
+      ],
+      "source_urls": [
+        "https://www.osha.gov/heat-exposure/water-rest-shade",
+        "https://www.epa.gov/pesticide-worker-safety/preventing-heat-stress-agriculture"
+      ]
+    },
+    {
+      "id": "epa_agricultural_wps",
+      "framework_name": "U.S. EPA Agricultural Worker Protection Standard (WPS)",
+      "enforcing_agency": "U.S. Environmental Protection Agency (EPA) & state lead agencies",
+      "covered_workplaces": [
+        "Commercial farms",
+        "Forests",
+        "Nurseries",
+        "Greenhouses"
+      ],
+      "covered_workers": "Agricultural workers and pesticide handlers",
+      "core_protections": [
+        {
+          "pillar": "Anti-Retaliation",
+          "requirement": "Employers are prohibited from retaliating against workers or handlers who attempt to comply with WPS protections or report violations."
+        },
+        {
+          "pillar": "Annual Safety Training",
+          "requirement": "Mandatory annual pesticide safety training for agricultural workers and pesticide handlers."
+        },
+        {
+          "pillar": "Central Hazard Posting",
+          "requirement": "Central display of pesticide application records, Safety Data Sheets (SDS), and emergency medical contact information."
+        },
+        {
+          "pillar": "Emergency Medical Transportation",
+          "requirement": "Employers must provide emergency transportation to a medical care facility and supply pesticide exposure information (product name, EPA registration number, active ingredients, and SDS) in case of pesticide-related injury or poisoning."
+        },
+        {
+          "pillar": "Exclusion Zones & Restricted-Entry Intervals (REIs)",
+          "requirement": "Maintain application exclusion zones during spraying and enforce restricted-entry intervals (REIs) with oral warnings or posted warning signs."
+        },
+        {
+          "pillar": "Handler PPE & Respirator Compliance",
+          "requirement": "Provide required personal protective equipment (PPE), medical evaluations, and respirator fit testing for pesticide handlers."
+        }
+      ],
+      "source_urls": [
+        "https://www.epa.gov/pesticide-worker-safety/agricultural-worker-protection-standard-wps"
+      ]
+    }
+  ]
+}

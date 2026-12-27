@@ -1,0 +1,75 @@
+{
+  "dataset_id": "multistate_replication_blueprint_sprint103",
+  "sprint": 103,
+  "release_candidate": "v12.0-rc3",
+  "generated_date": "2026-12-26",
+  "title": "LoneStar CareMap Open-Source Multi-State Replication Blueprint (South Central US)",
+  "description": "Configuration schema and public-data parameterization guide for adapting the 254-county Texas LoneStar CareMap architecture to four neighboring rural care desert states (Oklahoma, New Mexico, Louisiana, Arkansas).",
+  "reference_baseline": {
+    "state": "Texas",
+    "stateabbr": "TX",
+    "jurisdiction_type": "County",
+    "jurisdiction_count": 254,
+    "cdc_places_endpoint": "https://data.cdc.gov/resource/i46a-9kgh.json?stateabbr=TX"
+  },
+  "target_replication_states": [
+    {
+      "state": "Oklahoma",
+      "stateabbr": "OK",
+      "jurisdiction_type": "County",
+      "jurisdiction_count": 77,
+      "cdc_places_endpoint": "https://data.cdc.gov/resource/i46a-9kgh.json?stateabbr=OK",
+      "adapter_notes": "Direct 1:1 county FIPS schema match with Texas; supports rural tribal/IHS and FQHC overlay integration."
+    },
+    {
+      "state": "New Mexico",
+      "stateabbr": "NM",
+      "jurisdiction_type": "County",
+      "jurisdiction_count": 33,
+      "cdc_places_endpoint": "https://data.cdc.gov/resource/i46a-9kgh.json?stateabbr=NM",
+      "adapter_notes": "Frontier low-density county geography matching Far West Texas / El Paso border corridor telehealth & colonia patterns."
+    },
+    {
+      "state": "Louisiana",
+      "stateabbr": "LA",
+      "jurisdiction_type": "Parish",
+      "jurisdiction_count": 64,
+      "cdc_places_endpoint": "https://data.cdc.gov/resource/i46a-9kgh.json?stateabbr=LA",
+      "adapter_notes": "Map UI label 'County' -> 'Parish' via locale config; shares TexLa Telehealth Resource Center regional footprint with Texas."
+    },
+    {
+      "state": "Arkansas",
+      "stateabbr": "AR",
+      "jurisdiction_type": "County",
+      "jurisdiction_count": 75,
+      "cdc_places_endpoint": "https://data.cdc.gov/resource/i46a-9kgh.json?stateabbr=AR",
+      "adapter_notes": "Direct county FIPS match; complements Northeast Texas / Ark-La-Tex border referral networks."
+    }
+  ],
+  "regional_totals": {
+    "neighbor_states_count": 4,
+    "neighbor_jurisdictions_total": 249,
+    "five_state_combined_jurisdictions": 503
+  },
+  "architecture_parameterization": {
+    "config_file": "config/state_profile.json",
+    "required_keys": [
+      "state_name",
+      "state_abbr",
+      "jurisdiction_singular",
+      "jurisdiction_plural",
+      "fips_prefix",
+      "cdc_places_query_url",
+      "medicaid_portal_url",
+      "crisis_lifeline_routing"
+    ],
+    "zero_pii_guarantee": true,
+    "static_hosting_compatible": true
+  },
+  "sources": [
+    {
+      "title": "CDC PLACES County Data Socrata API",
+      "url": "https://data.cdc.gov/resource/i46a-9kgh.json?stateabbr=TX"
+    }
+  ]
+}

@@ -1,0 +1,72 @@
+{
+  "metadata": {
+    "sprint": 76,
+    "version": "v10.0-rc4",
+    "title": "South Texas Plains & Coastal Bend Frontier (90%+ Texas Coverage Milestone)",
+    "status": "Commit-Ready Staged JSON",
+    "new_clinics_count": 4,
+    "new_counties": [
+      "Live Oak County",
+      "McMullen County",
+      "Karnes County"
+    ]
+  },
+  "clinics": [
+    {
+      "name": "Live Oak Community Health Center (Atascosa Health Center FQHC)",
+      "county": "Live Oak County",
+      "region": "South Texas & Rio Grande Valley",
+      "type": "FQHC",
+      "address": "300 E. Martin St., Three Rivers, TX 78071",
+      "phone": "(361) 786-3618",
+      "hours": "Mon–Fri 8:00 AM–5:30 PM",
+      "eligibility": "HRSA Section 330 FQHC with Sliding Fee Discount Program; new patients & walk-ins welcome",
+      "services": ["Primary Care", "Enabling Services", "Preventive Care", "Walk-In Care", "After-Hours Services"],
+      "lat": 28.4603,
+      "lng": -98.1825,
+      "url": "https://atascosahealthcenter.org/live-oak-community-health-center/"
+    },
+    {
+      "name": "McMullen Community Health Center (Atascosa Health Center FQHC)",
+      "county": "McMullen County",
+      "region": "South Texas & Rio Grande Valley",
+      "type": "FQHC",
+      "address": "203 Hackberry St., Tilden, TX 78072",
+      "phone": "(361) 274-3690",
+      "hours": "Mon–Thu 7:00 AM–5:00 PM; Fri 7:00 AM–11:00 AM",
+      "eligibility": "HRSA FQHC Sliding Fee Discount Program; new patients, uninsured & walk-ins welcome",
+      "services": ["Primary Care", "Family Medicine", "Walk-In Care", "After-Hours Services"],
+      "lat": 28.4614,
+      "lng": -98.5492,
+      "url": "https://atascosahealthcenter.org/mcmullen-community-health-center/"
+    },
+    {
+      "name": "Kaiser Family Practice (Otto Kaiser Memorial Hospital)",
+      "county": "Karnes County",
+      "region": "South Texas & Rio Grande Valley",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "3349 S. Hwy. 181, Ste. 3, Kenedy, TX 78119",
+      "phone": "(830) 583-9355",
+      "hours": "Mon–Fri 8:00 AM–5:00 PM",
+      "eligibility": "Hospital-district Rural Health Clinic serving Karnes County from infancy to senior care; walk-ins welcome",
+      "services": ["Primary Care", "Pediatrics", "Senior Care", "Walk-In Visits", "Orthopedics Referral"],
+      "lat": 28.8030,
+      "lng": -97.8489,
+      "url": "https://www.kaiserfamilypractice.org/getpage.php?name=contact"
+    },
+    {
+      "name": "South Texas Rural Health Services — Dilley Medical/Dental/BH",
+      "county": "Frio County",
+      "region": "South Texas & Rio Grande Valley",
+      "type": "FQHC",
+      "address": "606 W. Leona St., Dilley, TX 78017",
+      "phone": "(830) 965-1797",
+      "hours": "Mon 9:00 AM–6:00 PM; Tue–Fri 8:00 AM–5:00 PM",
+      "eligibility": "FTCA-deemed HRSA FQHC with sliding-fee scale for medical, dental & behavioral health",
+      "services": ["Primary Care", "Dental", "Behavioral Health", "Chronic Care"],
+      "lat": 28.6725,
+      "lng": -99.1703,
+      "url": "https://southtexasruralhealth.com/locations/"
+    }
+  ]
+}

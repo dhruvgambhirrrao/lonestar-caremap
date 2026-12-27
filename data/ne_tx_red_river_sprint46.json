@@ -1,0 +1,271 @@
+{
+  "meta": {
+    "sprint": "Sprint 46 (v5.4 — Phase 12)",
+    "title": "Northeast Texas & Red River Rural Corridor Expansion (7 New Counties — 200+ Clinics & 100+ Counties Milestone)",
+    "last_verified": "2026-12-26",
+    "new_counties": [
+      "Bowie County",
+      "Cass County",
+      "Marion County",
+      "Morris County",
+      "Titus County",
+      "Lamar County",
+      "Fannin County"
+    ],
+    "zero_hospital_deserts_added": [
+      "Marion County",
+      "Morris County"
+    ],
+    "clinic_count": 12,
+    "sources": [
+      "https://connector.hrsa.gov/connector/site-profile/C9EBAAF7-990C-435E-93B3-1607835E4D7B",
+      "https://tmcbonham.com/services/bonham-specialty-clinic/",
+      "https://wellnesspointe.org/locations/",
+      "https://www.christushealth.org/locations/mount-pleasant-hospital",
+      "https://www.christushealth.org/locations/trinity-clinic-daingerfield-family-medicine",
+      "https://www.genesisprimecare.org/",
+      "https://www.genesisprimecare.org/atlanta-tx-walk-in-clinic",
+      "https://www.parislamarhealth.com/",
+      "https://www.specialhealth.org/paris-care-clinic/home/",
+      "https://www.specialhealth.org/texarkana-care-clinic-main/home"
+    ]
+  },
+  "clinics": [
+    {
+      "id": "gpc-texarkana-family-s46",
+      "name": "Genesis PrimeCare — Texarkana Family Medical, OB & Behavioral Health",
+      "type": "FQHC",
+      "region": "East Texas",
+      "county": "Bowie County",
+      "city": "Texarkana",
+      "address": "1400 College Dr., Texarkana, TX 75503",
+      "phone": "(903) 791-1110",
+      "hours": "Mon–Fri 8:00 AM–5:00 PM (walk-ins welcome)",
+      "saturday": false,
+      "payment": "HRSA Section 330 FQHC sliding-fee scale; uninsured welcome; Medicaid/Medicare accepted",
+      "services": [
+        "Primary Care",
+        "Obstetrics & Women's Health",
+        "Behavioral Health",
+        "Walk-In",
+        "Chronic CKM / Diabetes"
+      ],
+      "url": "https://www.genesisprimecare.org/"
+    },
+    {
+      "id": "gpc-texarkana-peds-s46",
+      "name": "Genesis PrimeCare — Texarkana Pediatrics",
+      "type": "FQHC",
+      "region": "East Texas",
+      "county": "Bowie County",
+      "city": "Texarkana",
+      "address": "1411 College Dr., Texarkana, TX 75503",
+      "phone": "(903) 791-1110",
+      "hours": "Mon–Fri 8:00 AM–5:00 PM",
+      "saturday": false,
+      "payment": "HRSA Section 330 FQHC sliding-fee scale; Medicaid, CHIP & uninsured children welcome",
+      "services": [
+        "Pediatrics",
+        "Preventive Care",
+        "Immunizations"
+      ],
+      "url": "https://www.genesisprimecare.org/"
+    },
+    {
+      "id": "shr-texarkana-care-s46",
+      "name": "Special Health Resources — Texarkana Care Clinic",
+      "type": "FQHC",
+      "region": "East Texas",
+      "county": "Bowie County",
+      "city": "Texarkana",
+      "address": "1002 Texas Blvd., Ste. 320, Texarkana, TX 75501",
+      "phone": "(903) 792-5924",
+      "hours": "Mon–Thu 8:00 AM–5:00 PM; Fri 7:00 AM–3:00 PM",
+      "saturday": false,
+      "payment": "FQHC sliding-fee self-pay discounts based on income & household size; Medicaid/Medicare accepted",
+      "services": [
+        "Primary Care",
+        "Behavioral Health",
+        "Infectious Disease Care",
+        "Chronic CKM / Diabetes"
+      ],
+      "url": "https://www.specialhealth.org/texarkana-care-clinic-main/home"
+    },
+    {
+      "id": "gpc-atlanta-ellington-s46",
+      "name": "Genesis PrimeCare — Ellington Memorial Clinic (Atlanta)",
+      "type": "FQHC",
+      "region": "East Texas",
+      "county": "Cass County",
+      "city": "Atlanta",
+      "address": "231 N. Louise St., Atlanta, TX 75551",
+      "phone": "(903) 796-2868",
+      "hours": "Mon–Fri 8:00 AM–5:00 PM (walk-ins welcome)",
+      "saturday": false,
+      "payment": "HRSA Section 330 FQHC sliding-fee scale; uninsured welcome; Medicaid/Medicare accepted",
+      "services": [
+        "Primary Care",
+        "Pediatrics",
+        "Walk-In",
+        "Chronic CKM / Diabetes"
+      ],
+      "url": "https://www.genesisprimecare.org/atlanta-tx-walk-in-clinic"
+    },
+    {
+      "id": "gpc-jefferson-marion-s46",
+      "name": "Genesis PrimeCare — Jefferson Clinic",
+      "type": "FQHC",
+      "region": "East Texas",
+      "county": "Marion County",
+      "city": "Jefferson",
+      "address": "10 N. Alley St., Jefferson, TX 75657",
+      "phone": "(903) 927-3782",
+      "hours": "Mon–Thu 8:00 AM–5:30 PM; Fri 8:00 AM–5:00 PM",
+      "saturday": false,
+      "payment": "HRSA Section 330 FQHC sliding-fee scale in a zero-hospital county; uninsured welcome",
+      "services": [
+        "Primary Care",
+        "Behavioral Health",
+        "Chronic CKM / Diabetes"
+      ],
+      "url": "https://connector.hrsa.gov/connector/site-profile/C9EBAAF7-990C-435E-93B3-1607835E4D7B"
+    },
+    {
+      "id": "christus-daingerfield-rhc-s46",
+      "name": "CHRISTUS Trinity Clinic — Family Care Center Daingerfield",
+      "type": "Rural Health Clinic",
+      "region": "East Texas",
+      "county": "Morris County",
+      "city": "Daingerfield",
+      "address": "1402 Linda Dr., Ste. A, Daingerfield, TX 75638",
+      "phone": "(903) 434-8066",
+      "hours": "Mon–Thu 8:00 AM–5:00 PM",
+      "saturday": false,
+      "payment": "Medicare-certified Rural Health Clinic in a zero-hospital county; Medicaid, Medicare & charity financial assistance",
+      "services": [
+        "Primary Care",
+        "Preventive Care",
+        "Chronic CKM / Diabetes"
+      ],
+      "url": "https://www.christushealth.org/locations/trinity-clinic-daingerfield-family-medicine"
+    },
+    {
+      "id": "wp-mt-pleasant-womens-s46",
+      "name": "Wellness Pointe — Northeast Texas Women's Health (Mount Pleasant)",
+      "type": "FQHC",
+      "region": "East Texas",
+      "county": "Titus County",
+      "city": "Mount Pleasant",
+      "address": "2015 Mulberry Ave., Ste. 250, Mount Pleasant, TX 75455",
+      "phone": "(903) 572-4664",
+      "hours": "Mon–Thu 8:00 AM–5:00 PM; Fri 8:00 AM–12:00 PM",
+      "saturday": false,
+      "payment": "FTCA-deemed FQHC sliding-fee scale & grants for uninsured patients; Medicaid/CHIP accepted",
+      "services": [
+        "Women's Health",
+        "Obstetrics & Prenatal",
+        "Cancer Screening",
+        "Bilingual EN/ES"
+      ],
+      "url": "https://wellnesspointe.org/locations/"
+    },
+    {
+      "id": "christus-mt-pleasant-trinity-s46",
+      "name": "CHRISTUS Trinity Clinic — Mount Pleasant & Hospital Pharmacy",
+      "type": "Rural Health Clinic",
+      "region": "East Texas",
+      "county": "Titus County",
+      "city": "Mount Pleasant",
+      "address": "130 Tankersley Rd., Ste. 200, Mount Pleasant, TX 75455 (Pharmacy: 2001 N. Jefferson Ave., #132)",
+      "phone": "(903) 606-7480 (Pharmacy: (903) 572-6418)",
+      "hours": "Clinic Mon–Fri 8:00 AM–5:00 PM; Pharmacy Mon–Fri 8:30 AM–6:00 PM",
+      "saturday": false,
+      "payment": "Nonprofit regional safety-net clinic & hospital charity financial assistance; Medicaid/Medicare accepted",
+      "services": [
+        "Primary Care",
+        "Chronic CKM / Diabetes",
+        "On-Site Pharmacy",
+        "Bilingual EN/ES"
+      ],
+      "url": "https://www.christushealth.org/locations/mount-pleasant-hospital"
+    },
+    {
+      "id": "christus-mt-pleasant-plaza-s46",
+      "name": "CHRISTUS Health — Mount Pleasant Medical Plaza Clinic",
+      "type": "Rural Health Clinic",
+      "region": "East Texas",
+      "county": "Titus County",
+      "city": "Mount Pleasant",
+      "address": "2015 Mulberry Ave., Ste. 310, Mount Pleasant, TX 75455",
+      "phone": "(903) 577-7070",
+      "hours": "Mon–Thu 8:00 AM–5:00 PM; Fri 8:00 AM–12:00 PM",
+      "saturday": false,
+      "payment": "Nonprofit regional health system charity & sliding financial assistance; Medicaid/Medicare accepted",
+      "services": [
+        "Primary Care",
+        "Specialty Access",
+        "Chronic CKM / Diabetes"
+      ],
+      "url": "https://www.christushealth.org/locations/mount-pleasant-hospital"
+    },
+    {
+      "id": "shr-paris-care-s46",
+      "name": "Special Health Resources — Paris Care Clinic",
+      "type": "FQHC",
+      "region": "North Texas",
+      "county": "Lamar County",
+      "city": "Paris",
+      "address": "3150 Clarksville St., Ste. 300, Paris, TX 75460",
+      "phone": "(903) 785-0078",
+      "hours": "Mon & Wed–Thu 8:00 AM–5:00 PM; Tue 7:00 AM–5:00 PM; Fri 8:00 AM–3:00 PM",
+      "saturday": false,
+      "payment": "FQHC sliding-fee self-pay discounts based on income & household size; Medicaid/Medicare accepted",
+      "services": [
+        "Primary Care",
+        "Behavioral Health",
+        "Substance Use Care",
+        "Infectious Disease Care",
+        "Chronic CKM / Diabetes"
+      ],
+      "url": "https://www.specialhealth.org/paris-care-clinic/home/"
+    },
+    {
+      "id": "paris-lamar-health-district-s46",
+      "name": "Paris–Lamar County Health District",
+      "type": "Charity",
+      "region": "North Texas",
+      "county": "Lamar County",
+      "city": "Paris",
+      "address": "400 W. Sherman St., Paris, TX 75460",
+      "phone": "(903) 785-4561 (WIC: (903) 784-1411)",
+      "hours": "Mon–Thu 7:00 AM–6:00 PM",
+      "saturday": false,
+      "payment": "Public health district low-cost/no-cost preventive care, immunizations & indigent referrals",
+      "services": [
+        "Preventive Care",
+        "Immunizations",
+        "Public Health Screenings"
+      ],
+      "url": "https://www.parislamarhealth.com/"
+    },
+    {
+      "id": "tmc-bonham-clinic-s46",
+      "name": "TMC Bonham Hospital — Bonham Specialty & Outpatient Clinic",
+      "type": "Rural Health Clinic",
+      "region": "North Texas",
+      "county": "Fannin County",
+      "city": "Bonham",
+      "address": "505 Lipscomb Blvd., Bonham, TX 75418 (Hospital: 504 Lipscomb Blvd.)",
+      "phone": "(903) 640-4809 (Hospital: (903) 583-8585)",
+      "hours": "Mon–Thu 9:00 AM–5:00 PM; Fri 9:00 AM–12:00 PM (Hospital ER 24/7)",
+      "saturday": false,
+      "payment": "Rural hospital outpatient clinic; Medicaid, Medicare & uninsured financial assistance accepted",
+      "services": [
+        "Outpatient & Specialty Care",
+        "Podiatry / Diabetic Foot Care",
+        "24/7 Hospital Access"
+      ],
+      "url": "https://tmcbonham.com/services/bonham-specialty-clinic/"
+    }
+  ]
+}

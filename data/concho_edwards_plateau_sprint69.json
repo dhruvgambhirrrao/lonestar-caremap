@@ -1,0 +1,58 @@
+{
+  "metadata": {
+    "sprint": 69,
+    "version": "v9.6",
+    "title": "Concho Valley & Edwards Plateau Frontier Expansion",
+    "status": "Commit-Ready Staged JSON",
+    "new_clinics_count": 3,
+    "new_counties": [
+      "Concho County",
+      "Sterling County",
+      "Edwards County"
+    ]
+  },
+  "clinics": [
+    {
+      "name": "Concho Medical Clinic (Concho County Hospital)",
+      "county": "Concho County",
+      "region": "Permian Basin & Concho Valley",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "551 Eaker St., Eden, TX 76837",
+      "phone": "(325) 869-9250",
+      "hours": "Mon–Fri 8:00 AM–5:00 PM",
+      "eligibility": "Hospital-district Rural Health Clinic accepting Medicaid & Medicare; home visits, low/no-cost diabetes screenings & school telehealth",
+      "services": ["Primary Care", "Pediatrics", "Women's Health", "Diabetes & Chronic Care", "Home Visits", "On-Site Pharmacy"],
+      "lat": 31.2179,
+      "lng": -99.8453,
+      "url": "https://conchocounty.hospital/services/concho-medical-clinic/"
+    },
+    {
+      "name": "Sterling County Family Clinic",
+      "county": "Sterling County",
+      "region": "Permian Basin & Concho Valley",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "304 4th St., Sterling City, TX 76951",
+      "phone": "(325) 378-2100",
+      "hours": "Mon–Fri 8:30 AM–12:00 PM, 1:00 PM–5:00 PM",
+      "eligibility": "County-supported family & minor emergency clinic serving Sterling County (45–65 mi from nearest hospitals)",
+      "services": ["Primary Care", "Family Medicine", "Minor Emergency", "Preventive Care"],
+      "lat": 31.8368,
+      "lng": -100.9862,
+      "url": "https://www.sterlingcitytexas.com/health-care"
+    },
+    {
+      "name": "Rocksprings Medical Clinic (Kimble Hospital)",
+      "county": "Edwards County",
+      "region": "Central Texas",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "212 W. Main St., Rocksprings, TX 78880",
+      "phone": "(830) 308-7734",
+      "hours": "Tue–Thu 9:00 AM–4:00 PM; Fri 9:00 AM–2:00 PM",
+      "eligibility": "Rural Health Clinic affiliated with Kimble Hospital; no-cost annual Medicare wellness visits, lab & EKG on-site",
+      "services": ["Primary Care", "Acute Care", "On-Site Lab & EKG", "Annual Wellness Visits"],
+      "lat": 30.0155,
+      "lng": -100.2073,
+      "url": "https://kimblehospital.org/clinics/rocksprings/"
+    }
+  ]
+}

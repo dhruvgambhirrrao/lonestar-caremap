@@ -1,0 +1,44 @@
+{
+  "metadata": {
+    "dataset_id": "texas_county_indigent_health_care_cihcp_sprint159",
+    "title": "Texas County Indigent Health Care Program (CIHCP) — Statutory Eligibility & Income Threshold Layer",
+    "sprint": 159,
+    "release_candidate": "v17.0-rc7",
+    "geographic_scope": "Texas counties not fully served by a hospital district or public hospital (statewide statutory safety net)",
+    "last_verified": "2026-12-27",
+    "pii_contained": false,
+    "sources": [
+      {
+        "name": "Texas HHSC — County Indigent Health Care Program (CIHCP)",
+        "url": "https://www.hhs.texas.gov/services/health/county-indigent-health-care-program"
+      },
+      {
+        "name": "Texas HHSC CIHCP Informational Pamphlet (via Kendall County, TX)",
+        "url": "https://www.kendallcountytx.gov/DocumentCenter/View/364/Pamphlet---March-2023-PDF"
+      },
+      {
+        "name": "TexVet — HHS County Indigent Health Care Program Reference",
+        "url": "https://texvet.org/resources/hhs-county-indigent-health-care-program"
+      }
+    ]
+  },
+  "program": {
+    "name": "County Indigent Health Care Program (CIHCP)",
+    "oversight_agency": "Texas Health and Human Services Commission (HHSC)",
+    "eligibility_criteria": {
+      "residency": "Must live in Texas and reside in the county of application with intent to remain there.",
+      "medicaid_exclusion": "Must not receive and must not be categorically eligible for Medicaid.",
+      "monthly_net_income_floor": "At or below 21% of the Federal Poverty Guidelines (FPG).",
+      "optional_county_income_ceiling": "Counties may elect to raise their monthly net income standard up to a maximum of 50% FPG and still qualify to apply for state assistance funds.",
+      "countable_resource_limits": {
+        "standard_household": "Less than $2,000",
+        "household_with_aged_or_disabled_member": "Up to $3,000 when a qualifying aged or disabled person lives in the home"
+      }
+    },
+    "state_office_contact": {
+      "mailing_address": "Texas Health and Human Services Commission MC-2831, P.O. Box 149347, Austin, TX 78714-9347",
+      "phone": "512-438-2350",
+      "email": "CIHCP@hhs.texas.gov"
+    }
+  }
+}

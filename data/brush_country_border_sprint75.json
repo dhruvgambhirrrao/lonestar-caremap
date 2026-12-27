@@ -1,0 +1,84 @@
+{
+  "metadata": {
+    "sprint": 75,
+    "version": "v10.0-rc3",
+    "title": "Brush Country & South Texas Border Deserts",
+    "status": "Commit-Ready Staged JSON",
+    "new_clinics_count": 4,
+    "new_counties": [
+      "La Salle County",
+      "Duval County",
+      "Zapata County"
+    ],
+    "new_deserts": [
+      {
+        "county": "Duval County",
+        "desert_number": 38,
+        "verification_url": "https://rhtcompass.com/tx/counties/duval"
+      },
+      {
+        "county": "Zapata County",
+        "desert_number": 39,
+        "verification_url": "https://rhtcompass.com/tx/counties/zapata"
+      }
+    ]
+  },
+  "clinics": [
+    {
+      "name": "South Texas Rural Health Services — Cotulla Clinic",
+      "county": "La Salle County",
+      "region": "South Texas & Rio Grande Valley",
+      "type": "FQHC",
+      "address": "105 S. Stewart St., Cotulla, TX 78014",
+      "phone": "(830) 879-2502",
+      "hours": "Mon 9:00 AM–6:00 PM; Tue–Fri 8:00 AM–5:00 PM",
+      "eligibility": "FTCA-deemed HRSA FQHC with sliding-fee scale serving Cotulla & La Salle County",
+      "services": ["Primary Care", "Dental", "Behavioral Health", "Wellness Center", "Chronic Care"],
+      "lat": 28.4369,
+      "lng": -99.2350,
+      "url": "https://southtexasruralhealth.com/locations/"
+    },
+    {
+      "name": "CHRISTUS Spohn Rural Health Clinic — Freer",
+      "county": "Duval County",
+      "region": "South Texas & Rio Grande Valley",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "111 E. Riley St., Freer, TX 78357",
+      "phone": "(361) 394-7311",
+      "hours": "Mon–Thu 8:00 AM–5:00 PM; Fri 8:00 AM–12:00 PM",
+      "eligibility": "Nonprofit faith-based Rural Health Clinic serving Duval County (Zero-Hospital Desert #38, SVI 0.98)",
+      "services": ["Primary Care", "Family Medicine", "Preventive Care", "Chronic Care"],
+      "lat": 27.8814,
+      "lng": -98.6172,
+      "url": "https://www.christushealth.org/locations/freer"
+    },
+    {
+      "name": "Duval County Clinic — San Diego (Coastal Plains Integrated Health)",
+      "county": "Duval County",
+      "region": "South Texas & Rio Grande Valley",
+      "type": "Behavioral Health / LMHA",
+      "address": "409 E. Gravis St., San Diego, TX 78384",
+      "phone": "(361) 279-7296",
+      "hours": "Mon–Fri 8:00 AM–5:00 PM (24/7 Crisis Hotline: 1-800-841-6467)",
+      "eligibility": "Regional LMHA behavioral health clinic serving Duval County (Zero-Hospital Desert #38)",
+      "services": ["Behavioral Health", "Counseling", "Crisis Support", "Youth Services"],
+      "lat": 27.7640,
+      "lng": -98.2347,
+      "url": "https://coastalplainsctr.org/duval/"
+    },
+    {
+      "name": "Gateway Community Health Center — Zapata Clinic",
+      "county": "Zapata County",
+      "region": "South Texas & Rio Grande Valley",
+      "type": "FQHC",
+      "address": "210 N. Rathmell Ave., Zapata, TX 78076",
+      "phone": "(956) 795-8100",
+      "hours": "Mon–Fri 8:00 AM–5:00 PM (24/7 on-call provider line)",
+      "eligibility": "HRSA FQHC serving Zapata County (Zero-Hospital Desert #39, SVI 1.00, 41.6% uninsured); sliding-fee medical, dental & next-day pharmacy",
+      "services": ["Primary Care", "Gynecological Care", "Dental", "Next-Day Pharmacy Delivery", "24/7 On-Call"],
+      "lat": 26.9078,
+      "lng": -99.2714,
+      "url": "https://gatewaychc.com/zapata-clinic/"
+    }
+  ]
+}

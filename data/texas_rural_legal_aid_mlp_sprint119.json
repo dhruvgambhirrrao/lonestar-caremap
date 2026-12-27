@@ -1,0 +1,67 @@
+{
+  "dataset_id": "texas_rural_legal_aid_mlp_sprint119",
+  "sprint": 119,
+  "release_candidate": "v13.0-rc7",
+  "generated_date": "2026-12-27",
+  "title": "Texas Statewide Civil Legal Aid & Medical-Legal Partnership (MLP) Safety-Net Directory",
+  "legal_aid_organizations": [
+    {
+      "org_id": "lanwt",
+      "name": "Legal Aid of NorthWest Texas (LANWT)",
+      "coverage": "114 counties across North and West Texas",
+      "phones": {
+        "legal_assistance_toll_free": "800-955-3959",
+        "program_phone": "817-649-4740"
+      },
+      "health_relevant_services": [
+        "Health care coverage and public benefits advocacy",
+        "Housing, eviction, and habitability defense",
+        "Disaster legal aid",
+        "Wills, power of attorney, and health care advance directives"
+      ],
+      "source_urls": [
+        "https://legalaidtx.org/",
+        "https://www.texascourthelp.gov/resources/"
+      ]
+    },
+    {
+      "org_id": "lsla",
+      "name": "Lone Star Legal Aid (LSLA)",
+      "coverage": "East, Southeast, and Gulf Coast Texas",
+      "phones": {
+        "legal_assistance_toll_free": "800-354-1889",
+        "program_phone": "713-652-0077"
+      },
+      "health_relevant_services": [
+        "Dedicated Medical-Legal Partnership (MLP) unit",
+        "Legal Aid for Children's Health and Security",
+        "Financial assistance & public benefits",
+        "Eviction defense, fair housing, and disaster relief"
+      ],
+      "source_urls": [
+        "https://www.lonestarlegal.org/",
+        "https://www.texascourthelp.gov/resources/"
+      ]
+    },
+    {
+      "org_id": "trla",
+      "name": "Texas RioGrande Legal Aid (TRLA)",
+      "coverage": "68 counties across Southwest Texas (covering one-third of the U.S.–Mexico border)",
+      "phones": {
+        "central_toll_free": "833-329-8752",
+        "legal_assistance_alt": "888-988-9996",
+        "program_phone": "956-447-4800"
+      },
+      "health_relevant_services": [
+        "Medical-Legal Partnership (including Mental Health MLP)",
+        "Health Law, Medicaid, Medicare, and disability benefits",
+        "Migrant farmworker and rural disaster benefits",
+        "Bilingual English/Spanish services"
+      ],
+      "source_urls": [
+        "https://texaslawhelp.org/directory/trla",
+        "https://www.texascourthelp.gov/resources/"
+      ]
+    }
+  ]
+}

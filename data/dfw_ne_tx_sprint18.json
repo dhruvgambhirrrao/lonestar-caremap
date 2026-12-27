@@ -1,0 +1,357 @@
+{
+  "sprint": "Sprint 18 (v1.3)",
+  "region": "DFW Metroplex & Northeast Texas",
+  "counties_added": [
+    "Dallas County",
+    "Tarrant County",
+    "Collin County",
+    "Smith County",
+    "Gregg County"
+  ],
+  "verified_date": "2026-12-25",
+  "clinics": [
+    {
+      "name": "Foremost Family Health Centers — Martin Luther King Jr. Clinic",
+      "type": "FQHC",
+      "region": "North Texas",
+      "county": "Dallas County",
+      "city": "Dallas",
+      "address": "2922-B Martin Luther King Jr. Blvd., Dallas, TX 75215",
+      "phone": "(214) 426-3645",
+      "altPhone": "After-Hours Advice: (214) 360-2963",
+      "hours": "Mon–Tue & Thu 8:00 AM–5:00 PM, Wed 8:00 AM–7:00 PM, Fri 8:00 AM–1:00 PM",
+      "saturday": false,
+      "slidingFee": "FQHC sliding-fee discount program (qualify for $10 visits based on household size & income); Certified Application Counselors on site.",
+      "services": [
+        "Primary Care",
+        "Dental",
+        "OB/GYN",
+        "Behavioral Health",
+        "Telehealth",
+        "Extended Hours (Wed until 7 PM)",
+        "Bilingual EN/ES"
+      ],
+      "notes": "South Dallas FQHC flagship with $10 sliding-fee visits, Wednesday evening hours, and 24/7 after-hours advice line.",
+      "url": "https://foremostfhc.org/"
+    },
+    {
+      "name": "Foremost Family Health Centers — Balch Springs Clinic",
+      "type": "FQHC",
+      "region": "North Texas",
+      "county": "Dallas County",
+      "city": "Balch Springs",
+      "address": "3515 Shepherd Ln., Balch Springs, TX 75180",
+      "phone": "(214) 426-3645",
+      "altPhone": "After-Hours Advice: (214) 360-2963",
+      "hours": "Mon 8:00 AM–6:00 PM, Tue–Thu 8:00 AM–4:30 PM, Fri 8:00 AM–2:30 PM",
+      "saturday": false,
+      "slidingFee": "FQHC sliding-fee discount program (qualify for $10 visits with proof of income & household size).",
+      "services": [
+        "Primary Care",
+        "Family Medicine",
+        "Preventive Care",
+        "Extended Hours (Mon until 6 PM)",
+        "Bilingual EN/ES"
+      ],
+      "notes": "Southeast Dallas County FQHC serving uninsured families across Balch Springs and Mesquite.",
+      "url": "https://foremostfhc.org/patient-information/"
+    },
+    {
+      "name": "Los Barrios Unidos Community Clinic — West Dallas (Singleton)",
+      "type": "FQHC",
+      "region": "North Texas",
+      "county": "Dallas County",
+      "city": "Dallas",
+      "address": "809 Singleton Blvd., Dallas, TX 75212",
+      "phone": "(214) 540-0300",
+      "altPhone": "Pediatric Dental: (214) 651-8693",
+      "hours": "Mon–Fri 7:00 AM–5:00 PM",
+      "saturday": false,
+      "slidingFee": "FQHC sliding-fee primary care, pediatrics, women's health, WIC & dental for uninsured Dallas residents.",
+      "services": [
+        "Primary Care",
+        "Pediatrics",
+        "Women's Health",
+        "Dental",
+        "WIC",
+        "Bilingual EN/ES"
+      ],
+      "notes": "Historic West Dallas bilingual FQHC opening early at 7:00 AM for working families.",
+      "url": "https://vickerymeadowna.org/wp-content/uploads/2022/11/English-Updated-VM-Medical-and-Dental10-31-22.pdf"
+    },
+    {
+      "name": "The Agape Clinic (Baxter-Crowley Health & Wellness Center)",
+      "type": "Charity Clinic",
+      "region": "North Texas",
+      "county": "Dallas County",
+      "city": "Dallas",
+      "address": "4104 Junius St., Dallas, TX 75246",
+      "phone": "(972) 707-7782",
+      "hours": "Mon–Fri 8:00 AM–3:00 PM, Sat 9:00 AM–2:00 PM (appointment preferred)",
+      "saturday": true,
+      "slidingFee": "Free/donation-based charity clinic for uninsured patients; no income verification required.",
+      "services": [
+        "Primary Care",
+        "Chronic Disease Management",
+        "Saturday Hours",
+        "Bilingual EN/ES"
+      ],
+      "notes": "East Dallas charity clinic offering Saturday care with no income-verification barrier.",
+      "url": "https://npin.cdc.gov/organization/agape-clinic"
+    },
+    {
+      "name": "HHM Health — Vickery Health Center",
+      "type": "FQHC",
+      "region": "North Texas",
+      "county": "Dallas County",
+      "city": "Dallas",
+      "address": "5750 Pineland Dr., 3rd Fl., Dallas, TX 75231",
+      "phone": "(214) 221-0855",
+      "hours": "Mon–Fri 8:00 AM–5:00 PM (Enrollment Mon–Fri 8:00 AM–4:30 PM)",
+      "saturday": false,
+      "slidingFee": "FQHC sliding-fee scale for uninsured, underinsured, and refugee/immigrant families in North Dallas.",
+      "services": [
+        "Primary Care",
+        "Pediatrics",
+        "Women's Health",
+        "Behavioral Health",
+        "Dental",
+        "Vision",
+        "Bilingual EN/ES"
+      ],
+      "notes": "Comprehensive Vickery Meadow FQHC hub offering medical, dental, behavioral health, and vision under one roof.",
+      "url": "https://vickerymeadowna.org/wp-content/uploads/2022/11/English-Updated-VM-Medical-and-Dental10-31-22.pdf"
+    },
+    {
+      "name": "North Texas Area Community Health Centers (NTACHC) — Northside",
+      "type": "FQHC",
+      "region": "North Texas",
+      "county": "Tarrant County",
+      "city": "Fort Worth",
+      "address": "2332 Beverly Hills Dr., Fort Worth, TX 76114",
+      "phone": "(817) 625-4254",
+      "hours": "Mon–Thu 7:20 AM–7:00 PM, Fri 7:20 AM–6:30 PM",
+      "saturday": false,
+      "slidingFee": "FQHC sliding-fee primary & behavioral care for uninsured Tarrant County families.",
+      "services": [
+        "Primary Care",
+        "Pediatrics",
+        "Behavioral Health",
+        "Extended Hours (until 7 PM)",
+        "Bilingual EN/ES"
+      ],
+      "notes": "Major Fort Worth FQHC offering early-morning 7:20 AM and weeknight 7:00 PM access.",
+      "url": "https://ntachc.org/locations/"
+    },
+    {
+      "name": "North Texas Area Community Health Centers (NTACHC) — Southeast",
+      "type": "FQHC",
+      "region": "North Texas",
+      "county": "Tarrant County",
+      "city": "Fort Worth",
+      "address": "2909 Mitchell Blvd., Fort Worth, TX 76105",
+      "phone": "(817) 625-4254",
+      "hours": "Mon–Fri 7:40 AM–5:00 PM",
+      "saturday": false,
+      "slidingFee": "FQHC sliding-fee discount program based on household income & family size.",
+      "services": [
+        "Primary Care",
+        "Chronic Disease Management",
+        "Behavioral Health",
+        "Bilingual EN/ES"
+      ],
+      "notes": "Southeast Fort Worth neighborhood FQHC serving high-uninsured Tarrant County zip codes.",
+      "url": "https://ntachc.org/locations/"
+    },
+    {
+      "name": "North Texas Area Community Health Centers (NTACHC) — Arlington",
+      "type": "FQHC",
+      "region": "North Texas",
+      "county": "Tarrant County",
+      "city": "Arlington",
+      "address": "1001 N Waldrop Dr., Ste. 708, Arlington, TX 76012",
+      "phone": "(817) 625-4254",
+      "hours": "Mon–Fri 7:20 AM–5:20 PM",
+      "saturday": false,
+      "slidingFee": "FQHC sliding-fee primary, pediatric & counseling care for uninsured patients.",
+      "services": [
+        "Primary Care",
+        "Pediatrics",
+        "Behavioral Health",
+        "Bilingual EN/ES"
+      ],
+      "notes": "Arlington FQHC site providing early-morning weekday appointments.",
+      "url": "https://ntachc.org/locations/"
+    },
+    {
+      "name": "Mission Arlington — Dr. Bob Mann Medical Clinic",
+      "type": "Charity Clinic",
+      "region": "North Texas",
+      "county": "Tarrant County",
+      "city": "Arlington",
+      "address": "210 W South St., Arlington, TX 76010",
+      "phone": "(817) 277-9597",
+      "altPhone": "Mission Arlington Main: (817) 277-6620",
+      "hours": "Mon–Fri 9:00 AM–5:00 PM & Tue evenings at 6:00 PM (first-come, first-served)",
+      "saturday": false,
+      "slidingFee": "Free volunteer charity medical & dental clinic for uninsured Tarrant County residents.",
+      "services": [
+        "Primary Care",
+        "Walk-In First-Come First-Served",
+        "Dental Clinic",
+        "Tuesday Evening Clinic",
+        "Bilingual EN/ES"
+      ],
+      "notes": "Longstanding free Arlington walk-in charity clinic with Tuesday evening hours and volunteer physicians.",
+      "url": "https://missionarlington.org/bob-mann-medical-clinic/"
+    },
+    {
+      "name": "Health Services of North Texas (HSNT) — Plano Clinic",
+      "type": "FQHC",
+      "region": "North Texas",
+      "county": "Collin County",
+      "city": "Plano",
+      "address": "5501 Independence Pkwy., Ste. 110, Plano, TX 75023",
+      "phone": "(940) 381-1501",
+      "hours": "Mon–Fri 8:00 AM–12:00 PM, 1:00 PM–5:00 PM",
+      "saturday": false,
+      "slidingFee": "FQHC sliding-fee scale for uninsured Collin County adults and children.",
+      "services": [
+        "Primary Care",
+        "Family Practice",
+        "Pediatrics",
+        "Chronic Disease / CKM",
+        "Bilingual EN/ES"
+      ],
+      "notes": "Primary Collin County FQHC serving uninsured families across Plano and Richardson.",
+      "url": "https://healthservicesntx.org/locations/"
+    },
+    {
+      "name": "Health Services of North Texas (HSNT) — Wylie Medical & Pediatric Center",
+      "type": "FQHC",
+      "region": "North Texas",
+      "county": "Collin County",
+      "city": "Wylie",
+      "address": "303 S Hwy 78, Ste. 106, Wylie, TX 75098",
+      "phone": "(940) 381-1501",
+      "altPhone": "Pediatric Direct: (972) 801-9689",
+      "hours": "Mon–Fri 8:00 AM–6:00 PM (closed 12:00–1:00 PM)",
+      "saturday": false,
+      "slidingFee": "FQHC sliding-fee scale based on income & household size; accepts uninsured patients.",
+      "services": [
+        "Primary Care",
+        "Pediatrics",
+        "Extended Hours (until 6 PM)",
+        "Bilingual EN/ES"
+      ],
+      "notes": "Eastern Collin County FQHC extending sliding-fee care until 6:00 PM on weekdays.",
+      "url": "https://healthservicesntx.org/locations-wylie/"
+    },
+    {
+      "name": "Bethesda Health Clinic — Tyler",
+      "type": "Charity Clinic",
+      "region": "East Texas",
+      "county": "Smith County",
+      "city": "Tyler",
+      "address": "409 W Ferguson St., Tyler, TX 75702",
+      "phone": "(903) 596-8353",
+      "hours": "Mon–Thu 8:00 AM–5:00 PM, Fri 8:00 AM–1:00 PM",
+      "saturday": false,
+      "slidingFee": "Low-cost faith-based charity medical, dental & mental health clinic for uninsured working adults in Smith County.",
+      "services": [
+        "Primary Care",
+        "Dental",
+        "Mental Health",
+        "Chronic Disease / CKM",
+        "Bilingual EN/ES"
+      ],
+      "notes": "Flagship Smith County charity clinic with daily Spanish-speaking staff/volunteers and dental care.",
+      "url": "https://bethesdaclinic.org/"
+    },
+    {
+      "name": "Special Health Resources — Tyler Clinic",
+      "type": "FQHC",
+      "region": "East Texas",
+      "county": "Smith County",
+      "city": "Tyler",
+      "address": "4519 Troup Hwy., Tyler, TX 75703",
+      "phone": "(903) 234-0776",
+      "hours": "Mon–Fri 8:00 AM–5:00 PM (call for scheduling)",
+      "saturday": false,
+      "slidingFee": "FQHC sliding-fee primary & preventive care for uninsured Northeast Texas residents.",
+      "services": [
+        "Primary Care",
+        "Preventive Care",
+        "Chronic Care",
+        "Bilingual EN/ES"
+      ],
+      "notes": "Smith County FQHC expanding affordable adult and family care in Tyler.",
+      "url": "https://www.specialhealth.org/locations/all-locations"
+    },
+    {
+      "name": "Wellness Pointe — Longview Main Clinic",
+      "type": "FQHC",
+      "region": "East Texas",
+      "county": "Gregg County",
+      "city": "Longview",
+      "address": "1107 E Marshall Ave., Longview, TX 75601",
+      "phone": "(903) 758-2610",
+      "altPhone": "Direct: (903) 212-4679",
+      "hours": "Mon, Wed, Fri 8:00 AM–5:00 PM; Tue & Thu extended until 6:00 PM–7:00 PM (varies by department)",
+      "saturday": false,
+      "slidingFee": "FQHC sliding-fee scale & insurance enrollment assistance; no patient turned away for inability to pay.",
+      "services": [
+        "Primary Care",
+        "OB/GYN",
+        "Pediatrics",
+        "Dental",
+        "Optometry",
+        "Behavioral Health",
+        "Extended Hours (Thu until 7 PM)",
+        "Bilingual EN/ES"
+      ],
+      "notes": "Multi-specialty Gregg County FQHC hub with OB/GYN, dental, optometry, and evening hours.",
+      "url": "https://wellnesspointe.org/locations/longview-main/"
+    },
+    {
+      "name": "Wellness Pointe — Longview Downtown Clinic",
+      "type": "FQHC",
+      "region": "East Texas",
+      "county": "Gregg County",
+      "city": "Longview",
+      "address": "425 N Fredonia St., Longview, TX 75601",
+      "phone": "(903) 758-2610",
+      "hours": "Family Med: Mon–Wed & Fri 8:00 AM–5:00 PM, Thu 8:00 AM–7:00 PM; Mental Health: Mon–Fri 8:00 AM–5:00 PM",
+      "saturday": false,
+      "slidingFee": "FQHC sliding-fee family medicine & behavioral health counseling.",
+      "services": [
+        "Primary Care",
+        "Behavioral Health",
+        "Extended Hours (Thu until 7 PM)",
+        "Bilingual EN/ES"
+      ],
+      "notes": "Downtown Longview FQHC offering integrated primary care and mental health with Thursday evening hours.",
+      "url": "https://wellnesspointe.org/locations/longview-downtown/"
+    },
+    {
+      "name": "Special Health Resources — Longview Care Clinic",
+      "type": "FQHC",
+      "region": "East Texas",
+      "county": "Gregg County",
+      "city": "Longview",
+      "address": "409 N 6th St., Longview, TX 75601",
+      "phone": "(903) 234-8808",
+      "hours": "Mon–Fri 8:00 AM–5:00 PM (call for scheduling)",
+      "saturday": false,
+      "slidingFee": "FQHC sliding-fee medical & chronic care for uninsured Gregg County residents.",
+      "services": [
+        "Primary Care",
+        "Chronic Disease Management",
+        "Preventive Care",
+        "Bilingual EN/ES"
+      ],
+      "notes": "Core Gregg County FQHC clinic serving uninsured and underinsured East Texas adults.",
+      "url": "https://www.specialhealth.org/jim-meyer/home/"
+    }
+  ]
+}

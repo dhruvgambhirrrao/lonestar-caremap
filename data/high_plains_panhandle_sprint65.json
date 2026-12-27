@@ -1,0 +1,79 @@
+{
+  "metadata": {
+    "sprint": 65,
+    "version": "v9.2",
+    "title": "High Plains & Panhandle Frontier Deserts Expansion",
+    "status": "Commit-Ready Staged JSON",
+    "new_clinics_count": 4,
+    "new_counties": [
+      "Sherman County",
+      "Briscoe County",
+      "Crosby County"
+    ],
+    "new_deserts": [
+      {
+        "county": "Briscoe County",
+        "desert_number": 32,
+        "verification_url": "https://rhtcompass.com/tx/counties/briscoe"
+      }
+    ]
+  },
+  "clinics": [
+    {
+      "name": "Stratford Family Medical Clinic (Stratford Hospital District)",
+      "county": "Sherman County",
+      "region": "Panhandle & Plains",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "1119 Beaver Rd., Stratford, TX 79084",
+      "phone": "(806) 396-5583",
+      "hours": "Mon–Thu 8:00 AM–5:00 PM; Fri 8:00 AM–12:00 PM (Walk-In)",
+      "eligibility": "Community-owned hospital-district primary care & integrated pharmacy serving Sherman County",
+      "services": ["Primary Care", "Pediatrics", "Diabetes & Hypertension", "On-Site Lab", "Integrated Pharmacy"],
+      "lat": 36.3361,
+      "lng": -102.0721,
+      "url": "https://shdistrict.com/clinic"
+    },
+    {
+      "name": "Cogdell Clinic Briscoe County (W.J. Mangold Memorial RHC)",
+      "county": "Briscoe County",
+      "region": "Panhandle & Plains",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "701 W. Commerce St., Silverton, TX 79257",
+      "phone": "(806) 475-5800",
+      "hours": "Mon–Thu 8:00 AM–5:00 PM (lunch 12:00–1:00 PM); Fri 8:00 AM–12:00 PM",
+      "eligibility": "Federally designated RHC serving Briscoe County (Zero-Hospital Desert #32); walk-ins & new patients welcomed",
+      "services": ["Primary Care", "Lab & X-Ray", "EKG", "On-Site Retail Pharmacy", "Walk-In Care"],
+      "lat": 34.4726,
+      "lng": -101.3049,
+      "url": "https://www.mangoldmemorial.org/getpage.php?name=Cogdell_Clinic_Briscoe"
+    },
+    {
+      "name": "Crosbyton Clinic Hospital — Rural Health Clinic",
+      "county": "Crosby County",
+      "region": "Panhandle & Plains",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "710 W. Main St., Crosbyton, TX 79322",
+      "phone": "(806) 675-2382",
+      "hours": "Mon–Fri 8:30 AM–5:00 PM (Emergency 24/7)",
+      "eligibility": "Community hospital clinic offering Charity Care & Indigent Care programs for Crosby County",
+      "services": ["Primary Care", "Outpatient Services", "Charity & Indigent Care", "Emergency Backup"],
+      "lat": 33.6584,
+      "lng": -101.2465,
+      "url": "https://crosbytonclinichospital.com/contact-us/"
+    },
+    {
+      "name": "Fox Rural Health Clinic (Childress Regional Medical Center)",
+      "county": "Childress County",
+      "region": "Panhandle & Plains",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "1001 US Hwy. 83 N., Childress, TX 79201",
+      "phone": "(940) 937-3636",
+      "hours": "Mon–Fri 8:00 AM–7:00 PM; Sat 9:00 AM–3:00 PM; Sun 1:00 PM–5:00 PM",
+      "eligibility": "Hospital-affiliated Rural Health Clinic with 7-day extended hours serving Childress & Hall Counties",
+      "services": ["Primary Care", "Extended Evening Care", "Weekend Clinic", "Chronic Care"],
+      "lat": 34.4395,
+      "lng": -100.2054,
+      "url": "https://memphistexas.gov/medical-facilities"
+    }
+  ]
+}

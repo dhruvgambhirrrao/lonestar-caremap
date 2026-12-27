@@ -1,0 +1,68 @@
+{
+  "dataset_id": "texas_rural_senior_ltc_pace_aaa_sprint109",
+  "sprint": 109,
+  "release_candidate": "v12.0-rc9",
+  "generated_date": "2026-12-27",
+  "title": "Texas Rural Senior, Home Health & Long-Term Care Access Layer (AAA, STAR+PLUS HCBS & PACE)",
+  "programs": [
+    {
+      "program_id": "tx_hhsc_aaa",
+      "name": "Texas Area Agencies on Aging (AAA)",
+      "network_size": "28 regional Area Agencies on Aging statewide",
+      "eligibility": "Texans age 60 and older, plus family caregivers and grandparents raising grandchildren",
+      "services": [
+        "Information, referral, and assistance",
+        "Benefits counseling and legal assistance",
+        "Care coordination and caregiver support",
+        "In-home support services and nutrition/meals",
+        "Long-Term Care Ombudsman Program"
+      ],
+      "hotlines": {
+        "aaa_and_medicare": "800-252-9240",
+        "adrc_no_wrong_door": "855-937-2372 (855-YES-ADRC)"
+      },
+      "source_urls": [
+        "https://www.hhs.texas.gov/providers/long-term-care-providers/area-agencies-aging-aaa",
+        "https://www.hhs.texas.gov/services/aging"
+      ]
+    },
+    {
+      "program_id": "tx_star_plus_hcbs",
+      "name": "STAR+PLUS & STAR+PLUS Home and Community Based Services (HCBS) Waiver",
+      "eligibility": "Texas Medicaid-eligible adults with disabilities or age 65+ (including Medicare-Medicaid dual eligibles); HCBS waiver for individuals meeting nursing facility level of care who choose to live at home",
+      "covered_services": [
+        "Service coordination and primary/specialty medical care",
+        "Nonemergency Medical Transportation (NEMT)",
+        "Personal assistance services, Day Activity and Health Services (DAHS), Community First Choice (CFC)",
+        "HCBS Waiver: home-delivered meals, minor home modifications, adaptive aids, nursing, respite care, PT/OT/speech therapy, assisted living, and nursing-facility transition assistance"
+      ],
+      "source_urls": [
+        "https://www.hhs.texas.gov/services/health/medicaid-chip/medicaid-chip-members/starplus"
+      ]
+    },
+    {
+      "program_id": "tx_pace",
+      "name": "Program of All-Inclusive Care for the Elderly (PACE)",
+      "eligibility": "Adults age 55+ with chronic medical/functional impairments meeting nursing facility medical necessity criteria, residing in a PACE service area, and SSI/Medicaid-eligible (no co-payment unless admitted to a nursing facility)",
+      "active_texas_sites": [
+        {
+          "site": "Bienvivir Senior Health Services",
+          "city": "El Paso, TX"
+        },
+        {
+          "site": "The Basics at Jan Werner",
+          "city": "Amarillo, TX"
+        },
+        {
+          "site": "Silver Star Health Network",
+          "city": "Lubbock, TX"
+        }
+      ],
+      "program_contact": "512-487-3450",
+      "source_urls": [
+        "https://www.hhs.texas.gov/providers/long-term-care-providers/program-all-inclusive-care-elderly",
+        "https://fhb.hhs.texas.gov/handbooks/medicaid-elderly-people-disabilities-handbook/o-2100-program-all-inclusive-care-elderly"
+      ]
+    }
+  ]
+}

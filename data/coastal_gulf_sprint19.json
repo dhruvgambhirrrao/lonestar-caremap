@@ -1,0 +1,360 @@
+{
+  "sprint": "Sprint 19 \u2014 Coastal Bend & Gulf Coast Safety-Net Expansion (v1.4)",
+  "region": "Coastal Bend & Gulf Coast",
+  "counties_added": [
+    "Nueces County",
+    "San Patricio County",
+    "Galveston County",
+    "Jefferson County",
+    "Brazoria County"
+  ],
+  "verified_date": "2026-12-25",
+  "clinics": [
+    {
+      "name": "Amistad Community Health Center \u2014 Corpus Christi Main (Brownlee)",
+      "type": "FQHC",
+      "region": "Coastal Bend & Gulf Coast",
+      "county": "Nueces County",
+      "city": "Corpus Christi",
+      "address": "1533 S Brownlee Blvd., Corpus Christi, TX 78404",
+      "phone": "(361) 884-2242",
+      "altPhone": "Medication Assistance (361) 886-3014 \u00b7 Diabetes Ed (361) 886-3020",
+      "hours": "Mon\u2013Thu 8:00 AM\u20138:00 PM; Fri 8:00 AM\u20135:00 PM; Sat 9:00 AM\u20132:00 PM",
+      "saturday": true,
+      "slidingFee": "HRSA FQHC sliding-fee scale for uninsured Nueces County residents; Medication Assistance Program available.",
+      "services": [
+        "Primary Care",
+        "Pediatrics",
+        "Dental",
+        "Women's Health",
+        "Behavioral Health",
+        "Diabetes Education",
+        "Medication Assistance"
+      ],
+      "notes": "Extended weekday evening & Saturday hours; bilingual EN/ES; dedicated Medication Assistance and Diabetes Education programs.",
+      "url": "https://amistadchc.com/amistad-health-corpus-christi/"
+    },
+    {
+      "name": "Amistad Community Health Center \u2014 Robstown Clinic",
+      "type": "FQHC",
+      "region": "Coastal Bend & Gulf Coast",
+      "county": "Nueces County",
+      "city": "Robstown",
+      "address": "814 E Main Ave., Robstown, TX 78380",
+      "phone": "(361) 886-3040",
+      "altPhone": "(361) 884-2242",
+      "hours": "Mon\u2013Fri 8:00 AM\u20135:00 PM",
+      "saturday": false,
+      "slidingFee": "HRSA FQHC sliding-fee scale for uninsured western Nueces County residents.",
+      "services": [
+        "Primary Care",
+        "Chronic Disease Management",
+        "Preventive Care"
+      ],
+      "notes": "Serves rural western Nueces County and agricultural communities around Robstown; bilingual EN/ES.",
+      "url": "https://amistadchc.com/"
+    },
+    {
+      "name": "Amistad Community Health Center \u2014 Kids Clinic (Southside)",
+      "type": "FQHC",
+      "region": "Coastal Bend & Gulf Coast",
+      "county": "Nueces County",
+      "city": "Corpus Christi",
+      "address": "7017 S Staples St., Ste. 101, Corpus Christi, TX 78413",
+      "phone": "(361) 994-7255",
+      "altPhone": "(361) 884-2242",
+      "hours": "Mon\u2013Thu 8:00 AM\u20139:00 PM; Fri 8:00 AM\u20135:00 PM; Sat 10:00 AM\u20132:00 PM",
+      "saturday": true,
+      "slidingFee": "HRSA FQHC sliding-fee scale for uninsured children; Medicaid & CHIP accepted.",
+      "services": [
+        "Pediatrics",
+        "Immunizations",
+        "Well-Child Visits",
+        "Sick Visits"
+      ],
+      "notes": "Extended late-evening pediatric care until 9:00 PM Mon\u2013Thu plus Saturday hours; uninsured, CHIP, and Medicaid welcome.",
+      "url": "https://amistadchc.com/"
+    },
+    {
+      "name": "Mission of Mercy \u2014 Texas Medical Center (Corpus Christi)",
+      "type": "Charity",
+      "region": "Coastal Bend & Gulf Coast",
+      "county": "Nueces County",
+      "city": "Corpus Christi",
+      "address": "2421 Ayers St., Corpus Christi, TX 78404",
+      "phone": "(361) 883-5500",
+      "altPhone": "",
+      "hours": "Mon\u2013Thu 8:00 AM\u20135:00 PM; Fri 8:00 AM\u201312:00 PM",
+      "saturday": false,
+      "slidingFee": "100% free ($0) medical visits and free prescription medications for uninsured Coastal Bend residents.",
+      "services": [
+        "Primary Care",
+        "Chronic Disease Management",
+        "Free Prescription Medications"
+      ],
+      "notes": "Provides completely free ($0) healthcare and free prescription medications to uninsured Coastal Bend residents.",
+      "url": "https://www.amissionofmercy.org/texas/"
+    },
+    {
+      "name": "Amistad Community Health Center \u2014 Aransas Pass Clinic",
+      "type": "FQHC",
+      "region": "Coastal Bend & Gulf Coast",
+      "county": "San Patricio County",
+      "city": "Aransas Pass",
+      "address": "1711 W Wheeler Ave., #1, Aransas Pass, TX 78336",
+      "phone": "(361) 886-3025",
+      "altPhone": "(361) 884-2242",
+      "hours": "Mon & Thu 8:00 AM\u20138:00 PM; Tue, Wed & Fri 8:00 AM\u20135:00 PM",
+      "saturday": false,
+      "slidingFee": "HRSA FQHC sliding-fee scale for uninsured San Patricio & Aransas County residents.",
+      "services": [
+        "Primary Care",
+        "Pediatrics",
+        "Preventive Care",
+        "Chronic Disease Management"
+      ],
+      "notes": "Coastal Bend rural FQHC serving San Patricio and Aransas County residents with Mon/Thu evening hours.",
+      "url": "https://amistadchc.com/"
+    },
+    {
+      "name": "Coastal Health & Wellness \u2014 Texas City Clinic (Mid-County Annex)",
+      "type": "FQHC",
+      "region": "Coastal Bend & Gulf Coast",
+      "county": "Galveston County",
+      "city": "Texas City",
+      "address": "9850-C Emmett F. Lowry Expy., Texas City, TX 77591",
+      "phone": "(409) 938-2234",
+      "altPhone": "Pharmacy (409) 978-4219 \u00b7 Indigent Care (409) 949-3439",
+      "hours": "Mon\u2013Fri 8:00 AM\u20135:00 PM (2nd Wed opens 1:00 PM)",
+      "saturday": false,
+      "slidingFee": "HRSA FQHC sliding-fee scale; Galveston County Indigent Health Care Program (CIHCP) & PAP referrals.",
+      "services": [
+        "Primary Care",
+        "Dental",
+        "Behavioral Health",
+        "Pharmacy Services",
+        "Telemedicine",
+        "Indigent Care Enrollment"
+      ],
+      "notes": "Same-day appointments & phone/telemedicine visits; Galveston County Indigent Program (CIHCP) enrollment & PAP referrals.",
+      "url": "https://www.coastalhw.org/location-hours"
+    },
+    {
+      "name": "Coastal Health & Wellness \u2014 Galveston Clinic (Island Community Center)",
+      "type": "FQHC",
+      "region": "Coastal Bend & Gulf Coast",
+      "county": "Galveston County",
+      "city": "Galveston",
+      "address": "4700 Broadway F100, Galveston, TX 77551",
+      "phone": "(409) 938-2234",
+      "altPhone": "Enabling Services (409) 978-4216",
+      "hours": "Mon\u2013Fri 8:00 AM\u20135:00 PM (2nd Wed opens 1:00 PM)",
+      "saturday": false,
+      "slidingFee": "HRSA FQHC sliding-fee scale; Galveston County Indigent Health Care Program (CIHCP) welcome.",
+      "services": [
+        "Primary Care",
+        "Dental",
+        "Behavioral Health",
+        "Telemedicine"
+      ],
+      "notes": "Galveston Island FQHC site offering medical, dental, same-day sick visits, and telemedicine on a sliding-fee scale.",
+      "url": "https://www.coastalhw.org/location-hours/contact-us"
+    },
+    {
+      "name": "St. Vincent's House \u2014 HOPE Free Clinic (UTMB Partner)",
+      "type": "Charity",
+      "region": "Coastal Bend & Gulf Coast",
+      "county": "Galveston County",
+      "city": "Galveston",
+      "address": "2817 Postoffice St., Galveston, TX 77550",
+      "phone": "(409) 765-2242",
+      "altPhone": "Main Office & Transit (409) 763-8521",
+      "hours": "Mon\u2013Fri 8:00 AM\u20134:00 PM; UTMB Evening Tue & Thu 4:30 PM\u20137:00 PM; Sat 9:00 AM\u20131:00 PM",
+      "saturday": true,
+      "slidingFee": "100% free ($0) medical, dental extraction, counseling, and PT/OT care for uninsured Galveston residents.",
+      "services": [
+        "Primary Care",
+        "Dental Extractions",
+        "Mental Health Counseling",
+        "Physical & Occupational Therapy",
+        "Vision Referrals",
+        "Food Pantry"
+      ],
+      "notes": "Free ($0) care for uninsured; NP Day Clinic + UTMB Student-Directed Evening & Saturday Clinic; free diabetes testing supplies & transit help.",
+      "url": "https://www.stvhope.org/clinical-services"
+    },
+    {
+      "name": "Gulf Coast Health Center \u2014 Port Arthur Main Clinic",
+      "type": "FQHC",
+      "region": "Coastal Bend & Gulf Coast",
+      "county": "Jefferson County",
+      "city": "Port Arthur",
+      "address": "2548 Memorial Blvd., Port Arthur, TX 77640",
+      "phone": "(409) 983-1161",
+      "altPhone": "Toll-Free (877) 983-1161",
+      "hours": "Mon\u2013Sat 8:00 AM\u20138:00 PM",
+      "saturday": true,
+      "slidingFee": "HRSA FQHC sliding-fee scale for uninsured Jefferson County residents regardless of ability to pay.",
+      "services": [
+        "Primary Care",
+        "Pediatrics",
+        "Dental",
+        "Women's Health",
+        "Behavioral Health",
+        "Lab Services"
+      ],
+      "notes": "Extended 12-hour daily schedule (8 AM\u20138 PM, 6 days/week) anchoring the Golden Triangle safety net.",
+      "url": "https://gulfcoasthc.org/pages/gulf-coast-health-center-all-locations"
+    },
+    {
+      "name": "Gulf Coast Health Center \u2014 Port Arthur West Side Clinic",
+      "type": "FQHC",
+      "region": "Coastal Bend & Gulf Coast",
+      "county": "Jefferson County",
+      "city": "Port Arthur",
+      "address": "601B Rev. Dr. Ransom Howard St., Port Arthur, TX 77640",
+      "phone": "(409) 983-1161",
+      "altPhone": "Toll-Free (877) 983-1161",
+      "hours": "Mon\u2013Fri 8:00 AM\u20134:30 PM",
+      "saturday": false,
+      "slidingFee": "HRSA FQHC sliding-fee scale for uninsured West Side Port Arthur residents.",
+      "services": [
+        "Primary Care",
+        "Preventive Care",
+        "Chronic Disease Management"
+      ],
+      "notes": "Neighborhood FQHC access point serving West Side Port Arthur on a sliding-fee scale.",
+      "url": "https://gulfcoasthc.org/pages/gulf-coast-health-center-all-locations"
+    },
+    {
+      "name": "Gulf Coast Health Center \u2014 Beaumont Mobile Medical Unit (Antioch)",
+      "type": "FQHC",
+      "region": "Coastal Bend & Gulf Coast",
+      "county": "Jefferson County",
+      "city": "Beaumont",
+      "address": "3920 W Cardinal Dr., Beaumont, TX 77705",
+      "phone": "(409) 983-1161",
+      "altPhone": "Toll-Free (877) 983-1161",
+      "hours": "Thu 9:00 AM\u20133:00 PM",
+      "saturday": false,
+      "slidingFee": "HRSA FQHC sliding-fee scale family medical care for all area residents.",
+      "services": [
+        "Primary Care",
+        "Preventive Screenings",
+        "Family Medicine"
+      ],
+      "notes": "Weekly Thursday mobile family healthcare unit stationed at Antioch Missionary Baptist Church in South Beaumont.",
+      "url": "https://gulfcoasthc.org/pages/gulf-coast-health-center-mobile-medical-gulf-coast-clinic"
+    },
+    {
+      "name": "Legacy Community Health \u2014 Central Stagg (Beaumont)",
+      "type": "FQHC",
+      "region": "Coastal Bend & Gulf Coast",
+      "county": "Jefferson County",
+      "city": "Beaumont",
+      "address": "3455 Stagg Dr., Beaumont, TX 77701",
+      "phone": "(409) 242-2525",
+      "altPhone": "Appointments (832) 548-5000",
+      "hours": "Mon\u2013Fri 8:00 AM\u20135:00 PM; 1st & 3rd Sat 8:00 AM\u20134:00 PM",
+      "saturday": true,
+      "slidingFee": "HRSA FQHC sliding-fee scale for uninsured Jefferson County adults, children & OB/GYN patients.",
+      "services": [
+        "Adult Medicine",
+        "Pediatrics",
+        "OB/GYN",
+        "Behavioral Health",
+        "HIV/STI Testing"
+      ],
+      "notes": "Full-scope Beaumont FQHC with 1st & 3rd Saturday clinic hours; uninsured, Medicaid, and CHIP welcome.",
+      "url": "https://www.legacycommunityhealth.org/legacy-central-stagg/"
+    },
+    {
+      "name": "Legacy Community Health \u2014 Central Beaumont Clinic",
+      "type": "FQHC",
+      "region": "Coastal Bend & Gulf Coast",
+      "county": "Jefferson County",
+      "city": "Beaumont",
+      "address": "450 N 11th St., Beaumont, TX 77702",
+      "phone": "(409) 242-2525",
+      "altPhone": "Appointments (832) 548-5000",
+      "hours": "Mon\u2013Fri 8:00 AM\u20135:00 PM",
+      "saturday": false,
+      "slidingFee": "HRSA FQHC sliding-fee scale for uninsured Beaumont & Jefferson County primary care patients.",
+      "services": [
+        "Primary Care",
+        "Chronic Disease Management",
+        "Behavioral Health",
+        "Preventive Care"
+      ],
+      "notes": "Central Beaumont primary care clinic serving Jefferson County residents regardless of ability to pay.",
+      "url": "https://www.legacycommunityhealth.org/region/beaumont/"
+    },
+    {
+      "name": "Community Health Network \u2014 MyCHN Freeport",
+      "type": "FQHC",
+      "region": "Coastal Bend & Gulf Coast",
+      "county": "Brazoria County",
+      "city": "Freeport",
+      "address": "905 N Gulf Blvd., Freeport, TX 77541",
+      "phone": "(281) 824-1480",
+      "altPhone": "Text (888) 520-1466",
+      "hours": "Mon\u2013Fri 8:00 AM\u20136:00 PM; Sat 9:00 AM\u20133:00 PM (Virtual Care 7 days)",
+      "saturday": true,
+      "slidingFee": "HRSA FQHC sliding-fee scale for uninsured Brazoria County residents with on-site pharmacy.",
+      "services": [
+        "Primary Care",
+        "Dental",
+        "OB/GYN",
+        "Psychiatry",
+        "In-House Pharmacy",
+        "Virtual Care"
+      ],
+      "notes": "On-site pharmacy (Mon\u2013Fri 9 AM\u20135:30 PM, Sat 9 AM\u20133 PM), dental, OB/GYN, and 7-day virtual care.",
+      "url": "https://mychn.org/locations/mychn-freeport/"
+    },
+    {
+      "name": "Community Health Network \u2014 MyCHN Angleton",
+      "type": "FQHC",
+      "region": "Coastal Bend & Gulf Coast",
+      "county": "Brazoria County",
+      "city": "Angleton",
+      "address": "2020 E Mulberry St., Angleton, TX 77515",
+      "phone": "(281) 824-1480",
+      "altPhone": "Text (888) 520-1466",
+      "hours": "Mon\u2013Fri 8:00 AM\u20136:00 PM",
+      "saturday": false,
+      "slidingFee": "HRSA FQHC sliding-fee scale for uninsured Brazoria County residents with pharmacy pickup & delivery.",
+      "services": [
+        "Primary Care",
+        "Diabetes & Cholesterol Labs",
+        "Cancer Screenings",
+        "In-House Pharmacy",
+        "Telehealth"
+      ],
+      "notes": "Brazoria County seat FQHC with routine cardiometabolic lab work (diabetes, cholesterol) and prescription delivery.",
+      "url": "https://mychn.org/locations-services/"
+    },
+    {
+      "name": "Community Health Network \u2014 MyCHN Adoue (Alvin)",
+      "type": "FQHC",
+      "region": "Coastal Bend & Gulf Coast",
+      "county": "Brazoria County",
+      "city": "Alvin",
+      "address": "1111 W Adoue St., Alvin, TX 77511",
+      "phone": "(281) 824-1480",
+      "altPhone": "Text (888) 520-1466",
+      "hours": "Mon\u2013Fri 8:00 AM\u20136:00 PM; Sat 8:00 AM\u20133:00 PM",
+      "saturday": true,
+      "slidingFee": "HRSA FQHC sliding-fee scale for uninsured northern Brazoria County residents.",
+      "services": [
+        "Primary Care",
+        "Pediatrics",
+        "Preventive Care",
+        "Behavioral Health",
+        "Virtual Care"
+      ],
+      "notes": "Northern Brazoria County FQHC with Saturday hours (8 AM\u20133 PM) and same-day access.",
+      "url": "https://mychn.org/locations/"
+    }
+  ]
+}

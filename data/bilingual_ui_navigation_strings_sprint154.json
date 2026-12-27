@@ -1,0 +1,98 @@
+{
+  "metadata": {
+    "dataset_id": "bilingual_ui_navigation_strings_sprint154",
+    "title": "LoneStar CareMap Bilingual (English/Spanish) Patient Navigation Microcopy & Low-Literacy Triage Flow Spec",
+    "sprint": 154,
+    "release_candidate": "v17.0-rc2",
+    "languages": ["en-US", "es-MX"],
+    "reading_level_target": "6th-grade plain language (short sentences, active verbs, zero medical jargon)",
+    "last_verified": "2026-12-27",
+    "pii_contained": false
+  },
+  "global_banner": {
+    "emergency_notice": {
+      "en": "Life-threatening emergency? Call 911 now. Poison emergency? Call 1-800-222-1222 (free, 24/7). Mental health crisis? Call or text 988.",
+      "es": "¿Emergencia que pone en peligro la vida? Llame al 911 ahora. ¿Envenenamiento? Llame al 1-800-222-1222 (gratis, 24/7). ¿Crisis emocional? Llame o envíe un mensaje al 988."
+    },
+    "privacy_promise": {
+      "en": "No account needed. We do not collect your name, immigration status, or health details.",
+      "es": "No necesita cuenta. No recopilamos su nombre, estatus migratorio ni datos de salud."
+    }
+  },
+  "search_and_navigation": {
+    "search_placeholder": {
+      "en": "Enter your Texas county, city, or ZIP code (e.g., Starr, 78582)...",
+      "es": "Escriba su condado, ciudad o código postal en Texas (ej. Starr, 78582)..."
+    },
+    "language_toggle_label": {
+      "en": "Ver en Español",
+      "es": "View in English"
+    },
+    "skip_to_content": {
+      "en": "Skip to clinic results",
+      "es": "Saltar a los resultados de clínicas"
+    },
+    "no_results_fallback": {
+      "en": "No clinic found right inside this ZIP. Showing nearest sliding-fee clinics in neighboring counties and 24/7 free hotlines.",
+      "es": "No encontramos clínicas en este código postal. Mostrando clínicas de tarifa variable en condados cercanos y líneas gratuitas 24/7."
+    }
+  },
+  "triage_guided_flows": [
+    {
+      "flow_id": "need_clinic_no_insurance",
+      "question_en": "Need a doctor or checkup without insurance?",
+      "question_es": "¿Necesita ver a un médico sin seguro médico?",
+      "steps": [
+        {
+          "step": 1,
+          "en": "Look for a Community Health Center (FQHC) or Rural Health Clinic with a sliding-fee scale based on household income.",
+          "es": "Busque un Centro de Salud Comunitario (FQHC) o Clínica de Salud Rural con tarifa variable según sus ingresos."
+        },
+        {
+          "step": 2,
+          "en": "Call before you go to ask what to bring (usually a photo ID and recent pay stub or income letter — never skip care if you lack a document).",
+          "es": "Llame antes de ir para preguntar qué llevar (por lo general una identificación y comprobante de ingresos — pregunte por opciones si no tiene algún documento)."
+        },
+        {
+          "step": 3,
+          "en": "You have the right to a free qualified medical interpreter at federally funded clinics and hospitals.",
+          "es": "Usted tiene derecho a un intérprete médico calificado y gratuito en clínicas y hospitales financiados con fondos federales."
+        }
+      ]
+    },
+    {
+      "flow_id": "child_vaccines_or_special_needs",
+      "question_en": "Need free or low-cost vaccines or specialty care for a child?",
+      "question_es": "¿Necesita vacunas gratuitas o de bajo costo o atención especial para un niño?",
+      "steps": [
+        {
+          "step": 1,
+          "en": "Children ages 0–18 who are uninsured, underinsured, on Medicaid, on CHIP, or AI/AN qualify for low-cost vaccines through Texas Vaccines for Children (TVFC). Call 800-252-9152.",
+          "es": "Los niños de 0 a 18 años sin seguro, con seguro limitado, en Medicaid, CHIP o indígenas estadounidenses/nativos de Alaska califican para vacunas de bajo costo en Texas Vaccines for Children (TVFC). Llame al 800-252-9152."
+        },
+        {
+          "step": 2,
+          "en": "For children age 20 or younger with long-term physical health conditions (or any age with cystic fibrosis) and income at or below 200% FPL, contact Texas HHSC CSHCN at 800-222-3986.",
+          "es": "Para jóvenes de 20 años o menos con condiciones físicas crónicas (o cualquier edad con fibrosis quística) e ingresos hasta el 200% del nivel federal de pobreza, llame a Texas HHSC CSHCN al 800-222-3986."
+        }
+      ]
+    },
+    {
+      "flow_id": "no_home_internet_telehealth",
+      "question_en": "Need private Wi-Fi or a telehealth room for a doctor video visit?",
+      "question_es": "¿Necesita Wi-Fi privado o una sala de telesalud para una consulta médica por video?",
+      "steps": [
+        {
+          "step": 1,
+          "en": "Ask your nearest Texas public library about private telehealth pods, study rooms, or free Wi-Fi hotspots.",
+          "es": "Pregunte en su biblioteca pública de Texas más cercana sobre cabinas privadas de telesalud, salas de estudio o préstamos de Wi-Fi gratuito."
+        },
+        {
+          "step": 2,
+          "en": "Library staff do not need to know your medical reason — only the time you need to reserve the room.",
+          "es": "El personal de la biblioteca no necesita saber el motivo médico de su visita — solo la hora en que necesita reservar la sala."
+        }
+      ]
+    }
+  ]
+}

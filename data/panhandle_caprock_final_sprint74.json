@@ -1,0 +1,58 @@
+{
+  "metadata": {
+    "sprint": 74,
+    "version": "v10.0-rc2",
+    "title": "Panhandle, Caprock & Red River Frontier Expansion",
+    "status": "Commit-Ready Staged JSON",
+    "new_clinics_count": 3,
+    "new_counties": [
+      "Dickens County",
+      "Oldham County",
+      "Archer County"
+    ]
+  },
+  "clinics": [
+    {
+      "name": "Spur Rural Health Clinic (Stonewall Memorial Hospital District)",
+      "county": "Dickens County",
+      "region": "Panhandle & Plains",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "907 E. Hill St., Spur, TX 79370",
+      "phone": "(940) 989-3551",
+      "hours": "Mon–Thu 8:00 AM–1:00 PM, 1:30 PM–5:15 PM; Fri 8:00 AM–12:00 PM",
+      "eligibility": "Medicare-certified Rural Health Clinic with same-day appointments, walk-ins & telehealth serving Dickens County",
+      "services": ["Primary Care", "Acute Illness Visits", "Diabetes & Hypertension", "Telehealth"],
+      "lat": 33.4757,
+      "lng": -100.8479,
+      "url": "https://www.stonewallhospital.org/rural-health-clinics/spur-rural-health-clinic/"
+    },
+    {
+      "name": "Family Care Clinic of Vega (Oldham County)",
+      "county": "Oldham County",
+      "region": "Panhandle & Plains",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "904 Main St. (Chamber of Commerce Office), Vega, TX 79092",
+      "phone": "(806) 570-1554",
+      "hours": "Thu 8:00 AM–6:00 PM",
+      "eligibility": "Rural Panhandle outreach clinic serving Vega & Oldham County residents; Medicaid, Medicare & self-pay",
+      "services": ["Primary Care", "Family Medicine", "Preventive Care"],
+      "lat": 35.2473,
+      "lng": -102.4282,
+      "url": "https://www.familycarepanhandle.com/copy-of-panhandle"
+    },
+    {
+      "name": "Archer Family Clinic (Olney Hamilton Hospital)",
+      "county": "Archer County",
+      "region": "North Texas",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "404 E. Chestnut St., Archer City, TX 76351",
+      "phone": "(940) 574-2580",
+      "hours": "Mon–Thu 8:00 AM–5:00 PM",
+      "eligibility": "Hospital-district Rural Health Clinic staffed by board-certified family physicians & NP serving Archer County",
+      "services": ["Primary Care", "Family Medicine", "Preventive Care", "Chronic Care"],
+      "lat": 33.5948,
+      "lng": -98.6226,
+      "url": "https://olneyhamiltonhospital.com/services/archer-family-clinic/"
+    }
+  ]
+}

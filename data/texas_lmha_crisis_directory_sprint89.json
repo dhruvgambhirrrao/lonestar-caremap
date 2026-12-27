@@ -1,0 +1,26 @@
+{
+  "sprint": "Sprint 89",
+  "release_tag": "v11.0-rc2",
+  "module": "Texas Rural Behavioral Health & 24/7 LMHA Crisis Hotline Directory",
+  "verified_date": "2026-12-26",
+  "statewide_lmha_count": 39,
+  "hhsc_directory_url": "https://www.hhs.texas.gov/services/mental-health-substance-use/mental-health-substance-use-resources/find-your-local-mental-health-or-behavioral-health-authority",
+  "hhsc_crisis_services_url": "https://www.hhs.texas.gov/providers/behavioral-health-services-providers-programs/crisis-services",
+  "rural_and_regional_lmhas": [
+    {"name": "ACCESS", "crisis_24_7": "800-621-1693", "main_phone": "903-589-9000", "counties": ["Anderson", "Cherokee"]},
+    {"name": "Andrews Center Behavioral Healthcare System", "crisis_24_7": "877-934-2131", "main_phone": "903-597-1351", "counties": ["Henderson", "Rains", "Smith", "Van Zandt", "Wood"]},
+    {"name": "Betty Hardwick Center", "crisis_24_7": "800-758-3344", "main_phone": "325-690-5100", "counties": ["Callahan", "Jones", "Shackelford", "Stephens", "Taylor"]},
+    {"name": "Bluebonnet Trails Community Services", "crisis_24_7": "800-841-1255", "main_phone": "844-309-6385", "counties": ["Bastrop", "Burnet", "Caldwell", "Fayette", "Gonzales", "Guadalupe", "Lee", "Williamson"], "url": "https://bbtrails.org/crisis-services/"},
+    {"name": "Border Region Behavioral Health Center", "crisis_24_7": "800-643-1102", "main_phone": "956-794-3000", "counties": ["Jim Hogg", "Starr", "Webb", "Zapata"]},
+    {"name": "Burke Center", "crisis_24_7": "800-392-8343", "main_phone": "936-639-1141", "counties": ["Angelina", "Houston", "Nacogdoches", "Newton", "Polk", "Sabine", "San Augustine", "San Jacinto", "Shelby", "Trinity", "Tyler"]},
+    {"name": "Camino Real Community Services", "crisis_24_7": "800-543-5750", "main_phone": "210-357-0300", "counties": ["Atascosa", "Dimmit", "Frio", "La Salle", "Karnes", "Maverick", "McMullen", "Wilson", "Zavala"]},
+    {"name": "Center for Life Resources", "crisis_24_7": "800-458-7788", "main_phone": "325-646-9574", "counties": ["Brown", "Coleman", "Comanche", "Eastland", "McCulloch", "Mills", "San Saba"]},
+    {"name": "Central Counties Services", "crisis_24_7": "800-888-4036", "main_phone": "254-298-7000", "counties": ["Bell", "Coryell", "Hamilton", "Lampasas", "Milam"]},
+    {"name": "Central Plains Center", "crisis_24_7": "800-687-1300", "main_phone": "806-293-2636", "counties": ["Bailey", "Briscoe", "Castro", "Floyd", "Hale", "Lamb", "Motley", "Parmer", "Swisher"]},
+    {"name": "Coastal Plains Community Center", "crisis_24_7": "800-841-6467", "main_phone": "361-777-3991", "counties": ["Aransas", "Bee", "Brooks", "Duval", "Jim Wells", "Kenedy", "Kleberg", "Live Oak", "San Patricio"]},
+    {"name": "Community Healthcore", "crisis_24_7": "800-832-1009", "main_phone": "903-758-2471", "counties": ["Bowie", "Cass", "Gregg", "Harrison", "Marion", "Panola", "Red River", "Rusk", "Upshur"]},
+    {"name": "Hill Country MHDD Centers", "crisis_24_7": "877-466-0660", "counties": ["Bandera", "Blanco", "Comal", "Edwards", "Gillespie", "Hays", "Kendall", "Kerr", "Kimble", "Kinney", "Llano", "Mason", "Medina", "Menard", "Real", "Schleicher", "Sutton", "Uvalde", "Val Verde"], "url": "https://hillcountry.org/get-help/"},
+    {"name": "Texas Panhandle Centers", "crisis_24_7": "800-692-4039", "alt_crisis": "806-359-6699", "region": "Texas Panhandle", "url": "https://www.hhs.texas.gov/services/mental-health-substance-use/mental-health-crisis-services"},
+    {"name": "Gulf Bend Center", "counties": ["Calhoun", "DeWitt", "Goliad", "Jackson", "Lavaca", "Refugio", "Victoria"]}
+  ]
+}

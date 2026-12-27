@@ -1,0 +1,49 @@
+{
+  "sprint": "Sprint 85",
+  "release_tag": "v10.0-rc13",
+  "module": "Bilingual (EN/ES) Zero-Hospital Desert Navigation Cards & Texas Safety-Net Enrollment Matrix",
+  "verified_date": "2026-12-26",
+  "statewide_navigation_lifelines": [
+    {
+      "program_en": "2-1-1 Texas (HHSC Statewide Referral Network)",
+      "program_es": "2-1-1 Texas (Red Estatal de Referencias de HHSC)",
+      "phone": "2-1-1 or (877) 541-7905",
+      "coverage_en": "Free 24/7 referrals for uninsured health clinics, medical transportation, CHIP/Medicaid, food, and Local Mental Health Authority crisis lines.",
+      "coverage_es": "Referencias gratuitas 24/7 para clínicas sin seguro médico, transporte médico, CHIP/Medicaid, alimentos y líneas de crisis de salud mental.",
+      "official_url": "https://www.211texas.org/"
+    },
+    {
+      "program_en": "Healthy Texas Women (HTW) & HTW Plus (2026 Income Limits)",
+      "program_es": "Healthy Texas Women (HTW) y HTW Plus (Límites de Ingresos 2026)",
+      "eligibility_effective_date": "2026-03-01",
+      "fpl_threshold": "204.2% FPL",
+      "monthly_max_income_2026": {
+        "family_1": "$2,716",
+        "family_2": "$3,682",
+        "family_3": "$4,649",
+        "family_4": "$5,616",
+        "family_5": "$6,582",
+        "family_6": "$7,549",
+        "family_7": "$8,515",
+        "each_additional": "+$967"
+      },
+      "coverage_en": "No-cost women's health exams, screenings, and family planning for uninsured Texas women ages 18–44 (15–17 with parent/guardian); expanded medication options effective July 1, 2026.",
+      "coverage_es": "Exámenes de salud femenina, pruebas de detección y planificación familiar sin costo para mujeres sin seguro en Texas de 18 a 44 años (15 a 17 con padre/tutor); opciones ampliadas de medicamentos desde el 1 de julio de 2026.",
+      "official_url": "https://www.healthytexaswomen.org/healthcare-programs/healthy-texas-women/htw-who-can-apply"
+    }
+  ],
+  "sliding_fee_and_340b_prep_checklist": {
+    "english": [
+      "Photo ID (Texas ID, consular ID, or alternative proof of identity accepted by FQHCs).",
+      "Proof of household income from the last 30 days (pay stubs, tax return, or a signed self-declaration/zero-income letter).",
+      "Proof of Texas address (utility bill, lease, or letter from someone you live with).",
+      "Ask the front desk for the Sliding Fee Discount Program AND 340B discount pharmacy enrollment (e.g., CACOST Enrollment Office (361) 664-1417 opt. #6; Rolling Hills Health on-site pharmacy; La Esperanza Clinic (325) 658-5339)."
+    ],
+    "spanish": [
+      "Identificación con foto (licencia de Texas, matrícula consular u otra identificación aceptada por los centros FQHC).",
+      "Comprobante de ingresos del hogar de los últimos 30 días (talones de pago, declaración de impuestos o carta firmada de ingresos/sin ingresos).",
+      "Comprobante de domicilio en Texas (recibo de luz/agua, contrato de renta o carta de la persona con quien vive).",
+      "Solicite en recepción el Programa de Tarifa Variable (Sliding Fee) Y la inscripción en la farmacia con descuento 340B (p. ej., CACOST (361) 664-1417 opción #6; farmacia interna de Rolling Hills Health; La Esperanza Clinic (325) 658-5339)."
+    ]
+  }
+}

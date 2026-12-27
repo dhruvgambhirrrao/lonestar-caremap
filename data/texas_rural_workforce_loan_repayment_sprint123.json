@@ -1,0 +1,43 @@
+{
+  "dataset_id": "texas_rural_workforce_loan_repayment_sprint123",
+  "sprint": 123,
+  "release_candidate": "v14.0-rc1",
+  "generated_date": "2026-12-27",
+  "title": "Texas Rural Healthcare Workforce Recruitment & Loan Repayment Incentive Layer (PELRP, NHSC & SLRP)",
+  "programs": [
+    {
+      "program_id": "thecb_pelrp",
+      "name": "Texas Physician Education Loan Repayment Program (PELRP)",
+      "agency": "Texas Higher Education Coordinating Board (THECB)",
+      "max_award": "Up to $180,000 over 4 years ($30,000 Yr 1, $40,000 Yr 2, $50,000 Yr 3, $60,000 Yr 4 for loan balances >$180,000; or 16%/22%/28%/34% for smaller balances)",
+      "service_requirement": "Unrestricted Texas Medical Board license, not in residency/fellowship, serving in a HPSA or serving Medicaid/CHIP patients (full-time >=32 hrs/wk; part-time >=20 hrs/wk prorated; 12-month service periods, annual reapplication)",
+      "eligible_specialties": ["Family Medicine", "General Internal Medicine", "General Pediatrics", "General Practice", "Geriatrics", "Medicine-Pediatrics", "Obstetrics/Gynecology", "Psychiatry"],
+      "helpline": "833-597-0454",
+      "source_urls": [
+        "https://www.hhloans.com/physician-education-loan-repayment-program/",
+        "https://www.ruralhealthinfo.org/funding/3314"
+      ]
+    },
+    {
+      "program_id": "hrsa_nhsc_lrp",
+      "name": "National Health Service Corps (NHSC) Loan Repayment Program",
+      "agency": "HRSA / Texas Primary Care Office (DSHS TPCO)",
+      "max_award": "Up to $100,000 (full-time) or $50,000 (half-time)",
+      "eligible_disciplines": ["Allopathic/osteopathic physicians", "Physician assistants", "Nurse practitioners & CNMs", "Dentists", "Psychologists, LCSWs, LPCs, LMFTs, SUD counselors"],
+      "service_requirement": "Practice at an NHSC-approved HPSA site",
+      "source_urls": [
+        "https://www.dshs.texas.gov/center-health-statistics/texas-primary-care-office-tpco/student-loan-repayment-programs-texas-primary-care-office-tpco"
+      ]
+    },
+    {
+      "program_id": "tx_slrp",
+      "name": "Texas State Loan Repayment Program (SLRP)",
+      "agency": "Texas Higher Education Coordinating Board (THECB) / DSHS TPCO",
+      "max_award": "Up to $25,000 per year across 15 licensed health professions",
+      "eligible_sites_notes": "Eligible HPSA sites including Critical Access Hospitals and Indian Health Service (IHS) facilities",
+      "source_urls": [
+        "https://www.dshs.texas.gov/center-health-statistics/texas-primary-care-office-tpco/student-loan-repayment-programs-texas-primary-care-office-tpco"
+      ]
+    }
+  ]
+}

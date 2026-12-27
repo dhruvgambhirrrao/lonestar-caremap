@@ -1,0 +1,303 @@
+{
+  "meta": {
+    "sprint": 33,
+    "version": "v3.6",
+    "title": "West Texas, Big Bend & Rural Panhandle CHW/Promotora & Zero-Hospital Safety-Net Expansion",
+    "last_verified": "2026-12-25",
+    "new_clinics": 12,
+    "new_counties": [
+      "Brewster County",
+      "Jeff Davis County",
+      "Terrell County",
+      "Culberson County",
+      "Pecos County",
+      "Reeves County",
+      "Lubbock County"
+    ],
+    "new_zero_hospital_deserts": [
+      "Jeff Davis County",
+      "Terrell County"
+    ],
+    "new_chw_networks": 2
+  },
+  "clinics": [
+    {
+      "id": "pchs-alpine-s33",
+      "name": "Family Health Services of Alpine (PCHS)",
+      "type": "FQHC",
+      "region": "West Texas",
+      "county": "Brewster County",
+      "city": "Alpine",
+      "address": "1707 N. 4th St., Alpine, TX 79830",
+      "phone": "(432) 837-4555",
+      "hours": "Mon\u2013Fri 8:00 AM\u201312:00 PM & 1:00\u20135:00 PM",
+      "saturday": false,
+      "payment": "HRSA Section 330 FQHC sliding-fee scale; uninsured welcome; Medicaid/Medicare accepted",
+      "services": [
+        "Primary Care",
+        "Chronic CKM / Diabetes",
+        "Behavioral Health",
+        "Bilingual EN/ES"
+      ],
+      "url": "https://www.pchsmedclinic.org/contact"
+    },
+    {
+      "id": "davis-mountain-fort-davis-s33",
+      "name": "Davis Mountain Clinic (Fort Davis)",
+      "type": "Charity",
+      "region": "West Texas",
+      "county": "Jeff Davis County",
+      "city": "Fort Davis",
+      "address": "111 S. Front St., Fort Davis, TX 79734",
+      "phone": "(432) 703-5531",
+      "hours": "Mon\u2013Fri 8:00 AM\u20134:00 PM (Walk-ins always welcome)",
+      "saturday": false,
+      "payment": "$30 flat fee per visit; nonprofit university-backed clinic (Texas Tech & Texas A&M Health)",
+      "services": [
+        "Primary Care",
+        "Walk-In",
+        "Blood Glucose & A1C",
+        "Telehealth & Telecounseling"
+      ],
+      "url": "https://davismountainclinic.org/"
+    },
+    {
+      "id": "sanderson-rhc-s33",
+      "name": "Sanderson Rural Health Center",
+      "type": "Rural Health Clinic",
+      "region": "West Texas",
+      "county": "Terrell County",
+      "city": "Sanderson",
+      "address": "213 Persimmon St., Sanderson, TX 79848",
+      "phone": "(432) 345-2508",
+      "hours": "Mon\u2013Tue & Thu\u2013Fri 9:00 AM\u201312:30 PM & 1:30\u20136:00 PM; Wed 9:00 AM\u201312:30 PM & 1:30\u20134:30 PM",
+      "saturday": false,
+      "payment": "Rural Health Clinic serving uninsured & rural Terrell County (Zero-Hospital Desert)",
+      "services": [
+        "Primary Care",
+        "Chronic Disease Care",
+        "Preventive Care"
+      ],
+      "url": "https://nursa.com/facilities/sanderson-rural-health-center"
+    },
+    {
+      "id": "van-horn-rhc-s33",
+      "name": "Van Horn Rural Health Clinic & Pharmacy",
+      "type": "Rural Health Clinic",
+      "region": "West Texas",
+      "county": "Culberson County",
+      "city": "Van Horn",
+      "address": "400 E. 9th St., Van Horn, TX 79855",
+      "phone": "(432) 283-1020",
+      "hours": "Clinic Mon\u2013Fri 8:00 AM\u20135:00 PM; On-Site Pharmacy Mon\u2013Fri 8:30 AM\u20135:30 PM",
+      "saturday": false,
+      "payment": "Rural Health Clinic; Medicaid, Medicare & self-pay; adjacent to 24/7 Culberson Hospital ((432) 283-2760)",
+      "services": [
+        "Primary Care",
+        "On-Site Pharmacy",
+        "Lab & Preventive Care",
+        "Bilingual EN/ES"
+      ],
+      "url": "https://culbersonhospital.org/services/"
+    },
+    {
+      "id": "pcmh-fcc-fort-stockton-s33",
+      "name": "Pecos County Memorial Hospital \u2014 Family Care Center",
+      "type": "Rural Health Clinic",
+      "region": "West Texas",
+      "county": "Pecos County",
+      "city": "Fort Stockton",
+      "address": "387 W. IH-10, Ste. B, Fort Stockton, TX 79735",
+      "phone": "(432) 336-0700",
+      "hours": "Mon\u2013Fri 8:00 AM\u20135:00 PM (Walk-ins based on availability)",
+      "saturday": false,
+      "payment": "Hospital-based Rural Health Clinic; Medicaid, Medicare & sliding/charity financial assistance",
+      "services": [
+        "Primary Care",
+        "Maternal / OB",
+        "Chronic Disease Care",
+        "Bilingual EN/ES"
+      ],
+      "url": "https://www.pcmhfs.com/getpage.php?name=Family_Care_Center"
+    },
+    {
+      "id": "pcmh-walkin-fort-stockton-s33",
+      "name": "Pecos County Memorial Hospital \u2014 Family Care Walk-In Clinic",
+      "type": "Rural Health Clinic",
+      "region": "West Texas",
+      "county": "Pecos County",
+      "city": "Fort Stockton",
+      "address": "511 N. Main St., Fort Stockton, TX 79735",
+      "phone": "(432) 336-4544",
+      "hours": "Mon\u2013Fri 8:00 AM\u20136:00 PM; Sat 9:00 AM\u20135:00 PM; Sun 1:00\u20135:00 PM",
+      "saturday": true,
+      "payment": "CMS-Certified Rural Health Clinic; 7-day walk-in care, no appointment required",
+      "services": [
+        "Walk-In Urgent Care",
+        "Primary Care",
+        "Weekend Hours",
+        "Bilingual EN/ES"
+      ],
+      "url": "https://www.pcmhfs.com/getpage.php?name=Family_Care_Center_Walk-in_Clinic"
+    },
+    {
+      "id": "reeves-regional-rhc-s33",
+      "name": "Reeves Regional Rural Health Clinic (Pecos)",
+      "type": "Rural Health Clinic",
+      "region": "West Texas",
+      "county": "Reeves County",
+      "city": "Pecos",
+      "address": "2335 S. Medical Dr., Pecos, TX 79772",
+      "phone": "(432) 447-0565",
+      "hours": "Mon\u2013Fri 7:30 AM\u20136:30 PM (Walk-ins welcome); Sat 9:00 AM\u201312:00 PM (Walk-ins only)",
+      "saturday": true,
+      "payment": "Rural Health Clinic; Medicaid, Medicare & self-pay; walk-in vaccines Tue/Thu 2\u20134 PM",
+      "services": [
+        "Primary Care",
+        "Walk-In",
+        "Saturday Hours",
+        "Texas Health Steps",
+        "Bilingual EN/ES"
+      ],
+      "url": "https://www.reevesregional.com/reeves-regional-rural-health-clinic/"
+    },
+    {
+      "id": "chcl-main-lubbock-s33",
+      "name": "Community Health Center of Lubbock (CHCL) \u2014 Main Clinic",
+      "type": "FQHC",
+      "region": "Panhandle & Plains",
+      "county": "Lubbock County",
+      "city": "Lubbock",
+      "address": "1610 5th St., Lubbock, TX 79401",
+      "phone": "(806) 765-2611",
+      "hours": "Mon\u2013Fri 8:00 AM\u20135:30 PM (After-hours answering service)",
+      "saturday": false,
+      "payment": "HRSA Section 330 FQHC sliding-fee scale; uninsured welcome; on-site pharmacy services",
+      "services": [
+        "Primary Care",
+        "Dental",
+        "340B Pharmacy",
+        "Chronic CKM / Diabetes",
+        "Bilingual EN/ES"
+      ],
+      "url": "https://www.chclubbock.org/"
+    },
+    {
+      "id": "chcl-west-lubbock-s33",
+      "name": "Community Health Center of Lubbock (CHCL) \u2014 West Medical & Dental",
+      "type": "FQHC",
+      "region": "Panhandle & Plains",
+      "county": "Lubbock County",
+      "city": "Lubbock",
+      "address": "5424 19th St., Ste. 200, Lubbock, TX 79407",
+      "phone": "(806) 722-4453",
+      "hours": "Mon\u2013Fri 8:00 AM\u20135:30 PM",
+      "saturday": false,
+      "payment": "HRSA Section 330 FQHC sliding-fee scale; uninsured & Medicaid welcome",
+      "services": [
+        "Primary Care",
+        "Dental",
+        "Preventive Care",
+        "Bilingual EN/ES"
+      ],
+      "url": "https://npin.cdc.gov/organization/community-health-center-lubbock-4"
+    },
+    {
+      "id": "ttuhsc-combest-main-s33",
+      "name": "TTUHSC Larry Combest Community Health & Wellness Center",
+      "type": "FQHC",
+      "region": "Panhandle & Plains",
+      "county": "Lubbock County",
+      "city": "Lubbock",
+      "address": "301 40th St., Lubbock, TX 79404",
+      "phone": "(806) 743-9355",
+      "hours": "Mon\u2013Thu 8:00 AM\u201312:00 PM & 1:00\u20137:00 PM; Fri 8:00 AM\u201312:00 PM & 1:00\u20135:00 PM; Sat 9:00 AM\u20131:00 PM",
+      "saturday": true,
+      "payment": "HRSA Section 330 FQHC sliding-fee scale ($0/nominal <=100% FPL); patient transportation available (call 2\u20133 days ahead)",
+      "services": [
+        "Primary & Urgent Care",
+        "Diabetes Education",
+        "Prenatal Care",
+        "Behavioral Health",
+        "Rx Assistance",
+        "Saturday Hours"
+      ],
+      "url": "https://www.ttuhsc.edu/combest"
+    },
+    {
+      "id": "ttuhsc-combest-central-s33",
+      "name": "TTUHSC Combest Central Community Health Center",
+      "type": "FQHC",
+      "region": "Panhandle & Plains",
+      "county": "Lubbock County",
+      "city": "Lubbock",
+      "address": "6501 University Ave., Lubbock, TX 79413",
+      "phone": "(806) 743-2424",
+      "hours": "Mon\u2013Fri 8:00 AM\u20135:00 PM",
+      "saturday": false,
+      "payment": "HRSA Section 330 FQHC sliding-fee scale; uninsured & Medicaid accepted",
+      "services": [
+        "Primary Care",
+        "Chronic CKM Management",
+        "Preventive Care"
+      ],
+      "url": "https://www.ttuhsc.edu/combest"
+    },
+    {
+      "id": "ttuhsc-free-clinic-lubbock-s33",
+      "name": "TTUHSC Free Clinic at Lubbock Impact",
+      "type": "Charity",
+      "region": "Panhandle & Plains",
+      "county": "Lubbock County",
+      "city": "Lubbock",
+      "address": "2707 34th St., Lubbock, TX 79410",
+      "phone": "(806) 799-4329",
+      "hours": "Wed 4:00 PM\u20138:00 PM (Walk-in registration opens 4:00 PM; first 25 uninsured adults 19\u201364)",
+      "saturday": false,
+      "payment": "$0 free medical care & on-site free clinic pharmacy for uninsured adults ages 19\u201364",
+      "services": [
+        "Free Primary Care",
+        "Walk-In",
+        "Free On-Site Pharmacy",
+        "Social Work Navigation"
+      ],
+      "url": "https://lubbockimpact.com/health-wellness/ttuhsc-free-clinic/"
+    }
+  ],
+  "chw_networks": [
+    {
+      "id": "tx-dshs-chw-promotora",
+      "name": "Texas DSHS Promotor(a) & Community Health Worker (CHW) Program",
+      "category": "Mobile & Telehealth",
+      "region": "Statewide",
+      "counties": [
+        "All 254 Texas Counties (incl. PHR 1 Panhandle & West TX)"
+      ],
+      "phone": "(512) 776-2570",
+      "altPhone": "(512) 776-2624 | chw@dshs.texas.gov",
+      "hours": "Mon\u2013Fri 8:00 AM\u20135:00 PM",
+      "bookingNotice": "Connects rural clinics & residents with Texas DSHS-certified CHWs / Promotores de Salud",
+      "eligibility": "Statewide public health & community navigation resource",
+      "services": "Certified Community Health Workers & Promotores serving as cultural mediators bridging rural/uninsured Texans to FQHCs, diabetes care & social services",
+      "url": "https://www.dshs.texas.gov/regional-local-health-operations/texas-public-health-region-1/programs/community-health-worker"
+    },
+    {
+      "id": "mhp-salud-promotores",
+      "name": "MHP Salud \u2014 Texas Promotores de Salud Network",
+      "category": "Mobile & Telehealth",
+      "region": "West Texas",
+      "counties": [
+        "El Paso County",
+        "Rio Grande Valley",
+        "Border & Rural Texas"
+      ],
+      "phone": "2-1-1",
+      "altPhone": "Online CHW & Promotora Network",
+      "hours": "Community outreach & bilingual health navigation",
+      "bookingNotice": "Free bilingual Promotores de Salud health navigation & peer chronic-disease support",
+      "eligibility": "Open to uninsured, migrant, and underserved border & rural Texas families",
+      "services": "Free bilingual health help, diabetes/hypertension peer education, and clinic & coverage enrollment navigation",
+      "url": "https://mhpsalud.org/"
+    }
+  ]
+}

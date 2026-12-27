@@ -1,0 +1,28 @@
+{
+  "sprint": "Sprint 91",
+  "release_tag": "v11.0-rc4",
+  "module": "Zero-PII Multilingual (EN/ES/VI) Printable Pocket Care Card Generator Spec",
+  "verified_date": "2026-12-26",
+  "privacy_guarantee": "100% client-side browser print/PDF generation; zero PII collected, transmitted, or stored.",
+  "supported_languages": ["en", "es", "vi"],
+  "universal_emergency_and_crisis_lines": {
+    "emergency": "911",
+    "suicide_crisis_lifeline": {"number": "988", "details": "Call or text 988 (24/7, free, confidential, English & Spanish; Veterans press 1)", "url": "https://988lifeline.org/learn/our-crisis-centers/"},
+    "crisis_text_line": {"number": "Text HOME to 741741", "details": "24/7 free crisis text support", "url": "https://www.atxmentalhealth.com/resources"},
+    "samhsa_helpline": {"number": "1-800-662-4357", "details": "24/7 mental health & substance use referrals (English & Spanish)"},
+    "texas_211": {"number": "2-1-1 or 877-541-7905", "details": "24/7 Texas HHSC referrals for clinics, medical transit, CHIP/Medicaid, and crisis lines", "url": "https://www.211texas.org/"},
+    "texas_adrc_all_254": {"number": "1-855-937-2372", "details": "Aging & Disability Resource Centers across all 254 Texas counties"}
+  },
+  "pocket_card_headers": {
+    "en": "LoneStar CareMap — County Safety-Net Pocket Card (Free / Sliding-Fee Care)",
+    "es": "LoneStar CareMap — Tarjeta de Bolsillo de Salud Comunitaria (Atención Gratuita o Tarifa Variable)",
+    "vi": "LoneStar CareMap — Thẻ Y Tế Cộng Đồng Theo Quận (Chăm Sóc Miễn Phí / Theo Thu Nhập)"
+  },
+  "dynamic_county_slots": [
+    "county_name_and_zero_hospital_flag",
+    "nearest_fqhc_or_rhc_name_address_phone_hours",
+    "340b_discount_pharmacy_enrollment_phone",
+    "county_lmha_24_7_crisis_hotline",
+    "qualifying_programs_badges (HTW 204.2% FPL | KHC ESRD <$60k | CIHCP <=21% FPL)"
+  ]
+}

@@ -1,0 +1,150 @@
+name: Monthly Link Health & Schema Audit
+
+on:
+  schedule:
+    # Runs at 09:00 UTC on the 1st of every month
+    - cron: '0 9 1 * *'
+  workflow_dispatch:
+
+permissions:
+  contents: read
+  issues: write
+
+jobs:
+  link-health-audit:
+    name: Validate JSON Schemas & External Source URLs
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Run JSON schema & external URL health audit
+        id: audit
+        run: |
+          python3 - << 'EOF'
+          import glob
+          import json
+          import re
+          import sys
+          import urllib.request
+          import urllib.error
+          from concurrent.futures import ThreadPoolExecutor, as_completed
+
+          URL_RE = re.compile(r'https?://[^\s"\'<>\]\)]+')
+          USER_AGENT = "LoneStarCareMap-LinkHealthBot/1.0 (+https://github.com/lonestar-caremap)"
+
+          json_files = sorted(glob.glob("data/*.json"))
+          parse_errors = []
+          urls_to_files = {}
+
+          for path in json_files:
+              try:
+                  with open(path, "r", encoding="utf-8") as fh:
+                      raw = fh.read()
+                  json.loads(raw)
+                  for match in URL_RE.findall(raw):
+                      cleaned = match.rstrip(".,;:")
+                      urls_to_files.setdefault(cleaned, set()).add(path)
+              except Exception as exc:
+                  parse_errors.append(f"{path}: {exc}")
+
+          def check_url(url: str):
+              req = urllib.request.Request(url, method="HEAD", headers={"User-Agent": USER_AGENT})
+              try:
+                  with urllib.request.urlopen(req, timeout=15) as resp:
+                      return url, resp.status, None
+              except urllib.error.HTTPError as err:
+                  if err.code in (403, 405, 429):
+                      # Retry with GET for servers that block HEAD requests
+                      try:
+                          get_req = urllib.request.Request(url, method="GET", headers={"User-Agent": USER_AGENT})
+                          with urllib.request.urlopen(get_req, timeout=15) as resp:
+                              return url, resp.status, None
+                      except urllib.error.HTTPError as err2:
+                          return url, err2.code, str(err2)
+                      except Exception as exc2:
+                          return url, 0, str(exc2)
+                  return url, err.code, str(err)
+              except Exception as exc:
+                  return url, 0, str(exc)
+
+          broken = []
+          soft_blocked = []
+          healthy = 0
+
+          with ThreadPoolExecutor(max_workers=12) as pool:
+              futures = [pool.submit(check_url, u) for u in sorted(urls_to_files)]
+              for fut in as_completed(futures):
+                  url, status, err = fut.result()
+                  if 200 <= status < 400:
+                      healthy += 1
+                  elif status in (403, 429):
+                      soft_blocked.append((url, status, sorted(urls_to_files[url])))
+                  else:
+                      broken.append((url, status, err, sorted(urls_to_files[url])))
+
+          report_lines = [
+              "# LoneStar CareMap Monthly Link Health & Schema Audit",
+              "",
+              f"- **JSON modules scanned:** {len(json_files)}",
+              f"- **JSON parse errors:** {len(parse_errors)}",
+              f"- **Unique external URLs checked:** {len(urls_to_files)}",
+              f"- **Healthy (2xx/3xx):** {healthy}",
+              f"- **Soft-blocked (403/429, manual spot-check):** {len(soft_blocked)}",
+              f"- **Broken / unreachable:** {len(broken)}",
+              "",
+          ]
+
+          if parse_errors:
+              report_lines.append("## JSON Parse Errors")
+              for item in parse_errors:
+                  report_lines.append(f"- `{item}`")
+              report_lines.append("")
+
+          if broken:
+              report_lines.append("## Broken or Unreachable URLs")
+              for url, status, err, files in broken:
+                  report_lines.append(f"- `{status}` {url} (in {', '.join(files)}) — {err}")
+              report_lines.append("")
+
+          if soft_blocked:
+              report_lines.append("## Bot-Filtered URLs (403/429 — Verify in Browser)")
+              for url, status, files in soft_blocked:
+                  report_lines.append(f"- `{status}` {url} (in {', '.join(files)})")
+              report_lines.append("")
+
+          with open("link_health_report.md", "w", encoding="utf-8") as out:
+              out.write("\n".join(report_lines))
+
+          print("\n".join(report_lines[:10]))
+          if parse_errors or broken:
+              sys.exit(1)
+          EOF
+
+      - name: Upload link health report artifact
+        if: always()
+        uses: actions/upload-artifact@v4
+        with:
+          name: monthly-link-health-report
+          path: link_health_report.md
+          retention-days: 90
+
+      - name: Open issue on schema or broken-link failures
+        if: failure()
+        uses: actions/github-script@v7
+        with:
+          script: |
+            const fs = require('fs');
+            const body = fs.readFileSync('link_health_report.md', 'utf8');
+            await github.rest.issues.create({
+              owner: context.repo.owner,
+              repo: context.repo.repo,
+              title: `[Link Health Audit] Broken links or JSON schema issues detected (${new Date().toISOString().slice(0, 10)})`,
+              body,
+              labels: ['data-quality', 'automated-audit']
+            });

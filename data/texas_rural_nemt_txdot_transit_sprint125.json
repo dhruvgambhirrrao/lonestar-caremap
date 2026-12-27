@@ -1,0 +1,54 @@
+{
+  "dataset_id": "texas_rural_nemt_txdot_transit_sprint125",
+  "sprint": 125,
+  "release_candidate": "v14.0-rc3",
+  "generated_date": "2026-12-27",
+  "title": "Texas Rural Nonemergency Medical Transportation (NEMT) & TxDOT 36 Rural Transit Districts Layer",
+  "programs": [
+    {
+      "program_id": "tx_hhsc_nemt",
+      "name": "Texas HHSC Nonemergency Medical Transportation (NEMT) Program",
+      "eligible_programs": [
+        "Medicaid",
+        "Children with Special Health Care Needs (CSHCN)",
+        "Transportation for Indigent Cancer Patients"
+      ],
+      "covered_support": [
+        "Free rides to doctors, dentists, hospitals, and pharmacies",
+        "Gas mileage reimbursement",
+        "Meals and lodging for children/youth age 20 and younger requiring overnight care",
+        "Approved out-of-state medical travel to neighboring states (Louisiana, Arkansas, Oklahoma, New Mexico)"
+      ],
+      "booking_rules": {
+        "in_county_advance_notice": "At least 2 workdays before appointment (M–F, 8:00 AM – 5:00 PM local time)",
+        "out_of_county_advance_notice": "At least 5 days before appointment",
+        "same_day_exceptions": "Urgent same-day medical/dental visits or hospital/clinic discharge",
+        "minor_policy": "Children 14 and younger require parent/guardian; ages 15–17 may travel with prior written parental permission",
+        "fee_for_service_hotline": "877-633-8747 (877-MED-TRIP)"
+      },
+      "source_urls": [
+        "https://www.hhs.texas.gov/services/health/medicaid-chip/medicaid-chip-members/nonemergency-medical-transportation-program"
+      ]
+    },
+    {
+      "program_id": "txdot_rural_transit_districts",
+      "name": "TxDOT Rural Public Transportation — 36 Rural Transit Districts",
+      "operator_count": 36,
+      "expansion_program_participants": 24,
+      "sample_verified_districts": [
+        "Alamo Area Council of Governments (AACOG)",
+        "Ark-Tex Council of Governments",
+        "Aspermont Small Business Development Center, Inc.",
+        "Brazos Transit District",
+        "Capital Area Rural Transportation System (CARTS)",
+        "Central Texas Rural Transit District",
+        "City of Cleburne",
+        "Colorado Valley Transit, Inc."
+      ],
+      "source_urls": [
+        "https://www.txdot.gov/business/grants-and-funding/public-transportation-grants/rural-public-transportation.html",
+        "https://www.txdot.gov/content/dam/docs/division/ptn/rural-transit-districts-list.pdf"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,24 @@
+{
+  "sprint": "Sprint 98",
+  "release_tag": "v11.0-rc11",
+  "module": "Texas Rural Dental & Oral Health Care Desert Layer",
+  "verified_date": "2026-12-26",
+  "hrsa_gis_texas_shortage_counts_nov_2026": {
+    "dental_hpsas": 118,
+    "primary_care_hpsas": 230,
+    "mental_health_hpsas": 228,
+    "medically_underserved_areas_mua": 189,
+    "medically_underserved_populations_mup": 23,
+    "dental_hpsa_threshold": "Fewer than 1 dentist per 5,000 population",
+    "sources": [
+      "https://www.ruralcarejourney.com/states/tx",
+      "https://dfwhcfoundation.org/wp-content/uploads/2015/04/mhaNTREC2015studyfinal.pdf"
+    ]
+  },
+  "verified_sliding_fee_fqhc_dental_hubs": [
+    {"name": "Nuestra Clinica del Valle (11 RGV Sites)", "phone": "(956) 787-0787", "url": "https://www.nuestraclinicadelvalle.org/about"},
+    {"name": "Brownsville CHC / New Horizon Dental", "phone": "(956) 621-3671", "url": "https://cortico.health/clinics/brownsville-tx/brownsville-community-health-clinic-corporation-47729/"},
+    {"name": "CACOST Dental Services (Alice & Kingsville)", "phone": "(361) 664-1417", "url": "https://cacost.org/programs/fqhc/"},
+    {"name": "La Esperanza Clinic Dental (San Angelo)", "phone": "(325) 658-5339", "url": "https://www.esperanzahealth.org/faq/sliding-fee-scale"}
+  ]
+}

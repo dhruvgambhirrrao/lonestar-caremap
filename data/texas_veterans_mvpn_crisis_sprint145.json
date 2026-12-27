@@ -1,0 +1,38 @@
+{
+  "dataset_id": "texas_veterans_mvpn_crisis_sprint145",
+  "sprint": 145,
+  "release_candidate": "v16.0-rc3",
+  "generated_date": "2026-12-27",
+  "title": "Texas Rural Veterans Mental Health, Peer Support & Suicide Prevention Layer (MVPN & Veterans Crisis Line)",
+  "programs": [
+    {
+      "program_id": "veterans_crisis_line",
+      "name": "24/7 Veterans Crisis Line",
+      "access": {
+        "phone": "Dial 9-8-8, then Press 1",
+        "text": "Text 838255"
+      },
+      "scope": "24/7 confidential crisis support for veterans, service members, and their loved ones.",
+      "source_urls": [
+        "https://tvc.texas.gov/mental-health/military-veteran-peer-network/"
+      ]
+    },
+    {
+      "program_id": "tvc_mvpn",
+      "name": "Texas Military Veteran Peer Network (MVPN)",
+      "agency": "Texas Veterans Commission (TVC) / TexVet",
+      "coverage": "All 254 Texas counties via TVC-Certified Peer Service Coordinators (PSCs)",
+      "eligibility": "Open to all veterans and family members — NO minimum discharge status, NO VA disability rating requirement, and NO branch requirement.",
+      "services": [
+        "Direct peer-to-peer mental health support",
+        "Suicide prevention and military cultural competency training",
+        "Mental Health First Aid coordination and warm handoffs to local county resources"
+      ],
+      "program_contacts": ["737-367-5408", "737-423-4654"],
+      "source_urls": [
+        "https://tvc.texas.gov/mental-health/military-veteran-peer-network/",
+        "https://texvet.org/resources/mvpn-military-veteran-peer-network"
+      ]
+    }
+  ]
+}

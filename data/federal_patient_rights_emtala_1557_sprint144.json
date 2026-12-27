@@ -1,0 +1,43 @@
+{
+  "dataset_id": "federal_patient_rights_emtala_1557_sprint144",
+  "sprint": 144,
+  "release_candidate": "v16.0-rc2",
+  "generated_date": "2026-12-27",
+  "title": "Federal Patient Rights Layer — EMTALA Emergency Stabilization & Title VI / ACA Section 1557 Language Access",
+  "protections": [
+    {
+      "right_id": "emtala",
+      "name": "Emergency Medical Treatment and Labor Act (EMTALA)",
+      "agency": "Centers for Medicare & Medicaid Services (CMS) / HHS OIG",
+      "guarantees": [
+        "Appropriate medical screening exam at any Medicare-participating hospital ER",
+        "Treatment until an emergency medical condition (including active labor/contractions) is stabilized",
+        "Appropriate transfer to a capable facility if needed after benefits/risks are explained"
+      ],
+      "nondiscrimination_rule": "Cannot be denied or delayed based on health insurance status, ability to pay, race, national origin, disability, or U.S. citizenship.",
+      "source_urls": [
+        "https://www.cms.gov/priorities/your-patient-rights/emergency-room-rights",
+        "https://oig.hhs.gov/reports/featured/emtala/"
+      ]
+    },
+    {
+      "right_id": "title_vi_section_1557_lep",
+      "name": "Title VI & ACA Section 1557 Language Access Rights (Limited English Proficiency)",
+      "agency": "HHS Office for Civil Rights (OCR)",
+      "guarantees": [
+        "Free, accurate, and timely qualified medical interpreters (in-person, phone, or video remote) and translated vital documents at covered hospitals, clinics, pharmacies, and telehealth providers",
+        "Patients cannot be required to bring their own interpreter, pay for an interpreter, or rely on a child or family member to interpret"
+      ],
+      "complaint_contacts": {
+        "phone": "1-800-368-1019",
+        "tdd": "1-800-537-7697",
+        "email": "OCRMail@hhs.gov"
+      },
+      "source_urls": [
+        "https://www.hhs.gov/civil-rights/for-individuals/special-topics/limited-english-proficiency/index.html",
+        "https://www.hhs.gov/sites/default/files/hhs-ocr-language-access-know-rights-english.pdf",
+        "https://www.hhs.gov/sites/default/files/ocr-dcl-section-1557-language-access.pdf"
+      ]
+    }
+  ]
+}

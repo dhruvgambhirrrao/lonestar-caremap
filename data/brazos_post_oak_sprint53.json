@@ -1,0 +1,211 @@
+{
+  "meta": {
+    "sprint": 53,
+    "version": "v7.1",
+    "title": "Brazos Valley & Post Oak Savannah Rural Corridor Expansion (+3 Zero-Hospital Deserts)",
+    "verified_date": "2026-12-26",
+    "new_counties": [
+      "Madison County",
+      "Robertson County",
+      "Trinity County",
+      "Lee County",
+      "Fayette County",
+      "Milam County"
+    ],
+    "new_zero_hospital_deserts": [
+      "Robertson County",
+      "Lee County",
+      "Milam County"
+    ]
+  },
+  "clinics": [
+    {
+      "name": "HealthPoint \u2014 Madisonville Clinic",
+      "county": "Madison County",
+      "region": "East Texas",
+      "type": "FQHC",
+      "address": "712 S. May St., Madisonville, TX 77864",
+      "phone": "(936) 348-3418",
+      "hours": "Mon\u2013Fri 8:00 AM\u20135:00 PM",
+      "eligibility": "HRSA FQHC Sliding Fee Discount Program; uninsured, Medicaid, CHIP & Medicare accepted",
+      "services": [
+        "Family Medicine",
+        "Pediatrics",
+        "Women's Health",
+        "Maternal Care",
+        "Behavioral Health",
+        "Dental"
+      ],
+      "url": "https://healthpoint-tx.com/locations/"
+    },
+    {
+      "name": "HealthPoint \u2014 Franklin Clinic",
+      "county": "Robertson County",
+      "region": "Central Texas",
+      "type": "FQHC",
+      "address": "808 W. Hwy. 79, Franklin, TX 77856",
+      "phone": "(979) 828-1450",
+      "hours": "Mon\u2013Fri 8:00 AM\u20135:00 PM",
+      "eligibility": "HRSA FQHC Sliding Fee Discount Program; uninsured welcome (Zero-Hospital Desert #25)",
+      "services": [
+        "Family Medicine",
+        "Pediatrics",
+        "Behavioral Health",
+        "Radiology"
+      ],
+      "url": "https://healthpoint-tx.com/locations/"
+    },
+    {
+      "name": "HealthPoint \u2014 Hearne Clinic",
+      "county": "Robertson County",
+      "region": "Central Texas",
+      "type": "FQHC",
+      "address": "300 Post Oak, Hearne, TX 77859",
+      "phone": "(979) 279-3451",
+      "hours": "Mon\u2013Fri 8:00 AM\u20135:00 PM",
+      "eligibility": "HRSA FQHC Sliding Fee Discount Program; uninsured welcome (Zero-Hospital Desert #25)",
+      "services": [
+        "Family Medicine",
+        "Pediatrics",
+        "Behavioral Health",
+        "Dental"
+      ],
+      "url": "https://healthpoint-tx.com/locations/"
+    },
+    {
+      "name": "HealthPoint \u2014 Trinity Clinic",
+      "county": "Trinity County",
+      "region": "East Texas",
+      "type": "FQHC",
+      "address": "315 Prospect Dr., Trinity, TX 75862",
+      "phone": "(936) 744-1414",
+      "hours": "Mon\u2013Fri 8:00 AM\u20135:00 PM",
+      "eligibility": "HRSA FQHC Sliding Fee Discount Program; uninsured, Medicaid & Medicare accepted",
+      "services": [
+        "Family Medicine",
+        "Pediatrics",
+        "Dental"
+      ],
+      "url": "https://healthpoint-tx.com/locations/"
+    },
+    {
+      "name": "Tejas Health Care \u2014 Giddings Clinic",
+      "county": "Lee County",
+      "region": "Central Texas",
+      "type": "FQHC",
+      "address": "185 Decker Dr., Giddings, TX 78942",
+      "phone": "(979) 542-6500",
+      "hours": "Mon\u2013Fri 8:00 AM\u20135:00 PM",
+      "eligibility": "HRSA Section 330 FQHC Sliding Fee Scale; uninsured welcome (Zero-Hospital Desert #26)",
+      "services": [
+        "Primary Care",
+        "Family Medicine",
+        "Preventive Care",
+        "Chronic Disease Management"
+      ],
+      "url": "https://www.uborahealth.com/clinics/tejas-health-care-741889"
+    },
+    {
+      "name": "Tejas Health Care \u2014 La Grange Clinic",
+      "county": "Fayette County",
+      "region": "Central Texas",
+      "type": "FQHC",
+      "address": "890 E. Travis St., La Grange, TX 78945",
+      "phone": "(979) 968-2000",
+      "hours": "Mon\u2013Fri 8:00 AM\u20135:00 PM; Sat 8:00 AM\u201312:00 PM",
+      "eligibility": "HRSA Section 330 FQHC Sliding Fee Scale; uninsured, Medicaid & Medicare accepted",
+      "services": [
+        "Primary Care",
+        "Family Medicine",
+        "Pediatrics",
+        "Preventive Care"
+      ],
+      "url": "https://www.blackhealth.org/clinic/tejas-health-care-giddings-decker-building-giddings-tx-d083c6e6/"
+    },
+    {
+      "name": "Cameron Hospital Inc. \u2014 Rockdale Rural Health Clinic",
+      "county": "Milam County",
+      "region": "Central Texas",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "725 Taylor Banc Plaza Ave., Rockdale, TX 76567",
+      "phone": "(512) 446-0800",
+      "hours": "Mon\u2013Fri 8:00 AM\u20135:00 PM",
+      "eligibility": "Rural Health Clinic accepting Medicaid, Medicare & uninsured self-pay (Zero-Hospital Desert #27)",
+      "services": [
+        "Primary Care",
+        "Family Medicine",
+        "Preventive Care",
+        "Acute Care"
+      ],
+      "url": "https://npidb.org/organizations/ambulatory_health_care/rural-health_261qr1300x/1104061076.aspx"
+    },
+    {
+      "name": "HealthPoint \u2014 Bryan Memorial Clinic",
+      "county": "Brazos County",
+      "region": "Central Texas",
+      "type": "FQHC",
+      "address": "1301 Memorial Dr., Bryan, TX 77802",
+      "phone": "(979) 731-4520",
+      "hours": "Mon\u2013Fri 8:00 AM\u201312:00 PM, 1:00 PM\u20135:00 PM",
+      "eligibility": "HRSA FQHC Sliding Fee Discount Program; uninsured, Medicaid & CHIP accepted",
+      "services": [
+        "Pediatrics",
+        "Maternal Care",
+        "Women's Health",
+        "Behavioral Health",
+        "Dental"
+      ],
+      "url": "https://healthpoint-tx.com/locations/"
+    },
+    {
+      "name": "HealthPoint \u2014 Bryan-College Station Adult Clinic",
+      "county": "Brazos County",
+      "region": "Central Texas",
+      "type": "FQHC",
+      "address": "3370 S. Texas Ave., Ste. B, Bryan, TX 77802",
+      "phone": "(979) 595-1700",
+      "hours": "Mon\u2013Fri 8:00 AM\u20135:00 PM",
+      "eligibility": "HRSA FQHC Sliding Fee Discount Program; ages 18+, same-day care available",
+      "services": [
+        "Family Medicine",
+        "Behavioral Health",
+        "Same-Day Care"
+      ],
+      "url": "https://healthpoint-tx.com/locations/"
+    },
+    {
+      "name": "HealthPoint \u2014 College Station ABC Clinic",
+      "county": "Brazos County",
+      "region": "Central Texas",
+      "type": "FQHC",
+      "address": "1602 Rock Prairie Rd., Ste. 300, College Station, TX 77845",
+      "phone": "(979) 693-7400",
+      "hours": "Mon\u2013Fri 8:00 AM\u20135:00 PM",
+      "eligibility": "HRSA FQHC Sliding Fee Discount Program; uninsured, Medicaid & CHIP accepted",
+      "services": [
+        "Pediatrics",
+        "Women's Health",
+        "Maternal Care",
+        "Behavioral Health",
+        "Dental"
+      ],
+      "url": "https://healthpoint-tx.com/locations/"
+    },
+    {
+      "name": "HealthPoint \u2014 Caldwell Clinic",
+      "county": "Burleson County",
+      "region": "Central Texas",
+      "type": "FQHC",
+      "address": "1103 Woodson Dr., Caldwell, TX 77836",
+      "phone": "(979) 567-7080",
+      "hours": "Mon\u2013Fri 8:00 AM\u20135:00 PM",
+      "eligibility": "HRSA FQHC Sliding Fee Discount Program; uninsured welcome",
+      "services": [
+        "Family Medicine",
+        "Pediatrics",
+        "Behavioral Health"
+      ],
+      "url": "https://healthpoint-tx.com/locations/"
+    }
+  ]
+}

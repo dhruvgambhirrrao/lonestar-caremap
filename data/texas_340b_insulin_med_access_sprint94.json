@@ -1,0 +1,39 @@
+{
+  "sprint": "Sprint 94",
+  "release_tag": "v11.0-rc7",
+  "module": "Texas 340B Pharmacy & Low-Cost Insulin / Chronic-Medication Access Registry",
+  "verified_date": "2026-12-26",
+  "state_insulin_caps": [
+    {
+      "policy": "Texas S.B. 827 (2021, effective September 1, 2021)",
+      "cap_amount": "$25 per 30-day insulin prescription",
+      "applies_to": "State-regulated commercial health plans in Texas",
+      "source_url": "https://diabetesjournals.org/care/article/49/11/1965/172127/State-Insulin-Out-of-Pocket-Cap-Policies-and"
+    },
+    {
+      "policy": "Texas CHIP State Plan",
+      "cap_amount": "$25 insulin copay ($35 other drugs; co-payments waived under ARPA)",
+      "source_url": "https://www.hhs.texas.gov/sites/default/files/documents/chip-state-plan.pdf"
+    }
+  ],
+  "uninsured_340b_and_discount_pathways": [
+    {
+      "network": "Community Action Corporation of South Texas (CACOST) 340B Pharmacy",
+      "enrollment_phone": "(361) 664-1417 opt. #6",
+      "coverage": "South Texas & Coastal Bend rural counties (Alice, Beeville, Falfurrias, Kingsville, Mathis, Sinton, Benavides)",
+      "source_url": "https://cacost.org/programs/fqhc/"
+    },
+    {
+      "network": "Rolling Hills Health (CHDI FQHC) On-Site Pharmacy",
+      "phone": "(830) 232-6985",
+      "coverage": "Real County zero-hospital desert & Western Hill Country (sliding fee <=200% FPL)",
+      "source_url": "https://chdi4health.org/rolling-hills-health/"
+    },
+    {
+      "network": "La Esperanza Clinic — San Angelo FQHC",
+      "phone": "(325) 658-5339",
+      "coverage": "Concho Valley rural deserts (Coke, Irion, Tom Green counties)",
+      "source_url": "https://www.esperanzahealth.org/faq/sliding-fee-scale"
+    }
+  ]
+}

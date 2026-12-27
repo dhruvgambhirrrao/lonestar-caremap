@@ -1,0 +1,51 @@
+{
+  "dataset_id": "texas_rural_project_echo_mobile_hubs_sprint124",
+  "sprint": 124,
+  "release_candidate": "v14.0-rc2",
+  "generated_date": "2026-12-27",
+  "title": "Texas Rural Project ECHO Tele-Specialty & Mobile Health Hub Directory",
+  "hubs": [
+    {
+      "hub_id": "uthscsa_echo_superhub",
+      "name": "UT Health San Antonio ECHO Superhub",
+      "type": "Project ECHO Telementoring Superhub",
+      "address": "7703 Floyd Curl Dr., San Antonio, TX 78229",
+      "phone": "210-562-5554",
+      "focus": "Multi-point videoconferencing virtual clinics supporting rural primary care clinicians, nurses, and community providers in health, dental, and cancer care.",
+      "source_urls": [
+        "https://wp.uthscsa.edu/echo/about/"
+      ]
+    },
+    {
+      "hub_id": "uthealth_houston_echo",
+      "name": "UTHealth Houston Project ECHO",
+      "type": "Project ECHO Telementoring Hub",
+      "phone": "713-500-5663",
+      "contact_email": "Supriya.Nair@uth.tmc.edu",
+      "active_tracks": ["School Mental Health", "Child Psychiatry for the Primary Care Provider", "Dental Telementoring"],
+      "source_urls": [
+        "https://www.uth.edu/echo/"
+      ]
+    },
+    {
+      "hub_id": "ttuhsc_fmhirch_echo_texla",
+      "name": "TTUHSC F. Marie Hall Institute — Project ECHO & TexLa Telehealth Resource Center",
+      "type": "Rural Telehealth & Project ECHO Hub",
+      "contact_email": "fmhirch@ttuhsc.edu",
+      "focus": "West Texas & Louisiana telehealth technical assistance, West Texas AHEC CHW training, and Project ECHO rural telementoring.",
+      "source_urls": [
+        "https://www.ttuhsc.edu/rural-affairs/rural-health"
+      ]
+    },
+    {
+      "hub_id": "university_health_mobile_mammography",
+      "name": "University Health Mobile Mammography Bus (San Antonio & South Texas)",
+      "type": "Mobile Cancer Screening Unit",
+      "base_location": "University Health Breast Center, 8403 Wurzbach Rd., San Antonio, TX",
+      "focus": "Mobile breast cancer screening bringing early detection directly to underserved South Texas communities.",
+      "source_urls": [
+        "https://www.universityhealth.com/news/ai-powered-software-improves-early-detection-and-treatment-at-university-health"
+      ]
+    }
+  ]
+}

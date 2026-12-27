@@ -1,0 +1,48 @@
+{
+  "dataset_id": "texas_rural_vision_hearing_assistive_sprint114",
+  "sprint": 114,
+  "release_candidate": "v13.0-rc2",
+  "generated_date": "2026-12-27",
+  "title": "Texas Rural Vision, Hearing & Assistive-Device Safety-Net Layer (HHSC STAP & TWC OIB)",
+  "programs": [
+    {
+      "program_id": "tx_hhsc_stap",
+      "name": "Specialized Telecommunications Assistance Program (STAP)",
+      "agency": "Texas Health and Human Services Commission (HHSC) — Office of Deaf and Hard of Hearing Services",
+      "eligibility": "Texas residents age 5+ with a qualifying disability (hearing loss, deafness, deaf-blindness, blindness/low vision, speech, mobility, or cognitive disability) interfering with telephone network access, certified by an authorized professional.",
+      "covered_equipment_vouchers": [
+        "Amplified and captioned telephones",
+        "Alerting devices",
+        "Screen readers, Braille displays, and accessible mobile devices",
+        "Speech-generating / AAC devices (Form 3907)"
+      ],
+      "forms": ["Form 3906 (Standard STAP)", "Form 3907 (Speech Generating Devices)", "Form 3926 (Change of Disability)"],
+      "consumer_protections": "30-day unconditional return period; registered vendors offering 5-year warranties on qualifying products.",
+      "source_urls": [
+        "https://www.hhs.texas.gov/services/disability/deaf-hard-hearing/stap-services",
+        "https://www.hhs.texas.gov/services/disability/deaf-hard-hearing"
+      ]
+    },
+    {
+      "program_id": "tx_twc_oib",
+      "name": "Older Individuals Who Are Blind (OIB) Independent Living Program",
+      "agency": "Texas Workforce Commission (TWC)",
+      "eligibility": "Texans age 55+ with a significant visual impairment that substantially limits independent living in the home, family, or community.",
+      "covered_services": [
+        "In-home and community independent living skills training",
+        "Orientation and mobility training",
+        "Low-vision evaluations and assistive devices (video magnifiers, hand-held magnifiers)",
+        "Diabetes self-management education and deafblind evaluations/equipment",
+        "Counseling on adjustment to blindness"
+      ],
+      "contact": {
+        "helpline": "844-633-3642 (844-NEED-OIB)",
+        "email": "oib.info@twc.texas.gov"
+      },
+      "source_urls": [
+        "https://www.twc.texas.gov/programs/older-individuals-who-are-blind",
+        "https://www.twc.texas.gov/programs/older-individuals-who-are-blind/vision-related"
+      ]
+    }
+  ]
+}

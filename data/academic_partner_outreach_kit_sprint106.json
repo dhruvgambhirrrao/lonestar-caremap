@@ -1,0 +1,52 @@
+{
+  "dataset_id": "academic_partner_outreach_kit_sprint106",
+  "sprint": 106,
+  "release_candidate": "v12.0-rc6",
+  "generated_date": "2026-12-26",
+  "status": "DRAFT_ONLY_ZERO_AUTO_SEND",
+  "title": "LoneStar CareMap Academic Medical Center & Rural Health Partner Outreach Directory",
+  "partner_targets": [
+    {
+      "partner_id": "ttuhsc_fmhirch",
+      "organization": "Texas Tech University Health Sciences Center — F. Marie Hall Institute for Rural and Community Health",
+      "founded_year": 2006,
+      "leadership": "Dr. Cynthia Jumper (Interim SVP & Director)",
+      "public_contact_email": "fmhirch@ttuhsc.edu",
+      "flagship_programs": [
+        "TexLa Telehealth Resource Center (serving Texas and Louisiana)",
+        "NextGen 9-1-1 Telemedicine Medical Servicing Pilot Project (with Texas CSEC connecting rural EMS to trauma centers)",
+        "West Texas Area Health Education Center (AHEC) — CHW certification and scholars",
+        "Project ECHO"
+      ],
+      "collaboration_hook": "Align LoneStar CareMap's 254-county telehealth/BEAD overlay and West Texas zero-hospital desert map with TexLa Telehealth Resource Center and West Texas AHEC CHW navigation workflows.",
+      "source_urls": [
+        "https://www.ttuhsc.edu/rural-affairs/rural-health",
+        "https://www.ttuhsc.edu/rural-affairs"
+      ]
+    },
+    {
+      "partner_id": "unthsc_ihd",
+      "organization": "University of North Texas Health Science Center (UNTHSC) — Institute for Health Disparities / Texas Center for Health Disparities",
+      "leadership": "Dr. Jamboor Vishwanatha (PI, Annual Texas Conference on Health Disparities; NIMHD-funded)",
+      "flagship_programs": [
+        "Annual Texas Conference on Health Disparities"
+      ],
+      "collaboration_hook": "Submit LoneStar CareMap 254-county care desert analysis and open-source dataset for poster/oral presentation at the Annual Texas Conference on Health Disparities and explore student-research collaboration.",
+      "source_urls": [
+        "https://experts.unthsc.edu/en/organisations/institute-for-health-disparities/network-organisations/",
+        "https://experts.unthsc.edu/en/projects/annual-texas-conference-on-health-disparities-4/"
+      ]
+    },
+    {
+      "partner_id": "torch_tx",
+      "organization": "Texas Organization of Rural & Community Hospitals (TORCH)",
+      "flagship_programs": [
+        "Rural Hospital Closure Tracking & Advocacy"
+      ],
+      "collaboration_hook": "Cross-validate LoneStar CareMap's 52 verified zero-hospital desert counties and Rural Emergency Hospital (REH) / ambulance protection layers against TORCH rural hospital vulnerability data.",
+      "source_urls": [
+        "https://www.torchnet.org/advocacy--rural-hospital-closure.html"
+      ]
+    }
+  ]
+}

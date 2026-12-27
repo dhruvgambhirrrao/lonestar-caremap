@@ -1,0 +1,59 @@
+{
+  "dataset_id": "interactive_eligibility_screener_tree_sprint121",
+  "sprint": 121,
+  "release_candidate": "v13.0-rc9",
+  "generated_date": "2026-12-27",
+  "title": "LoneStar CareMap Zero-PII Client-Side County Eligibility Screener Logic Tree",
+  "privacy_architecture": {
+    "execution_mode": "100% client-side browser evaluation",
+    "pii_stored_or_transmitted": false,
+    "network_calls_required": false
+  },
+  "screener_nodes": [
+    {
+      "node_id": "q1_urgent_need",
+      "prompt_en": "Are you experiencing a medical, mental health, or substance-use crisis right now?",
+      "prompt_es": "¿Está experimentando una crisis médica, de salud mental o de consumo de sustancias ahora mismo?",
+      "if_yes_route": ["9-1-1 (Medical Emergency)", "9-8-8 (24/7 Mental Health Crisis)", "Regional HHSC OSAR / 2-1-1 (24/7 SUD Screening)"]
+    },
+    {
+      "node_id": "q2_pregnancy_or_child",
+      "prompt_en": "Are you pregnant, postpartum, or seeking care for a child under age 21?",
+      "rules": [
+        { "condition": "pregnant_or_child_under_5 AND fpl <= 185", "match": "Texas WIC (Free food & nutrition)" },
+        { "condition": "pregnant AND fpl <= 202 AND uninsured_or_immigration_ineligible_medicaid", "match": "CHIP Perinatal (Up to 20 prenatal visits + delivery + 2 postpartum visits; Form H1205)" },
+        { "condition": "child_birth_to_20 AND medicaid", "match": "Texas Health Steps (Free medical/dental checkups + free NEMT rides; 877-847-8377)" }
+      ]
+    },
+    {
+      "node_id": "q3_cancer_screening",
+      "prompt_en": "Are you an uninsured/underinsured woman age 18+ needing a mammogram or cervical screening?",
+      "rules": [
+        { "condition": "female AND age >= 18 AND fpl <= 200", "match": "Texas HHSC BCCS (Free screening/diagnostics; Form 1065) & MBCC treatment (ages 18–64)" }
+      ]
+    },
+    {
+      "node_id": "q4_senior_or_disability",
+      "prompt_en": "Are you age 55+ or living with a disability, vision/hearing loss, or need in-home support?",
+      "rules": [
+        { "condition": "age >= 55 AND visual_impairment", "match": "TWC Older Individuals Who Are Blind (844-NEED-OIB)" },
+        { "condition": "age >= 5 AND hearing_vision_speech_phone_barrier", "match": "Texas HHSC STAP Voucher (Form 3906/3907)" },
+        { "condition": "age >= 60", "match": "Texas Area Agencies on Aging (800-252-9240)" },
+        { "condition": "age >= 55 AND nursing_level_of_care AND city in [El Paso, Amarillo, Lubbock]", "match": "Texas PACE (512-487-3450)" },
+        { "condition": "medicaid AND (age >= 65 OR disability)", "match": "STAR+PLUS & STAR+PLUS HCBS Waiver" },
+        { "condition": "medically_fragile_or_evacuation_need", "match": "TDEM STEAR Disaster Registry (stear.texas.gov or 2-1-1)" }
+      ]
+    },
+    {
+      "node_id": "q5_uninsured_bills_rx_legal_food",
+      "prompt_en": "Do you need help with clinic visits, prescriptions, hospital bills, food, or civil legal barriers?",
+      "rules": [
+        { "condition": "uninsured_primary_care", "match": "Nearest Verified County FQHC / RHC Sliding-Fee Clinic + Texas Dental Schools" },
+        { "condition": "high_rx_costs", "match": "340B Pharmacy, S.B. 827 $25 Insulin Cap, Cost Plus Drugs & NeedyMeds (800-503-6897)" },
+        { "condition": "nonprofit_hospital_bill", "match": "IRS 501(r) & Texas Ch. 311 Charity Care Screening" },
+        { "condition": "food_insecurity", "match": "Feeding Texas 20-Food-Bank Network (All 254 Counties)" },
+        { "condition": "housing_benefits_or_insurance_denial", "match": "Regional Civil Legal Aid & Medical-Legal Partnership (LANWT / LSLA / TRLA)" }
+      ]
+    }
+  ]
+}

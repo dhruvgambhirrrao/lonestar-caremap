@@ -1,0 +1,36 @@
+{
+  "dataset_id": "public_launch_docs_spec_sprint136",
+  "sprint": 136,
+  "release_candidate": "v15.0-rc4",
+  "generated_date": "2026-12-27",
+  "title": "LoneStar CareMap Public Launch Repository Documentation Spec (README, CONTRIBUTING & DATA_DICTIONARY)",
+  "planned_root_docs": [
+    {
+      "file": "README.md",
+      "required_sections": [
+        "Mission & 254-County Texas Coverage Badges",
+        "Zero-PII & WCAG 2.2 AA Offline PWA Architecture (Mermaid Diagram)",
+        "Quickstart Local Preview & Static Hosting (GitHub Pages / Cloudflare Pages)",
+        "4-State Replication Guide (OK, NM, LA, AR)",
+        "Citation & CC BY 4.0 / MIT Dual-Licensing"
+      ]
+    },
+    {
+      "file": "CONTRIBUTING.md",
+      "required_sections": [
+        "How Clinics, CHWs & Volunteers Submit Verified Updates via PR or GitHub Issue",
+        "Mandatory Primary-Source URL Rule (No Unverified Numbers or Hours)",
+        "Zero-PII Submission Guardrail",
+        "Automated JSON Schema & RFC 7946 GeoJSON Pre-Commit Checks"
+      ]
+    },
+    {
+      "file": "DATA_DICTIONARY.md",
+      "required_sections": [
+        "Field-Level Schema for tx_counties_254.geojson & tx_clinics_400.geojson",
+        "Catalog of All 64 Staged JSON Modules (Sprints 58–136)",
+        "CDC PLACES API (i46a-9kgh) Linkage Keys & Annual Refresh Cadence"
+      ]
+    }
+  ]
+}

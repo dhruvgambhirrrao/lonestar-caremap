@@ -1,0 +1,69 @@
+{
+  "metadata": {
+    "dataset_id": "texas_rural_telehealth_broadband_hubs_sprint155",
+    "title": "Texas Rural Broadband, Telehealth Hub & Public Library Wi-Fi Access Layer",
+    "sprint": 155,
+    "release_candidate": "v17.0-rc3",
+    "geographic_scope": "Statewide Texas rural counties & public library telehealth hubs",
+    "last_verified": "2026-12-27",
+    "pii_contained": false,
+    "sources": [
+      {
+        "name": "Texas State Library and Archives Commission (TSLAC) — Telehealth Pods in Texas Libraries",
+        "url": "https://www.tsl.texas.gov/ld/librarydevelopments/2025/01/14/telehealth-pods-community/"
+      },
+      {
+        "name": "Texas Comptroller of Public Accounts — Texas Broadband Development Office (BDO)",
+        "url": "https://comptroller.texas.gov/programs/broadband/"
+      },
+      {
+        "name": "Texas Broadband Development Office — About & Telemedicine Pillar",
+        "url": "https://comptroller.texas.gov/programs/broadband/about/"
+      }
+    ]
+  },
+  "statewide_infrastructure_programs": [
+    {
+      "id": "texas_bdo",
+      "program_name": "Texas Broadband Development Office (BDO)",
+      "administering_agency": "Texas Comptroller of Public Accounts",
+      "telemedicine_mandate": "Supports broadband expansion so Texans without easy face-to-face healthcare access can use telemedicine, online disease management, electronic health records, and remote home monitoring.",
+      "funding_and_planning_programs": [
+        "BEAD Program (Broadband Equity, Access, and Deployment)",
+        "BOOT Program (Bringing Online Opportunities to Texas)",
+        "Digital Opportunity Program",
+        "Broadband Workforce Program",
+        "Pole Replacement Program",
+        "Technical Assistance Program (TAP)"
+      ],
+      "source_urls": [
+        "https://comptroller.texas.gov/programs/broadband/",
+        "https://comptroller.texas.gov/programs/broadband/about/"
+      ]
+    },
+    {
+      "id": "tslac_library_telehealth",
+      "program_name": "Texas Public Library Telehealth Pods & Health Hubs",
+      "administering_agency": "Texas State Library and Archives Commission (TSLAC) — Library Development and Networking (LDN)",
+      "contact_phones": ["1-800-252-9386", "512-463-5465"],
+      "access_model": "Cross-sector partnerships connecting rural public libraries with healthcare providers so residents lacking home broadband can attend private video visits with remote primary care and specialty clinicians.",
+      "verified_rural_library_case_studies": [
+        {
+          "library_name": "Crockett Public Library",
+          "location": "Crockett, Houston County, TX",
+          "feature": "Dedicated community telehealth pods launched through cross-sector healthcare and library coalitions to connect rural patrons with specialists outside the area.",
+          "source_url": "https://www.tsl.texas.gov/ld/librarydevelopments/2025/01/14/telehealth-pods-community/"
+        },
+        {
+          "library_name": "Pottsboro Public Library",
+          "location": "Pottsboro, Grayson County, TX",
+          "feature": "Private rural library telemedicine room equipped with strong clinical lighting and confidential appointment scheduling (librarians are not informed of the medical reason for the visit).",
+          "source_url": "https://search.proquest.com/openview/5ba35dd7721bd55bfceb73039c7bea46/1.pdf?pq-origsite=gscholar&cbl=1446336"
+        }
+      ],
+      "source_urls": [
+        "https://www.tsl.texas.gov/ld/librarydevelopments/2025/01/14/telehealth-pods-community/"
+      ]
+    }
+  ]
+}

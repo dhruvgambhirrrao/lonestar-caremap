@@ -1,0 +1,34 @@
+{
+  "sprint": "Sprint 88",
+  "release_tag": "v11.0-rc1",
+  "module": "Texas Rural Maternal & OB-GYN Care Desert Layer",
+  "verified_date": "2026-12-26",
+  "statewide_maternal_desert_metrics": {
+    "tx_counties_maternity_care_deserts_pct": 50.8,
+    "rural_tx_counties_maternity_care_deserts_pct": 60.0,
+    "rural_tx_hospitals_without_maternity_services_pct": 65.0,
+    "tx_hospitals_closed_ld_units_since_2013": "70+",
+    "sources": [
+      "https://www.marchofdimes.org/peristats/data?top=23&lev=1&stop=641&reg=99&sreg=48&obj=9&slev=4",
+      "https://www.savetexasmoms.org/maternity-care-deserts-texas"
+    ]
+  },
+  "rural_hospital_and_funding_landscape_dec_2026": {
+    "total_rural_hospitals_sep_2026": 156,
+    "critical_access_hospitals": 92,
+    "rural_emergency_hospitals": 7,
+    "medicaid_ld_addon_payment": "$1,500 per qualifying rural hospital delivery (continued under 89th Legislature S.B. 1, Rider 8(g), effective Sept 1, 2025)",
+    "cms_rural_health_transformation_award": "$281.3 million Year 1 (awarded Dec 29, 2025); ~$1.4 billion estimated over 5 years under HHSC Rural Texas Strong",
+    "source_url": "https://www.hhs.texas.gov/sites/default/files/documents/rural-hospital-services-strat-plan-dec-2026.pdf"
+  },
+  "postpartum_and_perinatal_safety_net": {
+    "medicaid_postpartum_extension": "12 months postpartum coverage",
+    "htw_plus_fy2024_clients_served": 8911,
+    "hb_1575_doula_chw_medicaid_benefit": "Authorized doulas and community health workers (CHWs) as Medicaid case-management providers for high-risk pregnant women",
+    "postpartum_reimbursement_gap": "$34 Medicaid vs. $88 Medicare for routine office postpartum exam",
+    "sources": [
+      "https://www.hhs.texas.gov/sites/default/files/documents/texas-womens-health-programs-report-2024.pdf",
+      "https://architexas.org/programs/maternal-health/rural-texas-maternal-health-plan-2025.pdf"
+    ]
+  }
+}

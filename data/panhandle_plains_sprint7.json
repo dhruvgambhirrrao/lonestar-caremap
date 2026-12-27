@@ -1,0 +1,286 @@
+[
+  {
+    "id": "rhn-amarillo",
+    "name": "Regence Health Network \u2014 Amarillo Medical & Dental",
+    "region": "Panhandle & Plains",
+    "county": "Potter County",
+    "city": "Amarillo",
+    "type": "FQHC",
+    "address": "3113 Ross St., Amarillo, TX 79103",
+    "phone": "(806) 374-7341",
+    "altPhone": "Outreach Services: (806) 345-7917",
+    "hours": "Medical Mon\u2013Thu 8:00 AM\u20135:30 PM, Fri 8:00 AM\u20132:00 PM; Dental Mon\u2013Thu 7:30 AM\u20136:00 PM",
+    "saturday": false,
+    "payment": "Panhandle FQHC hub providing sliding-fee primary medical, dental, and outreach services across Potter, Randall, Oldham, and Hartley counties.",
+    "services": [
+      "Primary Medical",
+      "Dental Clinic",
+      "Outreach & Navigation",
+      "Sliding Fee Scale"
+    ],
+    "url": "https://rhnmd.com/amarillo/"
+  },
+  {
+    "id": "rhn-plainview",
+    "name": "Regence Health Network \u2014 Plainview Medical & Dental",
+    "region": "Panhandle & Plains",
+    "county": "Hale County",
+    "city": "Plainview",
+    "type": "FQHC",
+    "address": "410 Canyon St., Plainview, TX 79072",
+    "phone": "(806) 291-0297",
+    "altPhone": "Fax: (806) 293-7354",
+    "hours": "Medical Mon\u2013Thu 8:00 AM\u20135:30 PM, Fri 8:00 AM\u20132:00 PM; Dental Mon\u2013Thu 7:30 AM\u20136:00 PM",
+    "saturday": false,
+    "payment": "FQHC serving Hale County and surrounding South Plains rural communities with sliding-fee medical and dental care.",
+    "services": [
+      "Primary Medical",
+      "Dental Clinic",
+      "Sliding Fee Scale"
+    ],
+    "url": "https://rhnmd.com/plainview/"
+  },
+  {
+    "id": "rhn-hereford",
+    "name": "Regence Health Network \u2014 Hereford Medical & Dental",
+    "region": "Panhandle & Plains",
+    "county": "Deaf Smith County",
+    "city": "Hereford",
+    "type": "FQHC",
+    "address": "125 W Park Ave., Hereford, TX 79045",
+    "phone": "(806) 364-7688",
+    "altPhone": "Western Panhandle FQHC hub",
+    "hours": "Mon\u2013Thu 8:00 AM\u20135:30 PM; Fri 8:00 AM\u20132:00 PM",
+    "saturday": false,
+    "payment": "FQHC serving Deaf Smith County and neighboring zero-hospital Oldham County with sliding-fee medical and dental services.",
+    "services": [
+      "Primary Medical",
+      "Dental Clinic",
+      "Sliding Fee Scale"
+    ],
+    "url": "https://rhnmd.com/plainview/"
+  },
+  {
+    "id": "heal-the-city-amarillo",
+    "name": "Heal the City Free Clinic (Amarillo)",
+    "region": "Panhandle & Plains",
+    "county": "Potter County",
+    "city": "Amarillo",
+    "type": "Charity",
+    "address": "609 S Carolina St., Amarillo, TX 79106",
+    "phone": "(806) 231-0364",
+    "altPhone": "After-hours: (806) 803-9487",
+    "hours": "Shalom Clinic Mon 8:30 AM\u20136 PM, Tue\u2013Thu 8:30 AM\u20135 PM, Fri 8:30 AM\u201312 PM",
+    "saturday": false,
+    "payment": "501(c)(3) free medical clinic for uninsured Texans with FREE wholesale prescriptions, fasting lab, diabetes education, and dental referrals.",
+    "services": [
+      "100% Free Uninsured Care",
+      "Free Wholesale Pharmacy",
+      "Diabetes Education & Labs",
+      "TVFC Vaccines"
+    ],
+    "url": "https://www.healthecityamarillo.com/"
+  },
+  {
+    "id": "sprhs-levelland",
+    "name": "South Plains Rural Health Services \u2014 Levelland",
+    "region": "Panhandle & Plains",
+    "county": "Hockley County",
+    "city": "Levelland",
+    "type": "FQHC",
+    "address": "1000 FM 300, Levelland, TX 79336",
+    "phone": "(806) 894-7842",
+    "altPhone": "Saturday clinic 8 AM\u201312 PM",
+    "hours": "Mon\u2013Fri 8:00 AM\u20136:00 PM; Sat 8:00 AM\u201312:00 PM",
+    "saturday": true,
+    "payment": "Rural South Plains FQHC offering extended evening and Saturday morning hours with sliding-fee discounts.",
+    "services": [
+      "Primary Care",
+      "Saturday Clinic",
+      "Extended Hours",
+      "Sliding Fee Scale"
+    ],
+    "url": "https://sprhs.org/contact-us/"
+  },
+  {
+    "id": "sprhs-lamesa",
+    "name": "South Plains Rural Health Services \u2014 Lamesa",
+    "region": "Panhandle & Plains",
+    "county": "Dawson County",
+    "city": "Lamesa",
+    "type": "FQHC",
+    "address": "1502 N Avenue K, Lamesa, TX 79331",
+    "phone": "(806) 894-7842",
+    "altPhone": "Extended 5\u20136 PM 1st Wed/month",
+    "hours": "Mon\u2013Fri 8:00 AM\u20135:00 PM (Primary Care & Dental)",
+    "saturday": false,
+    "payment": "FQHC primary medical and dental clinic serving Dawson County and neighboring rural plains communities.",
+    "services": [
+      "Primary Care",
+      "Dental Clinic",
+      "Sliding Fee Scale"
+    ],
+    "url": "https://sprhs.org/contact-us/"
+  },
+  {
+    "id": "sprhs-big-spring",
+    "name": "Howard County Community Health Center (SPRHS)",
+    "region": "Panhandle & Plains",
+    "county": "Howard County",
+    "city": "Big Spring",
+    "type": "FQHC",
+    "address": "103 W 11th St., Big Spring, TX 79720",
+    "phone": "(806) 894-7842",
+    "altPhone": "Early hours 7\u20138 AM last Friday/month",
+    "hours": "Mon\u2013Thu 8:00 AM\u20135:00 PM; Fri 8:00 AM\u201312:00 PM",
+    "saturday": false,
+    "payment": "South Plains Rural Health FQHC serving Howard County and West/Plains corridor uninsured residents.",
+    "services": [
+      "Primary Care",
+      "Sliding Fee Scale",
+      "Chronic Care"
+    ],
+    "url": "https://sprhs.org/contact-us/"
+  },
+  {
+    "id": "cogdell-briscoe",
+    "name": "Cogdell Clinic \u2014 Briscoe County (Silverton)",
+    "region": "Panhandle & Plains",
+    "county": "Briscoe County",
+    "city": "Silverton",
+    "type": "Rural Health Clinic",
+    "address": "701 W Commerce St., Silverton, TX 79257",
+    "phone": "(806) 475-5800",
+    "altPhone": "Walk-ins welcome; on-site pharmacy",
+    "hours": "Mon\u2013Thu 8:00 AM\u20135:00 PM (closed 12\u20131 PM); Fri 8:00 AM\u201312:00 PM",
+    "saturday": false,
+    "payment": "Federally designated Rural Health Clinic in zero-hospital Briscoe County with Lab, EKG, X-ray, and on-site retail pharmacy.",
+    "services": [
+      "Rural Health Clinic",
+      "Walk-Ins Welcome",
+      "Lab, EKG & X-Ray",
+      "On-Site Pharmacy"
+    ],
+    "url": "https://www.mangoldmemorial.org/getpage.php?name=Cogdell_Clinic_Briscoe"
+  },
+  {
+    "id": "cogdell-lockney",
+    "name": "Cogdell Clinic \u2014 Lockney / W.J. Mangold Memorial",
+    "region": "Panhandle & Plains",
+    "county": "Floyd County",
+    "city": "Lockney",
+    "type": "Rural Health Clinic",
+    "address": "320 N Main St., Lockney, TX 79241",
+    "phone": "(806) 652-3373",
+    "altPhone": "24/7 Rural Hospital ER on-site",
+    "hours": "Clinic Mon\u2013Fri 8:00 AM\u20135:00 PM; Hospital ER 24/7",
+    "saturday": true,
+    "payment": "Rural health clinic and 24/7 hospital anchor serving Floyd, Briscoe, and Motley counties.",
+    "services": [
+      "Rural Health Clinic",
+      "24/7 Emergency Room",
+      "Regional Anchor"
+    ],
+    "url": "https://www.mangoldmemorial.org/getpage.php?name=Cogdell_Clinic_Briscoe"
+  },
+  {
+    "id": "clarendon-family-med",
+    "name": "Clarendon Family Medicine (Donley County)",
+    "region": "Panhandle & Plains",
+    "county": "Donley County",
+    "city": "Clarendon",
+    "type": "Rural Health Clinic",
+    "address": "1 Medical Center Dr., Clarendon, TX 79226",
+    "phone": "(806) 874-3531",
+    "altPhone": "Medicare-certified RHC",
+    "hours": "Mon\u2013Thu 8:00 AM\u20135:00 PM; Fri 8:00 AM\u201312:00 PM",
+    "saturday": false,
+    "payment": "Medicare-certified Rural Health Clinic serving zero-hospital Donley County with full-spectrum family medicine and licensed counseling.",
+    "services": [
+      "Rural Health Clinic",
+      "Family Medicine",
+      "Licensed Counseling"
+    ],
+    "url": "https://www.clarendon.clinic/"
+  },
+  {
+    "id": "foard-county-clinic",
+    "name": "Foard County Medical Clinic (Crowell)",
+    "region": "Panhandle & Plains",
+    "county": "Foard County",
+    "city": "Crowell",
+    "type": "Rural Health Clinic",
+    "address": "200 1st St., Crowell, TX 79227",
+    "phone": "(940) 684-1515",
+    "altPhone": "Backed by Hardeman County Memorial",
+    "hours": "Mon\u2013Thu 8:00 AM\u20133:00 PM (Fri non-patient admin)",
+    "saturday": false,
+    "payment": "Primary care lifeline in zero-hospital Foard County backed by Hardeman County Memorial Hospital.",
+    "services": [
+      "Rural Health Clinic",
+      "Hospital-Desert Lifeline",
+      "All Ages Primary Care"
+    ],
+    "url": "https://hcmhosp.net/hospital-services/foard-county-medical-clinic/"
+  },
+  {
+    "id": "kent-county-rhc",
+    "name": "Kent County Rural Health Clinic (Jayton)",
+    "region": "Panhandle & Plains",
+    "county": "Kent County",
+    "city": "Jayton",
+    "type": "Rural Health Clinic",
+    "address": "1447 Main St., Jayton, TX 79528",
+    "phone": "(940) 989-3551",
+    "altPhone": "Stonewall Memorial Hospital District",
+    "hours": "Mon\u2013Fri 8:00 AM\u20133:00 PM",
+    "saturday": false,
+    "payment": "Rural Health Clinic serving zero-hospital Kent County in the Rolling Plains.",
+    "services": [
+      "Rural Health Clinic",
+      "Hospital-Desert Lifeline",
+      "Primary Care"
+    ],
+    "url": "https://www.stonewallhospital.org/rural-health-clinics/kent-rural-health-clinic/"
+  },
+  {
+    "id": "fox-rhc-childress",
+    "name": "Fox Rural Health Clinic (Childress / Hall Corridor)",
+    "region": "Panhandle & Plains",
+    "county": "Childress County",
+    "city": "Childress",
+    "type": "Rural Health Clinic",
+    "address": "1001 Hwy 83 N, Childress, TX 79201",
+    "phone": "(940) 937-3636",
+    "altPhone": "Childress Regional Medical Center: (940) 937-6371",
+    "hours": "Call for current clinic & walk-in hours",
+    "saturday": false,
+    "payment": "Regional Rural Health Clinic serving Childress, Hall (Memphis), and Cottle counties.",
+    "services": [
+      "Rural Health Clinic",
+      "Regional Referral Hub",
+      "24/7 Hospital Adjacent"
+    ],
+    "url": "https://memphistexas.gov/medical-facilities"
+  },
+  {
+    "id": "hardeman-county-clinic",
+    "name": "Hardeman County Clinic (Quanah)",
+    "region": "Panhandle & Plains",
+    "county": "Hardeman County",
+    "city": "Quanah",
+    "type": "Rural Health Clinic",
+    "address": "404 Mercer St., Quanah, TX 79252",
+    "phone": "(940) 663-6651",
+    "altPhone": "24/7 Hospital ER: (940) 663-2795",
+    "hours": "Call for clinic schedule; Hospital ER 24/7",
+    "saturday": true,
+    "payment": "Rolling Plains rural clinic and 24/7 hospital anchor supporting Hardeman and Foard counties.",
+    "services": [
+      "Rural Health Clinic",
+      "24/7 Emergency Room",
+      "Primary Care"
+    ],
+    "url": "https://hcmhosp.net/hospital-services/foard-county-medical-clinic/"
+  }
+]

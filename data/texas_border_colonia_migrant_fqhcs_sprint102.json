@@ -1,0 +1,47 @@
+{
+  "sprint": "Sprint 102",
+  "release_tag": "v12.0-rc2",
+  "module": "Farmworker, Border Colonia & Migrant Health FQHC Directory (+4 Flagship Sites -> 400 Total Verified Clinics)",
+  "verified_date": "2026-12-26",
+  "migrant_and_border_fqhcs": [
+    {
+      "name": "Nuestra Clinica del Valle — San Juan Central & Network (11 Clinics)",
+      "type": "Migrant & Community Health Center (FQHC, founded 1971)",
+      "counties_served": ["Hidalgo", "Starr"],
+      "address": "801 W. 1st St., San Juan, TX 78589",
+      "phone": "(956) 787-0787",
+      "hours": "Mon–Fri 8:00 AM–5:00 PM",
+      "impact_2025": "22,183 patients served (77% below FPL, 61% uninsured); medical, OB-GYN, dental, behavioral health, and pharmacy on a sliding fee scale",
+      "official_url": "https://www.nuestraclinicadelvalle.org/about/our-history"
+    },
+    {
+      "name": "Nuestra Clinica del Valle — San Carlos & Roma Colonia Clinics",
+      "type": "FQHC Border Colonia Sites",
+      "counties_served": ["Hidalgo", "Starr"],
+      "address": "301 N. 87th St., Edinburg, TX 78542 (San Carlos) / 2891 E. Grant St., Roma, TX 78584",
+      "phone": "(956) 287-8850 (San Carlos) / (956) 849-2100 (Roma)",
+      "hours": "Mon–Fri 8:00 AM–5:00 PM (walk-ins welcome)",
+      "official_url": "https://www.nuestraclinicadelvalle.org/locations/san-carlos-clinic"
+    },
+    {
+      "name": "Centro de Salud Familiar La Fe — Central & CARE Clinics",
+      "type": "NHSC Federally Qualified Health Center (FQHC)",
+      "counties_served": ["El Paso"],
+      "address": "700 S. Ochoa St., El Paso, TX 79901 (Central) / 1505 Mescalero Dr., El Paso, TX 79925 (CARE)",
+      "phone": "(915) 545-4550 (Central) / (915) 545-7247 (CARE)",
+      "hours": "Central: Mon–Fri 7:00 AM–5:30 PM; CARE: Mon/Wed–Fri 8:00 AM–5:00 PM, Tue 8:00 AM–8:00 PM",
+      "services": ["Primary Care", "Mental Health", "Nurse Midwifery"],
+      "official_url": "https://connector.hrsa.gov/connector/site-profile/306A0106-6E12-4873-BB6F-E72687209E42"
+    },
+    {
+      "name": "Brownsville Community Health Center (New Horizon Health Center)",
+      "type": "FTCA-Deemed Federally Qualified Health Center (FQHC)",
+      "counties_served": ["Cameron"],
+      "address": "191 E. Price Rd., Brownsville, TX 78521 (also 2137 E. 22nd St., Brownsville, TX 78521)",
+      "phone": "(956) 548-7400 (Dental: (956) 621-3671; Pharmacy: (956) 621-3645; Women's Health: (956) 621-3679)",
+      "hours": "Mon–Tue & Thu–Fri 7:30 AM–5:00 PM, Wed 10:00 AM–6:00 PM, Sat 9:00 AM–1:00 PM",
+      "services": ["Adult & Pediatric Medicine", "Dental", "Women's Health", "Behavioral Health", "On-Site Pharmacy, Lab, X-Ray & Ultrasound"],
+      "official_url": "https://cortico.health/clinics/brownsville-tx/brownsville-community-health-clinic-corporation-47729/"
+    }
+  ]
+}

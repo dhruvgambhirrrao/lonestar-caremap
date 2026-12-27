@@ -1,0 +1,88 @@
+{
+  "metadata": {
+    "sprint": 64,
+    "version": "v9.1",
+    "title": "Rolling Plains & Big Country Rural Corridor Expansion",
+    "status": "Commit-Ready Staged JSON",
+    "new_clinics_count": 5,
+    "new_counties": [
+      "Fisher County",
+      "Haskell County",
+      "Knox County",
+      "Hardeman County",
+      "Foard County"
+    ]
+  },
+  "clinics": [
+    {
+      "name": "Clearfork Rural Health Clinic (Fisher County Hospital)",
+      "county": "Fisher County",
+      "region": "Permian Basin & Concho Valley",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "774 State Hwy. 70 N., Rotan, TX 79546",
+      "phone": "(325) 735-2211",
+      "hours": "Mon–Fri 8:00 AM–5:00 PM",
+      "eligibility": "Hospital-district Rural Health Clinic accepting new patients; Medicaid, Medicare & rural self-pay",
+      "services": ["Primary Care", "Chronic Care Management", "Preventive Check-Ups", "Family Medicine"],
+      "lat": 32.8515,
+      "lng": -100.4648,
+      "url": "https://fishercountyhospital.com/services/clearfork-rural-health-clinic/"
+    },
+    {
+      "name": "Haskell Rural Health Clinic (Haskell Memorial Hospital)",
+      "county": "Haskell County",
+      "region": "North Texas",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "1417 N. 1st St., Haskell, TX 79521",
+      "phone": "(940) 228-0612",
+      "hours": "Mon–Fri 8:00 AM–12:00 PM, 1:00 PM–5:00 PM",
+      "eligibility": "Hospital-district Rural Health Clinic with Charity Program & Indigent Health Care Program (IHCP)",
+      "services": ["Primary Care", "Walk-In Clinic", "Chronic Care", "Indigent Health Care"],
+      "lat": 33.1731,
+      "lng": -99.7337,
+      "url": "https://haskellmemorialhospital.com/"
+    },
+    {
+      "name": "Knox County Hospital Clinic",
+      "county": "Knox County",
+      "region": "North Texas",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "701 SE 5th St., Knox City, TX 79529",
+      "phone": "(940) 657-3535",
+      "hours": "Mon–Fri 8:00 AM–5:00 PM",
+      "eligibility": "County hospital-district rural primary care serving Knox City & Knox County; Medicaid & Medicare",
+      "services": ["Primary Care", "Family Medicine", "Preventive Care", "Lab & Diagnostics"],
+      "lat": 33.4137,
+      "lng": -99.8087,
+      "url": "https://nursa.com/facilities/knox-county-hospital"
+    },
+    {
+      "name": "Hardeman County Clinic (Hardeman County Memorial)",
+      "county": "Hardeman County",
+      "region": "North Texas",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "404 Mercer St., Quanah, TX 79252",
+      "phone": "(940) 663-6651",
+      "hours": "Mon–Thu 8:00 AM–5:00 PM; Fri 8:00 AM–4:30 PM",
+      "eligibility": "Hospital-district Rural Health Clinic offering Good Faith Estimates; Medicaid, Medicare & self-pay",
+      "services": ["Primary Care", "Diabetes & Hypertension", "Well-Child & Immunizations", "Women's Health"],
+      "lat": 34.2965,
+      "lng": -99.7407,
+      "url": "https://hcmhosp.net/hospital-services/hardeman-county-clinic/"
+    },
+    {
+      "name": "Foard County Clinic (Hardeman County Memorial)",
+      "county": "Foard County",
+      "region": "North Texas",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "200 1st St., Crowell, TX 79227",
+      "phone": "(940) 684-1515",
+      "hours": "Mon–Thu 8:00 AM–3:00 PM (Fri business office)",
+      "eligibility": "Rural outreach clinic affiliated with Hardeman County Memorial Hospital serving Foard County",
+      "services": ["Primary Care", "Family Medicine", "Preventive Care", "Chronic Care"],
+      "lat": 33.9840,
+      "lng": -99.7248,
+      "url": "https://hcmhosp.net/contact/"
+    }
+  ]
+}

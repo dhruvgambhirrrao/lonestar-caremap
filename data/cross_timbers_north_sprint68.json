@@ -1,0 +1,102 @@
+{
+  "metadata": {
+    "sprint": 68,
+    "version": "v9.5",
+    "title": "North & Central Texas Cross Timbers Corridor Expansion",
+    "status": "Commit-Ready Staged JSON",
+    "new_clinics_count": 6,
+    "new_counties": [
+      "Jack County",
+      "Palo Pinto County",
+      "Eastland County",
+      "Callahan County",
+      "Nolan County"
+    ]
+  },
+  "clinics": [
+    {
+      "name": "Faith Community Hospital Clinic — Jacksboro",
+      "county": "Jack County",
+      "region": "North Texas",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "215 Chisholm Trail, Jacksboro, TX 76458",
+      "phone": "(940) 567-5528",
+      "hours": "Mon–Fri 8:00 AM–5:00 PM (Hospital ER 24/7: (940) 567-6633)",
+      "eligibility": "Hospital-district Rural Health Clinic serving Jack County; Medicaid, Medicare & rural self-pay",
+      "services": ["Primary Care", "Family Medicine", "Lab & Radiology", "Wellness & Chronic Care"],
+      "lat": 33.2185,
+      "lng": -98.1722,
+      "url": "https://www.fchtexas.com/contact/"
+    },
+    {
+      "name": "Palo Pinto General Hospital — Community Care Center",
+      "county": "Palo Pinto County",
+      "region": "North Texas",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "202 SW 25th Ave., Ste. 300, Mineral Wells, TX 76067",
+      "phone": "(940) 328-6521",
+      "hours": "Mon–Fri 8:00 AM–5:00 PM (Urgent Care Mon–Fri 8a–8p, Sat 10a–4p: (940) 328-7580)",
+      "eligibility": "Hospital-district primary care & urgent care serving Mineral Wells & Palo Pinto County",
+      "services": ["Primary Care", "Urgent Care", "Pediatrics", "Women's Health", "Endocrinology"],
+      "lat": 32.7931,
+      "lng": -98.1381,
+      "url": "https://www.ppgh.com/"
+    },
+    {
+      "name": "EMH Regional Healthcare Clinic (Eastland Memorial)",
+      "county": "Eastland County",
+      "region": "North Texas",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "2314 W. Commerce St., Eastland, TX 76448",
+      "phone": "(254) 629-5001",
+      "hours": "Mon–Fri 8:00 AM–5:00 PM",
+      "eligibility": "Hospital-district primary care clinic accepting new patients; Medicaid, Medicare & self-pay",
+      "services": ["Primary Care", "Family Medicine", "Immunizations", "Chronic Care"],
+      "lat": 32.3935,
+      "lng": -98.8427,
+      "url": "https://www.eastlandmemorial.com/getpage.php?name=EMH_Clinic"
+    },
+    {
+      "name": "Walnut Street Clinic (Eastland Memorial)",
+      "county": "Eastland County",
+      "region": "North Texas",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "200 S. Walnut St., Ranger, TX 76470",
+      "phone": "(254) 647-1182",
+      "hours": "Mon–Thu 8:00 AM–5:00 PM; Fri 8:00 AM–2:00 PM",
+      "eligibility": "Hospital-affiliated Rural Health Clinic serving Ranger & eastern Eastland County",
+      "services": ["Primary Care", "Family Medicine", "Preventive Care"],
+      "lat": 32.4693,
+      "lng": -98.6787,
+      "url": "https://www.eastlandmemorial.com/getpage.php?name=Eastland_Memorial_Clinics"
+    },
+    {
+      "name": "ResourceCare Community Health Center — Clyde",
+      "county": "Callahan County",
+      "region": "North Texas",
+      "type": "FQHC",
+      "address": "1712 N. Access Rd., Clyde, TX 79510",
+      "phone": "(325) 893-4010",
+      "hours": "Medical Mon–Fri 8:00 AM–5:00 PM, Sat 9:00 AM–1:00 PM; Dental Mon–Tue & Thu–Fri 8:00 AM–5:00 PM",
+      "eligibility": "Community health center offering integrated medical, dental & behavioral health across Callahan County",
+      "services": ["Primary Care", "Dental", "Behavioral Health", "Counseling", "Saturday Medical Clinic"],
+      "lat": 32.4119,
+      "lng": -99.4932,
+      "url": "https://www.resourcecare.org/clyde"
+    },
+    {
+      "name": "Rolling Plains Rural Health Clinic (Sweetwater)",
+      "county": "Nolan County",
+      "region": "Permian Basin & Concho Valley",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "201 E. Arizona Ave., Sweetwater, TX 79556",
+      "phone": "(325) 235-3525",
+      "hours": "Mon–Thu 7:00 AM–6:00 PM; Fri 7:00 AM–5:00 PM; Sat 8:00 AM–12:00 PM",
+      "eligibility": "Hospital-district Rural Health Clinic with extended weekday & Saturday morning hours",
+      "services": ["Primary Care", "Family Medicine", "Saturday Acute Care", "Chronic Care"],
+      "lat": 32.4606,
+      "lng": -100.4048,
+      "url": "https://www.rpmh.net/contact"
+    }
+  ]
+}

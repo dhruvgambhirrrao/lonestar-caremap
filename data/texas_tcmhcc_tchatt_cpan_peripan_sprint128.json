@@ -1,0 +1,48 @@
+{
+  "dataset_id": "texas_tcmhcc_tchatt_cpan_peripan_sprint128",
+  "sprint": 128,
+  "release_candidate": "v14.0-rc6",
+  "generated_date": "2026-12-27",
+  "title": "Texas Child Mental Health Care Consortium (TCMHCC) — TCHATT School Telemedicine, CPAN & PeriPAN Layer",
+  "programs": [
+    {
+      "program_id": "tcmhcc_tchatt",
+      "name": "Texas Child Health Access Through Telemedicine (TCHATT)",
+      "scope": "Free, evidence-based telehealth mental health assessment and brief intervention for PreK–12th grade students at Texas public and charter schools (no insurance required; funded under Senate Bill 11).",
+      "access_workflow": "School counselor or designated TCHATT liaison obtains parent/guardian consent and submits referral via regional Health-Related Institution (HRI) portal. Not for active self-harm crises.",
+      "verified_regional_examples": [
+        {
+          "hub": "Texas A&M Health TCHATT",
+          "footprint": "21 counties, 119 school districts, 518 schools (Brazos Valley & Central Texas)",
+          "url": "https://medicine.tamu.edu/psychiatry/clinical/tchatt/index.html"
+        },
+        {
+          "hub": "UTMB TCHATT",
+          "contact_phone": "409-747-8360",
+          "contact_email": "tchatt@utmb.edu",
+          "url": "https://www.utmb.edu/psychiatry/tcmhcc/1000"
+        }
+      ],
+      "statewide_contact_email": "tcmhcc@utsystem.edu",
+      "source_urls": [
+        "https://tcmhcc.utsystem.edu/initiatives-programs/school-mental-health/tchatt/",
+        "https://tcmhcc.utsystem.edu/about/how-to-access-services/"
+      ]
+    },
+    {
+      "program_id": "tcmhcc_cpan_peripan",
+      "name": "Child Psychiatry Access Network (CPAN) & Perinatal Psychiatry Access Network (PeriPAN)",
+      "scope": "Free, state-funded peer-to-peer psychiatric consultation hotline for Texas primary care and perinatal clinicians serving children, adolescents, and pregnant/postpartum women.",
+      "hotline": "888-901-2726",
+      "service_benchmarks": [
+        "Connect with a mental health expert within 5 minutes",
+        "Vetted, personalized community referrals within 1 day",
+        "No-cost CME training on behavioral health topics"
+      ],
+      "source_urls": [
+        "https://tcmhcc.utsystem.edu/about/how-to-access-services/",
+        "https://sites.utexas.edu/tcmhprograms/"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,70 @@
+{
+  "metadata": {
+    "sprint": 70,
+    "version": "v9.7",
+    "title": "Caprock, Rolling Plains & Top-of-Panhandle Deserts Expansion",
+    "status": "Commit-Ready Staged JSON",
+    "new_clinics_count": 3,
+    "new_counties": [
+      "Kent County",
+      "Motley County",
+      "Lipscomb County"
+    ],
+    "new_deserts": [
+      {
+        "county": "Kent County",
+        "desert_number": 33,
+        "verification_url": "https://rhtcompass.com/tx/counties/kent"
+      },
+      {
+        "county": "Lipscomb County",
+        "desert_number": 34,
+        "verification_url": "https://rhtcompass.com/tx/counties/lipscomb"
+      }
+    ]
+  },
+  "clinics": [
+    {
+      "name": "Kent County Rural Health Clinic (Stonewall Memorial)",
+      "county": "Kent County",
+      "region": "Permian Basin & Concho Valley",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "1447 N. Main St., Jayton, TX 79528",
+      "phone": "(806) 237-3405",
+      "hours": "Mon–Fri 8:00 AM–1:00 PM (Stonewall Memorial main: (940) 989-3551)",
+      "eligibility": "Hospital-district Rural Health Clinic serving Kent County (Zero-Hospital Desert #33)",
+      "services": ["Primary Care", "Family Medicine", "Preventive Care", "Chronic Care"],
+      "lat": 33.2484,
+      "lng": -100.5734,
+      "url": "https://www.stonewallhospital.org/rural-health-clinics/kent-rural-health-clinic/"
+    },
+    {
+      "name": "Motley County Clinic",
+      "county": "Motley County",
+      "region": "Panhandle & Plains",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "1224 Main St., Matador, TX 79244",
+      "phone": "(806) 347-2641",
+      "hours": "Mon–Fri (call (806) 347-2641 for clinic hours)",
+      "eligibility": "Rural primary care clinic serving Matador & Motley County",
+      "services": ["Primary Care", "Family Medicine", "Preventive Care"],
+      "lat": 34.0117,
+      "lng": -100.8226,
+      "url": "https://nursa.com/facilities/motley-county-clinic"
+    },
+    {
+      "name": "Teare Memorial Clinic",
+      "county": "Lipscomb County",
+      "region": "Panhandle & Plains",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "146 N. Pioneer Dr., Booker, TX 79005",
+      "phone": "(806) 658-4531",
+      "hours": "Mon–Thu 8:00 AM–5:00 PM; Fri 8:00 AM–12:00 PM (24/7 Emergency Service)",
+      "eligibility": "Rural Health Clinic serving Booker & Lipscomb County (Zero-Hospital Desert #34)",
+      "services": ["Primary Care", "Family Medicine", "24/7 Emergency Service", "Chronic Care"],
+      "lat": 36.4559,
+      "lng": -100.5374,
+      "url": "https://tearememorialclinic.com/contact-us"
+    }
+  ]
+}

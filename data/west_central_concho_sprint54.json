@@ -1,0 +1,190 @@
+{
+  "meta": {
+    "sprint": 54,
+    "version": "v7.2",
+    "title": "West Central Texas & Concho Valley Rural Corridor Expansion",
+    "verified_date": "2026-12-26",
+    "new_counties": [
+      "McCulloch County",
+      "Mason County",
+      "Menard County",
+      "Kimble County",
+      "Brown County",
+      "Nolan County",
+      "Eastland County",
+      "Scurry County",
+      "San Saba County"
+    ],
+    "new_zero_hospital_deserts": []
+  },
+  "clinics": [
+    {
+      "name": "Frontera Healthcare Network \u2014 Brady Clinic",
+      "county": "McCulloch County",
+      "region": "Permian Basin & Concho Valley",
+      "type": "FQHC",
+      "address": "2026 S. Bridge St., Brady, TX 76825",
+      "phone": "(325) 597-0102",
+      "hours": "Mon\u2013Tue & Thu 8:00 AM\u20135:00 PM; Wed 7:30 AM\u20135:30 PM; Fri 8:00 AM\u20134:00 PM",
+      "eligibility": "HRSA FQHC Sliding Fee Scale; FTCA-deemed; uninsured, Medicaid & Medicare accepted",
+      "services": [
+        "Primary Care",
+        "Preventive Care",
+        "Behavioral Health",
+        "Chronic Disease Management"
+      ],
+      "url": "https://www.fronterahcn.org/locations"
+    },
+    {
+      "name": "Frontera Healthcare Network \u2014 Mason Clinic",
+      "county": "Mason County",
+      "region": "Central Texas",
+      "type": "FQHC",
+      "address": "216 W. College Ave., Mason, TX 76856",
+      "phone": "(325) 347-5926",
+      "hours": "Mon\u2013Thu 8:00 AM\u20135:00 PM; Fri 8:00 AM\u20134:00 PM",
+      "eligibility": "HRSA FQHC Sliding Fee Scale; uninsured & rural residents welcome",
+      "services": [
+        "Primary Care",
+        "Preventive Care",
+        "Behavioral Health"
+      ],
+      "url": "https://www.fronterahcn.org/locations"
+    },
+    {
+      "name": "Frontera Healthcare Network \u2014 Menard Clinic",
+      "county": "Menard County",
+      "region": "Permian Basin & Concho Valley",
+      "type": "FQHC",
+      "address": "119 Ellis St., Menard, TX 76859",
+      "phone": "(325) 396-4612",
+      "hours": "Mon\u2013Thu 8:00 AM\u20135:00 PM; Fri 8:00 AM\u20134:00 PM",
+      "eligibility": "HRSA FQHC Sliding Fee Scale; uninsured, Medicaid & Medicare accepted",
+      "services": [
+        "Primary Care",
+        "Preventive Care",
+        "Behavioral Health"
+      ],
+      "url": "https://www.fronterahcn.org/locations"
+    },
+    {
+      "name": "Frontera Healthcare Network \u2014 Junction Clinic",
+      "county": "Kimble County",
+      "region": "West Texas",
+      "type": "FQHC",
+      "address": "1003 College St., Junction, TX 76849",
+      "phone": "(325) 446-3999",
+      "hours": "Mon\u2013Thu 8:00 AM\u20135:00 PM; Fri 8:00 AM\u20134:00 PM",
+      "eligibility": "HRSA FQHC Sliding Fee Scale; uninsured & rural residents welcome",
+      "services": [
+        "Primary Care",
+        "Preventive Care",
+        "Behavioral Health"
+      ],
+      "url": "https://www.fronterahcn.org/locations"
+    },
+    {
+      "name": "AccelHealth (Cross Timbers) \u2014 Brownwood Clinic",
+      "county": "Brown County",
+      "region": "Central Texas",
+      "type": "FQHC",
+      "address": "2100 Crockett Dr., Brownwood, TX 76801",
+      "phone": "(325) 646-3900",
+      "hours": "Mon & Wed\u2013Fri 8:00 AM\u20135:00 PM; Tue 8:00 AM\u20135:30 PM",
+      "eligibility": "HRSA FQHC Sliding Fee Scale for low-income & uninsured families; Medicaid/CHIP accepted",
+      "services": [
+        "Primary Care",
+        "Pediatrics",
+        "Dental",
+        "Behavioral Health",
+        "Chronic Care"
+      ],
+      "url": "https://crosstimbersinc.org/application-for-sliding-fee/"
+    },
+    {
+      "name": "Rolling Plains Memorial Hospital \u2014 Rural Health Clinic",
+      "county": "Nolan County",
+      "region": "West Texas",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "201 E. Arizona Ave., Sweetwater, TX 79556",
+      "phone": "(325) 235-3525",
+      "hours": "Mon\u2013Thu 7:00 AM\u20136:00 PM; Fri 7:00 AM\u20135:00 PM; Sat 8:00 AM\u201312:00 PM (Walk-In)",
+      "eligibility": "Medicare-certified RHC with all-day walk-ins, Medicaid, Medicare & self-pay options",
+      "services": [
+        "Primary Care",
+        "Walk-In Acute Care",
+        "Outpatient Lab",
+        "Behavioral Health"
+      ],
+      "url": "https://www.rpmh.net/department/rural-health-clinic"
+    },
+    {
+      "name": "Eastland Memorial Hospital \u2014 Regional Healthcare Clinic",
+      "county": "Eastland County",
+      "region": "North Texas",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "2314 W. Commerce St., Eastland, TX 76448",
+      "phone": "(254) 629-5001",
+      "hours": "Mon\u2013Fri 8:00 AM\u20135:00 PM",
+      "eligibility": "Rural Health Clinic accepting new patients, Medicaid, Medicare & uninsured self-pay",
+      "services": [
+        "Primary Care",
+        "Family Medicine",
+        "Immunizations",
+        "Chronic Disease Management"
+      ],
+      "url": "https://www.eastlandmemorial.com/getpage.php?name=EMH_Clinic"
+    },
+    {
+      "name": "Cogdell Family Clinic (Cogdell Memorial Hospital RHC)",
+      "county": "Scurry County",
+      "region": "Permian Basin & Concho Valley",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "1700 Cogdell Blvd., Snyder, TX 79549",
+      "phone": "(325) 573-1300",
+      "hours": "Mon\u2013Fri 8:10 AM\u20136:00 PM; Sat 8:30 AM\u20136:00 PM; Sun 12:00 PM\u20136:00 PM",
+      "eligibility": "Hospital-affiliated Rural Health Clinic; extended weekend hours; Medicaid/Medicare/indigent care",
+      "services": [
+        "Primary Care",
+        "Walk-In Care",
+        "Family Medicine",
+        "Chronic Care"
+      ],
+      "url": "https://bluehive.com/provider/rolling-plains-memorial-hospital-rural-health-clinic/"
+    },
+    {
+      "name": "Baylor Scott & White Clinic \u2014 San Saba (RHC)",
+      "county": "San Saba County",
+      "region": "Central Texas",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "200 E. Wallace St., San Saba, TX 76877",
+      "phone": "(325) 372-5163",
+      "hours": "Mon\u2013Fri 8:00 AM\u20135:00 PM",
+      "eligibility": "Medicare-certified Rural Health Clinic; financial assistance & Medicaid/Medicare accepted",
+      "services": [
+        "Primary Care",
+        "Family Medicine",
+        "Preventive Care",
+        "Chronic Care"
+      ],
+      "url": "https://www.uborahealth.com/clinics/baylor-scott-white-clinic-san-saba-458799"
+    },
+    {
+      "name": "La Esperanza Clinic \u2014 West Clinic (San Angelo)",
+      "county": "Tom Green County",
+      "region": "Permian Basin & Concho Valley",
+      "type": "FQHC",
+      "address": "34 Buick St., San Angelo, TX 76901",
+      "phone": "(325) 658-5339",
+      "hours": "Mon\u2013Fri 8:00 AM\u20135:00 PM (Extended & Saturday hours available)",
+      "eligibility": "HRSA FQHC Sliding Fee Scale based on income; Medicaid enrollment navigation",
+      "services": [
+        "Primary Care",
+        "Dental",
+        "Behavioral Health",
+        "Medicaid Navigation"
+      ],
+      "url": "https://www.esperanzahealth.org/faq/sliding-fee-scale"
+    }
+  ]
+}

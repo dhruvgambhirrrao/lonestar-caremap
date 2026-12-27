@@ -1,0 +1,67 @@
+{
+  "sprint": "Sprint 81",
+  "release_tag": "v10.0-rc9",
+  "region": "Final Gulf, Border & Trans-Pecos Counties",
+  "verified_date": "2026-12-26",
+  "new_counties": ["Refugio", "Jim Hogg", "San Patricio", "Terrell"],
+  "zero_hospital_deserts": [
+    {
+      "desert_number": 49,
+      "county": "Terrell",
+      "state": "TX",
+      "population": 760,
+      "svi": 0.09,
+      "hpsa": ["Primary Care", "Mental Health"],
+      "source_url": "https://rhtcompass.com/tx/counties/terrell"
+    }
+  ],
+  "clinics": [
+    {
+      "name": "Refugio Rural Health Clinic (Refugio County Memorial Hospital)",
+      "type": "Rural Health Clinic",
+      "county": "Refugio",
+      "address": "107 1/2 Swift St., Refugio, TX 78377",
+      "phone": "(361) 526-5328",
+      "hours": "Mon–Fri 8:00 AM–12:00 PM, 1:00 PM–5:00 PM; Sat 8:00 AM–4:00 PM",
+      "official_url": "https://www.refugiohospital.com/rural-health-clinics/"
+    },
+    {
+      "name": "Woodsboro Medical Clinic (Refugio County Memorial Hospital)",
+      "type": "Rural Health Clinic",
+      "county": "Refugio",
+      "address": "120 Wood Ave., Woodsboro, TX 78393",
+      "phone": "(361) 543-5414",
+      "hours": "Mon–Fri 8:00 AM–12:00 PM, 1:00 PM–5:00 PM",
+      "official_url": "https://www.refugiohospital.com/rural-health-clinics/"
+    },
+    {
+      "name": "Austwell-Tivoli Medical Clinic (Refugio County Memorial Hospital)",
+      "type": "Rural Health Clinic",
+      "county": "Refugio",
+      "address": "106 W. Wilson, Tivoli, TX 77950",
+      "phone": "(361) 286-0115",
+      "hours": "Mon & Wed 8:00 AM–12:00 PM, 1:00 PM–5:00 PM; Fri 8:00 AM–12:00 PM",
+      "official_url": "https://www.refugiohospital.com/rural-health-clinics/"
+    },
+    {
+      "name": "Gateway Community Health Center — Hebbronville Clinic",
+      "type": "FQHC",
+      "county": "Jim Hogg",
+      "address": "473 TX-285, Hebbronville, TX 78361",
+      "phone": "(956) 795-8100",
+      "hours": "Mon–Fri 8:00 AM–5:00 PM",
+      "services": ["Primary Care", "Mental Health", "Uninsured & Underinsured Sliding-Fee Care"],
+      "official_url": "https://connector.hrsa.gov/connector/site-profile/5045D2F6-51FE-454E-8F32-D416CE01343B"
+    },
+    {
+      "name": "Community Action Corporation of South Texas — Sinton & Mathis Clinics",
+      "type": "FQHC",
+      "county": "San Patricio",
+      "address": "621 E. Sinton St., Sinton, TX 78387 (Pediatrics: 1133 E. Sinton St.) / 213 S. Duval St., Mathis, TX 78368",
+      "phone": "(361) 364-4486",
+      "hours": "Mon–Fri 8:00 AM–12:00 PM, 1:00 PM–5:00 PM",
+      "services": ["Family Medicine", "Pediatrics", "Behavioral Health", "340B Discount Pharmacy"],
+      "official_url": "https://cacost.org/programs/fqhc/"
+    }
+  ]
+}

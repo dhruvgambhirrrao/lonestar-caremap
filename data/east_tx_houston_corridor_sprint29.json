@@ -1,0 +1,302 @@
+{
+  "dataset": "LoneStar CareMap — East Texas & Greater Houston Corridor Deep-Dive (Sprint 29, v3.2)",
+  "sprint": 29,
+  "version": "3.2",
+  "verified_date": "2026-12-25",
+  "counties_covered": [
+    "Fort Bend County",
+    "Waller County",
+    "Montgomery County",
+    "Walker County",
+    "Houston County",
+    "Cherokee County"
+  ],
+  "new_counties_added": [
+    "Waller County",
+    "Walker County",
+    "Houston County",
+    "Cherokee County"
+  ],
+  "clinic_count": 13,
+  "clinics": [
+    {
+      "name": "AccessHealth — Richmond Clinic",
+      "type": "FQHC",
+      "region": "Greater Houston",
+      "county": "Fort Bend County",
+      "city": "Richmond",
+      "address": "400 Austin St., Richmond, TX 77469",
+      "phone": "(281) 342-4530",
+      "hours": "Mon–Fri 7:00 AM–5:00 PM (Pharmacy Mon–Fri 8:00 AM–5:00 PM, closed 12:45–1:45 PM)",
+      "slidingFee": "HRSA Section 330 FQHC sliding-fee scale based on household size and income",
+      "services": [
+        "Family medicine",
+        "pediatrics",
+        "women's health",
+        "behavioral health",
+        "on-site lab & pharmacy",
+        "MAT & SBIRT",
+        "vaccines"
+      ],
+      "url": "https://www.myaccesshealth.org/locations",
+      "notes": "Flagship Fort Bend County FQHC with on-site pharmacy refill line (281) 341-2918.",
+      "altPhone": "(281) 341-2918",
+      "saturday": false
+    },
+    {
+      "name": "AccessHealth — Missouri City Clinic (Fort Bend Annex)",
+      "type": "FQHC",
+      "region": "Greater Houston",
+      "county": "Fort Bend County",
+      "city": "Missouri City",
+      "address": "307 Texas Pkwy., Ste. 100, Missouri City, TX 77489",
+      "phone": "(281) 342-4530",
+      "hours": "Adult Mon–Fri 7:00 AM–5:00 PM; Peds Tue 7:30 AM–5:00 PM, Wed–Fri 8:00 AM–5:00 PM",
+      "slidingFee": "HRSA Section 330 FQHC sliding-fee scale; uninsured and Medicaid/CHIP welcome",
+      "services": [
+        "Adult & pediatric primary care",
+        "dental",
+        "behavioral health",
+        "lab & pharmacy",
+        "MAT",
+        "vaccines"
+      ],
+      "url": "https://www.myaccesshealth.org/locations",
+      "notes": "Full-service Fort Bend Annex clinic offering integrated medical, dental, and pharmacy care.",
+      "altPhone": "(281) 341-2918",
+      "saturday": false
+    },
+    {
+      "name": "AccessHealth — East Fort Bend Clinic",
+      "type": "FQHC",
+      "region": "Greater Houston",
+      "county": "Fort Bend County",
+      "city": "Missouri City",
+      "address": "7707 Hwy 6 S., Bldg. B, Missouri City, TX 77459",
+      "phone": "(281) 342-4530",
+      "hours": "Mon–Fri 7:00 AM–5:00 PM",
+      "slidingFee": "HRSA Section 330 FQHC sliding-fee scale; uninsured patients welcome",
+      "services": [
+        "Adult & pediatric primary care",
+        "nutrition counseling",
+        "optometry",
+        "vaccines"
+      ],
+      "url": "https://www.myaccesshealth.org/locations",
+      "notes": "East Fort Bend primary care, optometry, and nutrition hub.",
+      "altPhone": "",
+      "saturday": false
+    },
+    {
+      "name": "AccessHealth — Stafford Clinic",
+      "type": "FQHC",
+      "region": "Greater Houston",
+      "county": "Fort Bend County",
+      "city": "Stafford",
+      "address": "10435 Greenbough Dr., Ste. 300, Stafford, TX 77477",
+      "phone": "(281) 342-4530",
+      "hours": "Peds Mon–Fri 7:00 AM–5:00 PM; Dental Mon–Thu 7:00 AM–5:00 PM, Fri 7:00 AM–4:00 PM",
+      "slidingFee": "HRSA Section 330 FQHC sliding-fee scale; WIC & uninsured families welcome",
+      "services": [
+        "Pediatrics",
+        "dental care",
+        "behavioral health",
+        "WIC",
+        "vaccines"
+      ],
+      "url": "https://www.myaccesshealth.org/locations",
+      "notes": "Dedicated pediatric, dental, and WIC clinic serving southwest Greater Houston.",
+      "altPhone": "",
+      "saturday": false
+    },
+    {
+      "name": "AccessHealth — Brookshire Clinic",
+      "type": "FQHC",
+      "region": "Greater Houston",
+      "county": "Waller County",
+      "city": "Brookshire",
+      "address": "533 FM 359 S., Brookshire, TX 77423",
+      "phone": "(281) 342-4530",
+      "hours": "Mon–Fri 7:00 AM–5:00 PM",
+      "slidingFee": "HRSA Section 330 FQHC sliding-fee scale for uninsured Waller County residents",
+      "services": [
+        "Adult & pediatric primary care",
+        "behavioral health",
+        "lab & pharmacy",
+        "nutrition",
+        "WIC",
+        "vaccines"
+      ],
+      "url": "https://www.myaccesshealth.org/locations",
+      "notes": "Key rural-fringe FQHC anchor serving Waller County along the I-10 West corridor.",
+      "altPhone": "(281) 341-2918",
+      "saturday": false
+    },
+    {
+      "name": "Lone Star Family Health Center — Conroe Main & After-Hours Walk-In",
+      "type": "FQHC",
+      "region": "Greater Houston",
+      "county": "Montgomery County",
+      "city": "Conroe",
+      "address": "605 S. Conroe Medical Dr., Conroe, TX 77304",
+      "phone": "(936) 539-4004",
+      "hours": "Mon–Fri 8:00 AM–5:00 PM (Pharmacy until 5:30 PM); Walk-In Mon–Fri 5:00–9:00 PM & Sat 9:00 AM–1:00 PM",
+      "slidingFee": "HRSA Section 330 FQHC sliding-fee scale; bilingual English/Spanish care",
+      "services": [
+        "Family medicine",
+        "after-hours & Saturday walk-in clinic",
+        "on-site lab & pharmacy",
+        "chronic disease care"
+      ],
+      "url": "https://www.lonestarfamily.org/locations/",
+      "notes": "Flagship Montgomery County FQHC with evening and Saturday walk-in hours (Hablamos Español).",
+      "altPhone": "",
+      "saturday": true
+    },
+    {
+      "name": "Lone Star Family Health Center — Willis Clinic",
+      "type": "FQHC",
+      "region": "Greater Houston",
+      "county": "Montgomery County",
+      "city": "Willis",
+      "address": "9516 W. FM 1097, Ste. 140, Willis, TX 77318",
+      "phone": "(936) 539-4004",
+      "hours": "Mon–Fri 8:00 AM–5:00 PM (closed 12:00–1:00 PM)",
+      "slidingFee": "HRSA Section 330 FQHC sliding-fee scale; uninsured and Medicaid welcome",
+      "services": [
+        "Family medicine",
+        "preventive care",
+        "lab services",
+        "bilingual EN/ES"
+      ],
+      "url": "https://www.lonestarfamily.org/locations/",
+      "notes": "North Montgomery County FQHC serving Willis and Lake Conroe communities.",
+      "altPhone": "",
+      "saturday": false
+    },
+    {
+      "name": "Lone Star Family Health Center — Spring Clinic",
+      "type": "FQHC",
+      "region": "Greater Houston",
+      "county": "Montgomery County",
+      "city": "Spring",
+      "address": "440 Rayford Rd., Ste. 150, Spring, TX 77386",
+      "phone": "(936) 539-4004",
+      "hours": "Mon–Fri 8:00 AM–5:00 PM (closed 12:00–1:00 PM)",
+      "slidingFee": "HRSA Section 330 FQHC sliding-fee scale; uninsured and Medicaid welcome",
+      "services": [
+        "Family medicine",
+        "chronic disease management",
+        "lab services",
+        "bilingual EN/ES"
+      ],
+      "url": "https://www.lonestarfamily.org/locations/",
+      "notes": "South Montgomery County FQHC along the I-45 / Rayford corridor.",
+      "altPhone": "",
+      "saturday": false
+    },
+    {
+      "name": "Lone Star Family Health Center — Magnolia Clinic",
+      "type": "FQHC",
+      "region": "Greater Houston",
+      "county": "Montgomery County",
+      "city": "Magnolia",
+      "address": "18230 FM 1488, Ste. 203, Magnolia, TX 77354",
+      "phone": "(936) 539-4004",
+      "hours": "Mon–Fri 8:00 AM–5:00 PM (closed 12:00–1:00 PM)",
+      "slidingFee": "HRSA Section 330 FQHC sliding-fee scale; uninsured and Medicaid welcome",
+      "services": [
+        "Family medicine",
+        "preventive screenings",
+        "lab services",
+        "bilingual EN/ES"
+      ],
+      "url": "https://www.lonestarfamily.org/locations/",
+      "notes": "West Montgomery County FQHC serving Magnolia and FM 1488 communities.",
+      "altPhone": "",
+      "saturday": false
+    },
+    {
+      "name": "Interfaith Community Clinic — Oak Ridge North",
+      "type": "Charity",
+      "region": "Greater Houston",
+      "county": "Montgomery County",
+      "city": "Oak Ridge North",
+      "address": "101 Pine Manor Dr., Oak Ridge North, TX 77385",
+      "phone": "(281) 364-7889",
+      "hours": "Mon–Thu 9:00 AM–5:00 PM, Fri 9:00 AM–12:00 PM; Extended Mon/Tue/Thu 6:00–8:00 PM; 1st Sat 9:00 AM–1:00 PM; Walk-ins Mon 1:00–2:00 PM & Wed 9:00–10:30 AM",
+      "slidingFee": "Free / low-cost charitable care for uninsured Montgomery County residents",
+      "services": [
+        "Primary medical care",
+        "counseling",
+        "patient assistance",
+        "evening & 1st Saturday clinic"
+      ],
+      "url": "https://interfaithcommunityclinic.org/contact/",
+      "notes": "Long-standing Montgomery County charity clinic with evening and 1st-Saturday hours.",
+      "altPhone": "",
+      "saturday": true
+    },
+    {
+      "name": "Lone Star Family Health Center — Huntsville Clinic",
+      "type": "FQHC",
+      "region": "East Texas",
+      "county": "Walker County",
+      "city": "Huntsville",
+      "address": "227 SH 75 N., Ste. 130, Huntsville, TX 77320",
+      "phone": "(936) 539-4004",
+      "hours": "Mon–Fri 8:00 AM–5:00 PM (closed 12:00–1:00 PM)",
+      "slidingFee": "HRSA Section 330 FQHC sliding-fee scale; uninsured and Medicaid welcome",
+      "services": [
+        "Family medicine",
+        "chronic disease care",
+        "lab services",
+        "bilingual EN/ES"
+      ],
+      "url": "https://www.lonestarfamily.org/locations/",
+      "notes": "Walker County FQHC serving Huntsville and rural I-45 East Texas corridor.",
+      "altPhone": "",
+      "saturday": false
+    },
+    {
+      "name": "Houston County Family Medical Clinic — Crockett",
+      "type": "Rural Health Clinic",
+      "region": "East Texas",
+      "county": "Houston County",
+      "city": "Crockett",
+      "address": "1501 E. Loop 304, Ste. 50, Crockett, TX 75835",
+      "phone": "(936) 544-7223",
+      "hours": "Mon–Fri 8:30 AM–5:00 PM",
+      "slidingFee": "Medicare-certified Rural Health Clinic; accepts Medicare, Medicaid, and self-pay",
+      "services": [
+        "Rural primary care",
+        "chronic disease management",
+        "preventive visits"
+      ],
+      "url": "https://www.uborahealth.com/clinics/houston-county-family-medical-clinic-673953",
+      "notes": "Medicare-certified Rural Health Clinic serving Crockett and rural Houston County.",
+      "altPhone": "",
+      "saturday": false
+    },
+    {
+      "name": "UT Health East Texas Physicians — Jacksonville Primary Care (RHC)",
+      "type": "Rural Health Clinic",
+      "region": "East Texas",
+      "county": "Cherokee County",
+      "city": "Jacksonville",
+      "address": "203 Nacogdoches St., Ste. 280, Jacksonville, TX 75766",
+      "phone": "(903) 541-5396",
+      "hours": "Mon–Fri 8:00 AM–5:00 PM",
+      "slidingFee": "Medicare-certified Rural Health Clinic; accepts Medicare, Medicaid, and hospital financial assistance",
+      "services": [
+        "Rural primary care",
+        "chronic disease care",
+        "preventive screenings"
+      ],
+      "url": "https://uthealtheasttexas.com/location/entity5310/",
+      "notes": "Medicare-certified RHC adjacent to UT Health Jacksonville serving Cherokee County.",
+      "altPhone": "(903) 541-5378",
+      "saturday": false
+    }
+  ]
+}

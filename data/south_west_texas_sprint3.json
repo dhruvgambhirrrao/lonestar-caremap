@@ -1,0 +1,248 @@
+[
+  {
+    "id": "gateway-zapata",
+    "name": "Gateway Community Health Center \u2014 Zapata Clinic",
+    "region": "South Texas",
+    "county": "Zapata County",
+    "city": "Zapata",
+    "type": "FQHC",
+    "address": "210 N Rathmell Ave., Zapata, TX 78076",
+    "phone": "(956) 795-8100",
+    "altPhone": "24/7 after-hours provider on-call",
+    "hours": "Mon\u2013Fri 8:00 AM\u20135:00 PM (Medical, Dental & Next-Day Pharmacy)",
+    "saturday": false,
+    "payment": "FQHC serving Zapata County (SVI 1.00, 0 hospitals, 40.7 mi to nearest hospital) with sliding-fee scale and next-day pharmacy delivery.",
+    "services": [
+      "Primary Care",
+      "Dental Clinic",
+      "Next-Day Pharmacy",
+      "24/7 On-Call"
+    ],
+    "url": "https://gatewaychc.com/zapata-clinic/"
+  },
+  {
+    "id": "pvida-sierra-blanca",
+    "name": "Project Vida Health Center \u2014 Sierra Blanca",
+    "region": "West Texas",
+    "county": "Hudspeth County",
+    "city": "Sierra Blanca",
+    "type": "FQHC",
+    "address": "500 E Walling St., Sierra Blanca, TX 79851",
+    "phone": "(915) 369-0038",
+    "altPhone": "Bilingual English/Spanish",
+    "hours": "Mon\u2013Fri 8:00 AM\u20135:00 PM",
+    "saturday": false,
+    "payment": "FQHC lifeline in Hudspeth County (SVI 0.99, 0 hospitals, 50.9 mi to nearest hospital) accepting sliding-fee uninsured, Medicaid & Medicare.",
+    "services": [
+      "Primary Care",
+      "Hospital-Desert Lifeline",
+      "Bilingual Care",
+      "Sliding Fee Scale"
+    ],
+    "url": "https://www.uborahealth.com/clinics/project-vida-health-center-sierra-blanca-671944"
+  },
+  {
+    "id": "pvida-dell-city",
+    "name": "Project Vida Health Center \u2014 Dell City",
+    "region": "West Texas",
+    "county": "Hudspeth County",
+    "city": "Dell City",
+    "type": "FQHC",
+    "address": "104 S Dodson St., Dell City, TX 79837",
+    "phone": "(915) 964-2860",
+    "altPhone": "Telepsychiatry: (915) 964-2869",
+    "hours": "Call for current clinic & telepsychiatry hours",
+    "saturday": false,
+    "payment": "Active HRSA-designated FQHC serving remote northern Hudspeth County with primary care and telepsychiatry.",
+    "services": [
+      "FQHC Primary Care",
+      "Telepsychiatry",
+      "Remote West TX Access"
+    ],
+    "url": "https://npiregistry.cms.hhs.gov/provider-view/1619245180"
+  },
+  {
+    "id": "pvida-fort-hancock",
+    "name": "Project Vida Health Center \u2014 Fort Hancock",
+    "region": "West Texas",
+    "county": "Hudspeth County",
+    "city": "Fort Hancock",
+    "type": "FQHC",
+    "address": "561 Knox Ave., Fort Hancock, TX 79839",
+    "phone": "(915) 769-1079",
+    "altPhone": "Hudspeth County border corridor",
+    "hours": "Mon\u2013Fri 8:00 AM\u20135:00 PM",
+    "saturday": false,
+    "payment": "Project Vida FQHC site serving uninsured and rural residents in western Hudspeth County.",
+    "services": [
+      "Primary Care",
+      "Preventive Medicine",
+      "Sliding Fee Scale"
+    ],
+    "url": "https://nursa.com/facilities/project-vida-health-center-sierra-blanca"
+  },
+  {
+    "id": "pchs-presidio",
+    "name": "PCHS \u2014 Presidio County Medical Clinic & Pharmacy",
+    "region": "West Texas",
+    "county": "Presidio County",
+    "city": "Presidio",
+    "type": "FQHC",
+    "address": "1501 N Erma Ave., Presidio, TX 79845",
+    "phone": "(432) 229-3030",
+    "altPhone": "On-site Pharmacy: (432) 229-2533",
+    "hours": "Mon\u2013Fri 8 AM\u201312 PM & 1\u20135 PM; Extended Tue\u2013Thu until 10 PM; 1st & 3rd Sat 9 AM\u20133 PM",
+    "saturday": true,
+    "payment": "FQHC medical, behavioral health, dental, and pharmacy hub in zero-hospital Presidio County (43.8 mi to nearest hospital).",
+    "services": [
+      "Extended Hours to 10 PM",
+      "On-Site Pharmacy",
+      "Dental & Behavioral Health",
+      "1st & 3rd Sat"
+    ],
+    "url": "https://www.pchsmedclinic.org/contact"
+  },
+  {
+    "id": "pchs-marfa",
+    "name": "PCHS \u2014 Marfa Community Health Clinic",
+    "region": "West Texas",
+    "county": "Presidio County",
+    "city": "Marfa",
+    "type": "FQHC",
+    "address": "406 S Summer St., Marfa, TX 79843",
+    "phone": "(432) 729-1800",
+    "altPhone": "Closed Wednesdays",
+    "hours": "Mon\u2013Tue & Thu\u2013Fri 8:00 AM\u201312:00 PM & 1:00 PM\u20135:00 PM",
+    "saturday": false,
+    "payment": "Preventative Care Health Services FQHC serving northern Presidio County.",
+    "services": [
+      "Primary Care",
+      "Behavioral Health",
+      "Sliding Fee Scale"
+    ],
+    "url": "https://www.pchsmedclinic.org/contact"
+  },
+  {
+    "id": "cacost-falfurrias",
+    "name": "CACOST \u2014 Falfurrias Health Center",
+    "region": "South Texas",
+    "county": "Brooks County",
+    "city": "Falfurrias",
+    "type": "FQHC",
+    "address": "1302 S St Marys St., Ste B, Falfurrias, TX 78355",
+    "phone": "(361) 325-9404",
+    "altPhone": "English, Spanish & Hindi",
+    "hours": "Mon\u2013Fri 8:00 AM\u201312:00 PM & 1:00 PM\u20135:00 PM",
+    "saturday": false,
+    "payment": "HRSA Section 330 FQHC serving zero-hospital Brooks County (38.6 mi to nearest hospital) with sliding-fee discounts.",
+    "services": [
+      "Family Medicine",
+      "Pediatrics",
+      "Sliding Fee Scale",
+      "Multilingual Staff"
+    ],
+    "url": "https://npin.cdc.gov/organization/community-action-corporation-south-texas-2"
+  },
+  {
+    "id": "cacost-benavides",
+    "name": "CACOST \u2014 Benavides Health Center",
+    "region": "South Texas",
+    "county": "Duval County",
+    "city": "Benavides",
+    "type": "FQHC",
+    "address": "115 W Main St., Benavides, TX 78341",
+    "phone": "(361) 256-3663",
+    "altPhone": "Closed 12:00\u20131:00 PM for lunch",
+    "hours": "Mon\u2013Fri 8:00 AM\u201312:00 PM & 1:00 PM\u20135:00 PM",
+    "saturday": false,
+    "payment": "HRSA Section 330 FQHC serving zero-hospital Duval County (SVI 0.98, 22.4 mi to nearest hospital) welcoming uninsured patients.",
+    "services": [
+      "Primary Care",
+      "Sliding Fee Scale",
+      "Bilingual Care"
+    ],
+    "url": "https://npin.cdc.gov/organization/community-action-corporation-south-texas-5"
+  },
+  {
+    "id": "suclinica-raymondville",
+    "name": "Su Clinica \u2014 Raymondville & Drive-Thru Pharmacy",
+    "region": "South Texas",
+    "county": "Willacy County",
+    "city": "Raymondville",
+    "type": "FQHC",
+    "address": "131 FM 3168, Raymondville, TX 78580",
+    "phone": "(956) 365-6000",
+    "altPhone": "After-hours nurse advice line via main number",
+    "hours": "Medical/Dental Mon\u2013Fri 8 AM\u20135 PM; Pharmacy Mon\u2013Fri 9 AM\u20136 PM (closed 1\u20132 PM)",
+    "saturday": false,
+    "payment": "Full-service FQHC serving zero-hospital Willacy County (SVI 0.98) with adult medicine, pediatrics, women's health, dental & drive-thru pharmacy.",
+    "services": [
+      "Adult & Pediatric Care",
+      "Drive-Thru Pharmacy",
+      "Dental & Women's Health",
+      "After-Hours Nurse Line"
+    ],
+    "url": "https://www.suclinica.org/raymondville/"
+  },
+  {
+    "id": "strhs-cotulla",
+    "name": "South Texas Rural Health Services \u2014 Cotulla Clinic",
+    "region": "South Texas",
+    "county": "La Salle County",
+    "city": "Cotulla",
+    "type": "FQHC",
+    "address": "105 S Stewart St. (Admin: 207 Tilden St.), Cotulla, TX 78014",
+    "phone": "(830) 879-2502",
+    "altPhone": "Admin: (830) 879-3047",
+    "hours": "Mon 9:00 AM\u20136:00 PM; Tue\u2013Fri 8:00 AM\u20135:00 PM",
+    "saturday": false,
+    "payment": "Rural community health center serving zero-hospital La Salle County (SVI 0.91, 37.2 mi to nearest hospital).",
+    "services": [
+      "Primary Care",
+      "Hospital-Desert Access",
+      "Sliding Fee Scale"
+    ],
+    "url": "https://southtexasruralhealth.com/contact-us/"
+  },
+  {
+    "id": "vidaysalud-crystal-city",
+    "name": "Vida Y Salud-Health Systems \u2014 Crystal City Main Clinic",
+    "region": "South Texas",
+    "county": "Zavala County",
+    "city": "Crystal City",
+    "type": "FQHC",
+    "address": "308 Cesar Chavez Ave., Crystal City, TX 78839",
+    "phone": "(830) 374-2301",
+    "altPhone": "After-hours on-call provider: (830) 374-2654",
+    "hours": "Mon\u2013Fri 8:00 AM\u20136:00 PM",
+    "saturday": false,
+    "payment": "Bilingual FQHC serving zero-hospital Zavala County (SVI 0.91, 24.3 mi to nearest hospital) with after-hours on-call providers.",
+    "services": [
+      "Primary Care",
+      "Bilingual English/Spanish",
+      "After-Hours Provider",
+      "WIC & Family Care"
+    ],
+    "url": "https://www.vidaysalud.org/locations"
+  },
+  {
+    "id": "vidaysalud-la-pryor",
+    "name": "Vida Y Salud-Health Systems \u2014 La Pryor Clinic",
+    "region": "South Texas",
+    "county": "Zavala County",
+    "city": "La Pryor",
+    "type": "FQHC",
+    "address": "117 E Hwy 57, La Pryor, TX 78872",
+    "phone": "(830) 365-4526",
+    "altPhone": "After-hours on-call: (830) 374-2654",
+    "hours": "Call for community & school-based clinic hours",
+    "saturday": false,
+    "payment": "Community and school-based safety-net clinic expanding primary care access in rural Zavala County.",
+    "services": [
+      "Community & School-Based Care",
+      "Primary Care",
+      "Bilingual Care"
+    ],
+    "url": "https://www.vidaysalud.org/locations"
+  }
+]

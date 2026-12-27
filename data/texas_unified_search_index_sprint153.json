@@ -1,0 +1,99 @@
+{
+  "metadata": {
+    "dataset_id": "texas_unified_search_index_sprint153",
+    "title": "LoneStar CareMap Unified Statewide Search & Filter Index Architecture",
+    "sprint": 153,
+    "release_candidate": "v17.0-rc1",
+    "geographic_scope": "Statewide Texas (254/254 counties, 11 Texas Public Health Regions)",
+    "last_verified": "2026-12-27",
+    "pii_contained": false,
+    "indexed_modules_count": 76,
+    "indexed_overlay_layers_count": 39
+  },
+  "search_engine_config": {
+    "execution_mode": "100% client-side static JSON index (zero backend server, zero user tracking, works offline after first load)",
+    "query_normalization": {
+      "lowercase": true,
+      "strip_diacritics": true,
+      "accent_folding_es_en": true,
+      "county_suffix_optional": true,
+      "zip_prefix_match_min_digits": 3
+    },
+    "fuzzy_matching": {
+      "max_edit_distance": 2,
+      "prefix_boost": 2.5,
+      "exact_county_boost": 5.0,
+      "exact_zip_boost": 6.0,
+      "emergency_keyword_pin_top": true
+    }
+  },
+  "facet_filters": [
+    {
+      "facet_id": "service_category",
+      "label_en": "Care & Support Type",
+      "label_es": "Tipo de Atención y Apoyo",
+      "options": [
+        "primary_care_fqhc_rhc",
+        "zero_hospital_desert_emergency",
+        "maternal_ob_care",
+        "behavioral_health_988_lmha",
+        "dental_vision_safety_net",
+        "pediatric_tvfc_sbhc_cshcn",
+        "veterans_mvpn_988_press_1",
+        "poison_control_toxicology",
+        "occupational_heat_pesticide_wps",
+        "telehealth_library_broadband",
+        "patient_rights_emtala_1557",
+        "family_violence_taasa"
+      ]
+    },
+    {
+      "facet_id": "cost_and_eligibility",
+      "label_en": "Cost & Insurance",
+      "label_es": "Costo y Seguro Médico",
+      "options": [
+        "uninsured_sliding_fee",
+        "free_charitable_clinic",
+        "medicaid_chip_accepted",
+        "tvfc_zero_cost_child_vaccine",
+        "cshcn_up_to_200_fpl",
+        "free_24_7_hotline"
+      ]
+    },
+    {
+      "facet_id": "language_and_access",
+      "label_en": "Language & Accessibility",
+      "label_es": "Idioma y Accesibilidad",
+      "options": [
+        "spanish_speaking_staff",
+        "free_medical_interpreter_1557",
+        "telehealth_pod_or_video",
+        "24_7_availability",
+        "walk_in_or_same_day"
+      ]
+    }
+  ],
+  "emergency_fast_path_triggers": [
+    {
+      "keywords_en": ["poison", "swallowed", "overdose", "pesticide", "chemical", "snake bite"],
+      "keywords_es": ["veneno", "intoxicacion", "pesticida", "quimico", "mordedura"],
+      "pinned_resource": "Texas Poison Center Network (24/7 Free Multilingual)",
+      "phone": "1-800-222-1222",
+      "source_url": "https://poisoncontrol.org/"
+    },
+    {
+      "keywords_en": ["suicide", "crisis", "mental health emergency", "veteran crisis"],
+      "keywords_es": ["suicidio", "crisis", "salud mental", "emergencia emocional"],
+      "pinned_resource": "988 Suicide & Crisis Lifeline (Press 1 for Veterans, Press 2 for Spanish)",
+      "phone": "988",
+      "source_url": "https://988lifeline.org/"
+    },
+    {
+      "keywords_en": ["emergency room", "refused care", "emtala", "chest pain", "labor"],
+      "keywords_es": ["sala de emergencias", "emergencia medica", "parto", "dolor de pecho"],
+      "pinned_resource": "911 Emergency & EMTALA Federal Right to Emergency Screening & Stabilization",
+      "phone": "911",
+      "source_url": "https://www.cms.gov/medicare/regulations-guidance/legislation/emergency-medical-treatment-labor-act"
+    }
+  ]
+}

@@ -1,0 +1,114 @@
+{
+  "metadata": {
+    "sprint": 63,
+    "version": "v9.0",
+    "title": "Hill Country & Brazos-Cross Timbers Frontier Expansion",
+    "status": "Commit-Ready Staged JSON",
+    "new_clinics_count": 6,
+    "new_counties": [
+      "Bandera County",
+      "Llano County",
+      "Hood County",
+      "Somervell County",
+      "Shackelford County"
+    ],
+    "new_deserts": [
+      {
+        "county": "Bandera County",
+        "desert_number": 30,
+        "verification_url": "https://rhtcompass.com/tx/counties/bandera"
+      },
+      {
+        "county": "Shackelford County",
+        "desert_number": 31,
+        "verification_url": "https://rhtcompass.com/tx/counties/shackelford"
+      }
+    ]
+  },
+  "clinics": [
+    {
+      "name": "Peterson Medical Associates — Bandera",
+      "county": "Bandera County",
+      "region": "Central Texas",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "3540 SH 16 S., Ste. 1-D, Bandera, TX 78003",
+      "phone": "(830) 522-2002",
+      "hours": "Mon–Fri 8:00 AM–4:30 PM",
+      "eligibility": "Regional nonprofit health system primary care serving Bandera County (Zero-Hospital Desert #30)",
+      "services": ["Primary Care", "Family Medicine", "Preventive Care", "Chronic Care"],
+      "lat": 29.7266,
+      "lng": -99.0736,
+      "url": "https://www.petersonhealth.com/locations/peterson-medical-associates-bandera/"
+    },
+    {
+      "name": "Baylor Scott & White Clinic — Llano",
+      "county": "Llano County",
+      "region": "Central Texas",
+      "type": "Community Clinic",
+      "address": "102 E. Young St., Llano, TX 78643",
+      "phone": "(325) 248-2000",
+      "hours": "Mon–Fri 8:00 AM–5:00 PM",
+      "eligibility": "Nonprofit health system family medicine clinic with charity care financial assistance; Medicaid & Medicare",
+      "services": ["Primary Care", "Family Medicine", "Preventive Screenings", "Chronic Care"],
+      "lat": 30.7593,
+      "lng": -98.6750,
+      "url": "https://www.bswhealth.com/locations/clinic/llano"
+    },
+    {
+      "name": "Lakeside Physicians Express Care — Granbury",
+      "county": "Hood County",
+      "region": "North Texas",
+      "type": "Community Clinic",
+      "address": "3801 E. Hwy. 377, Ste. 100, Granbury, TX 76049",
+      "phone": "(817) 573-1380",
+      "hours": "Daily 8:00 AM–8:00 PM",
+      "eligibility": "Hospital-affiliated walk-in & primary care clinic with eligibility navigation for federal, state & county coverage",
+      "services": ["Walk-In Care", "Primary Care", "Acute Illness", "Eligibility Services"],
+      "lat": 32.4557,
+      "lng": -97.7347,
+      "url": "https://www.lakegranburymedicalcenter.com/lake-granbury/walk-in-clinics.aspx"
+    },
+    {
+      "name": "The Clinic at Glen Rose",
+      "county": "Somervell County",
+      "region": "North Texas",
+      "type": "Community Clinic",
+      "address": "1009 NE Big Bend Trail, Glen Rose, TX 76043",
+      "phone": "(254) 513-2300",
+      "hours": "Mon–Thu 8:00 AM–5:00 PM; Fri 8:00 AM–1:00 PM",
+      "eligibility": "Rural family practice & laboratory clinic serving Somervell County",
+      "services": ["Family Medicine", "Primary Care", "On-Site Lab", "Preventive Care"],
+      "lat": 32.2385,
+      "lng": -97.7458,
+      "url": "https://the-clinic-at-glen-rose.wheree.com/"
+    },
+    {
+      "name": "ResourceCare Community Health Center — Albany",
+      "county": "Shackelford County",
+      "region": "North Texas",
+      "type": "Community Clinic",
+      "address": "725 Pate St., Albany, TX 76430",
+      "phone": "(325) 762-2447",
+      "hours": "Mon–Fri 8:00 AM–5:00 PM",
+      "eligibility": "Nonprofit community health center serving Shackelford County (Zero-Hospital Desert #31); accepting new patients",
+      "services": ["Primary Care", "Family Medicine", "Preventive Care", "Chronic Care"],
+      "lat": 32.7235,
+      "lng": -99.2973,
+      "url": "https://doctors.wellmedhealthcare.com/locations/details/14853"
+    },
+    {
+      "name": "Shackelford County Health Clinic",
+      "county": "Shackelford County",
+      "region": "North Texas",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "450 Kenshalo St., Albany, TX 76430",
+      "phone": "(325) 762-3661",
+      "hours": "Mon–Thu 8:00 AM–5:00 PM; Fri 8:00 AM–12:00 PM",
+      "eligibility": "County hospital-district primary care clinic serving Shackelford County (Zero-Hospital Desert #31)",
+      "services": ["Primary Care", "Family Medicine", "Preventive Care"],
+      "lat": 32.7250,
+      "lng": -99.2965,
+      "url": "https://acallforhelp.communityos.org/resources-readonly/render/id/220/form/site/record_id/359"
+    }
+  ]
+}

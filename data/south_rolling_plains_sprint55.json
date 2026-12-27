@@ -1,0 +1,193 @@
+{
+  "meta": {
+    "sprint": 55,
+    "version": "v7.3",
+    "title": "South Plains & Rolling Plains Frontier Expansion (60%+ of Texas Milestone)",
+    "verified_date": "2026-12-26",
+    "new_counties": [
+      "Swisher County",
+      "Yoakum County",
+      "Gaines County",
+      "Parmer County",
+      "Terry County",
+      "Lamb County",
+      "Haskell County",
+      "Knox County"
+    ],
+    "new_zero_hospital_deserts": []
+  },
+  "clinics": [
+    {
+      "name": "Tulia Rural Health Clinic (Swisher Memorial)",
+      "county": "Swisher County",
+      "region": "Panhandle & Plains",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "105 Hospital Ave., Tulia, TX 79088",
+      "phone": "(806) 995-4122",
+      "hours": "Mon\u2013Fri 8:00 AM\u20135:00 PM; Sat 8:00 AM\u201312:00 PM",
+      "eligibility": "Hospital-affiliated Rural Health Clinic; Medicaid, Medicare & rural self-pay accepted",
+      "services": [
+        "Primary Care",
+        "Family Medicine",
+        "Preventive Care",
+        "Acute Care"
+      ],
+      "url": "https://nursa.com/facilities/tulia-rural-health-clinic"
+    },
+    {
+      "name": "West Texas Medical Center \u2014 Denver City RHC",
+      "county": "Yoakum County",
+      "region": "Permian Basin & Concho Valley",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "415 N. Avenue F, Denver City, TX 79323",
+      "phone": "(806) 592-9501",
+      "hours": "Mon\u2013Fri 8:00 AM\u20135:00 PM",
+      "eligibility": "Medicare-certified Rural Health Clinic; Medicaid, Medicare & uninsured self-pay accepted",
+      "services": [
+        "Primary Care",
+        "Family Medicine",
+        "Chronic Disease Management"
+      ],
+      "url": "https://www.uborahealth.com/clinics/west-texas-medical-center-458811"
+    },
+    {
+      "name": "Plains Clinic (Yoakum County RHC)",
+      "county": "Yoakum County",
+      "region": "Permian Basin & Concho Valley",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "602 State Hwy. 214, Plains, TX 79355",
+      "phone": "(806) 456-6365",
+      "hours": "Mon\u2013Fri 8:00 AM\u20135:00 PM",
+      "eligibility": "Rural Health Clinic serving Yoakum County; Medicaid, Medicare & uninsured welcome",
+      "services": [
+        "Primary Care",
+        "Preventive Care",
+        "Acute Care"
+      ],
+      "url": "https://carelistings.com/rural-health-centers/brownfield-tx/brownfield-regional-medical-center/5ace890293efd2372f99048e"
+    },
+    {
+      "name": "Seminole Family Medical Clinic (Seminole Hospital District RHC)",
+      "county": "Gaines County",
+      "region": "Permian Basin & Concho Valley",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "207 NW 8th St., Seminole, TX 79360",
+      "phone": "(432) 758-1155",
+      "hours": "Mon\u2013Fri 8:00 AM\u20135:00 PM (Walk-ins accepted)",
+      "eligibility": "Sliding-fee discounts based on family size & income (EN/ES/DE notices); Medicaid & Medicare accepted",
+      "services": [
+        "Primary Care",
+        "OB/GYN",
+        "Immunizations",
+        "Lab Services",
+        "Chronic Care",
+        "Walk-In Urgent Care"
+      ],
+      "url": "https://seminolehospitaldistrict.com/rural-health-clinic/"
+    },
+    {
+      "name": "Friona Rural Health Clinic (Parmer Medical Center)",
+      "county": "Parmer County",
+      "region": "Panhandle & Plains",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "1307 Cleveland Ave., Friona, TX 79035",
+      "phone": "(806) 250-2781",
+      "hours": "Mon\u2013Fri 8:00 AM\u20135:00 PM (Same-day & walk-in appointments)",
+      "eligibility": "Rural Health Clinic accepting Texas Health Steps, Texas Medicaid, Medicare & uninsured self-pay; Se Habla Espa\u00f1ol",
+      "services": [
+        "Primary Care",
+        "Pediatrics",
+        "Geriatrics",
+        "Preventive Care",
+        "Walk-In Care"
+      ],
+      "url": "https://www.parmermedicalcenter.com/frionaruralhealthclinic.html"
+    },
+    {
+      "name": "Brownfield Regional Medical Center \u2014 BRMC Clinic",
+      "county": "Terry County",
+      "region": "Panhandle & Plains",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "703 E. Felt St., Brownfield, TX 79316",
+      "phone": "(806) 637-3551",
+      "hours": "Mon\u2013Fri 7:00 AM\u20137:00 PM; Sat 8:00 AM\u20133:00 PM (Walk-ins welcome)",
+      "eligibility": "Hospital-district Rural Health Clinic; extended 12-hour weekday & Saturday hours; indigent care available",
+      "services": [
+        "Primary Care",
+        "Walk-In Care",
+        "Family Medicine",
+        "Chronic Disease Management"
+      ],
+      "url": "https://www.brownfield-rmc.org/clinic"
+    },
+    {
+      "name": "Lamb Healthcare Center \u2014 LHC Family Medicine (RHC)",
+      "county": "Lamb County",
+      "region": "Panhandle & Plains",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "1600 S. Sunset Ave., Littlefield, TX 79339",
+      "phone": "(806) 385-6424",
+      "hours": "Mon/Wed/Fri 8:00 AM\u20135:00 PM; Tue/Thu 8:00 AM\u20138:00 PM; Sat 9:00 AM\u20131:00 PM",
+      "eligibility": "County hospital Rural Health Clinic; extended evening & Saturday hours; Medicaid, Medicare & county indigent care",
+      "services": [
+        "Primary Care",
+        "Family Medicine",
+        "Obstetrics",
+        "Lab & Radiology",
+        "Preventive Care"
+      ],
+      "url": "https://www.lambhc.org/lhcfm"
+    },
+    {
+      "name": "Haskell Rural Health Clinic (Haskell Memorial Hospital)",
+      "county": "Haskell County",
+      "region": "North Texas",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "1417 N. 1st St., Haskell, TX 79521",
+      "phone": "(940) 228-0612",
+      "hours": "Mon\u2013Fri 8:00 AM\u201312:00 PM, 1:00 PM\u20135:00 PM",
+      "eligibility": "Hospital Rural Health Clinic with Charity Program & Indigent Health Care Program (IHCP); Medicaid/Medicare accepted",
+      "services": [
+        "Primary Care",
+        "Family Medicine",
+        "Preventive Care",
+        "Indigent Care"
+      ],
+      "url": "https://acallforhelp.communityos.org/resources-readonly/render/id/145/form/site/record_id/580"
+    },
+    {
+      "name": "Knox County Hospital District \u2014 Munday Clinic (RHC)",
+      "county": "Knox County",
+      "region": "North Texas",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "120 E. D St., Munday, TX 76371",
+      "phone": "(940) 422-5271",
+      "hours": "Mon\u2013Fri 8:00 AM\u201312:00 PM, 1:00 PM\u20135:00 PM",
+      "eligibility": "County Hospital District Rural Health Clinic; Medicaid, Medicare & rural self-pay accepted",
+      "services": [
+        "Primary Care",
+        "Family Medicine",
+        "Chronic Disease Management"
+      ],
+      "url": "https://npiscope.com/npi/1225095441"
+    },
+    {
+      "name": "South Plains Rural Health Services \u2014 Levelland Clinic & Pharmacy",
+      "county": "Hockley County",
+      "region": "Panhandle & Plains",
+      "type": "FQHC",
+      "address": "1000 FM 300, Levelland, TX 79336",
+      "phone": "(806) 894-7842",
+      "hours": "Mon\u2013Fri 8:00 AM\u20136:00 PM; Sat 8:00 AM\u201312:00 PM",
+      "eligibility": "HRSA FQHC Sliding Fee Scale + on-site 340B Pharmacy (Option 2); uninsured welcome",
+      "services": [
+        "Primary Care",
+        "Dental",
+        "Behavioral Health",
+        "340B Pharmacy",
+        "Pediatrics"
+      ],
+      "url": "https://sprhs.org/contact-us/"
+    }
+  ]
+}

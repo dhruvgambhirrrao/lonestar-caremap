@@ -1,0 +1,285 @@
+{
+  "sprint": 11,
+  "added_clinics": 14,
+  "clinics": [
+    {
+      "name": "Centro San Vicente \u2014 Alameda Main Clinic",
+      "type": "FQHC",
+      "region": "West Texas",
+      "county": "El Paso County",
+      "city": "El Paso",
+      "address": "8061 Alameda Ave., El Paso, TX 79915",
+      "phone": "(915) 859-7545 (Toll-Free: (877) 415-5106)",
+      "hours": "Mon\u2013Fri 7:00 AM\u20136:30 PM / 7:00 PM",
+      "saturday": false,
+      "slidingFee": "HRSA Section 330 FQHC sliding-fee scale based on household size & income; uninsured welcome.",
+      "services": [
+        "Primary Care",
+        "Bilingual EN/ES",
+        "Extended Hours",
+        "Chronic Disease / CKM"
+      ],
+      "notes": "Major Lower Valley El Paso FQHC offering early-morning and evening weekday access.",
+      "url": "https://npin.cdc.gov/organization/centro-san-vicente"
+    },
+    {
+      "name": "Centro San Vicente \u2014 Homeless Health Care Center",
+      "type": "FQHC",
+      "region": "West Texas",
+      "county": "El Paso County",
+      "city": "El Paso",
+      "address": "1225 Texas Ave., El Paso, TX 79901",
+      "phone": "(915) 859-7545",
+      "hours": "Mon\u2013Fri ~40 hrs/week (call to confirm daily walk-in times)",
+      "saturday": false,
+      "slidingFee": "No charge or small nominal fee by household income; uninsured & unhoused patients welcome.",
+      "services": [
+        "Primary Care",
+        "Enabling Services",
+        "Bilingual EN/ES"
+      ],
+      "notes": "Downtown El Paso HRSA Section 330 safety-net site dedicated to uninsured and unhoused residents.",
+      "url": "https://www.blackhealth.org/clinic/centro-san-vicente-homeless-health-care-center-el-paso-tx-7f4c4b40/"
+    },
+    {
+      "name": "Centro de Salud Familiar La Fe \u2014 Central Clinic & Pharmacy",
+      "type": "FQHC",
+      "region": "West Texas",
+      "county": "El Paso County",
+      "city": "El Paso",
+      "address": "700 S Ochoa St., El Paso, TX 79901",
+      "phone": "(915) 545-4550",
+      "hours": "Clinic Mon\u2013Fri 8:00 AM\u20135:00 PM; Pharmacy 8:30 AM\u20135:30 PM; Lab 6:00 AM\u20135:30 PM",
+      "saturday": false,
+      "slidingFee": "FQHC sliding-fee discount & on-site 340B pharmacy for uninsured border patients.",
+      "services": [
+        "Primary Care",
+        "On-Site Pharmacy / 340B",
+        "Early Lab (6 AM)",
+        "WIC",
+        "Bilingual EN/ES"
+      ],
+      "notes": "Flagship Segundo Barrio FQHC with integrated pharmacy and early-morning lab.",
+      "url": "https://lafe-ep.org/central-clinic/"
+    },
+    {
+      "name": "Centro de Salud Familiar La Fe \u2014 San Elizario Clinic",
+      "type": "FQHC",
+      "region": "West Texas",
+      "county": "El Paso County",
+      "city": "San Elizario",
+      "address": "12101 Socorro Rd., San Elizario, TX 79849",
+      "phone": "(915) 545-6156",
+      "hours": "Mon\u2013Fri 8:00 AM\u20135:00 PM",
+      "saturday": false,
+      "slidingFee": "FQHC sliding-fee primary care serving rural Lower Valley / Mission Valley El Paso County.",
+      "services": [
+        "Primary Care",
+        "Bilingual EN/ES",
+        "Rural Border Access"
+      ],
+      "notes": "Serves unincorporated rural colonias and San Elizario border communities.",
+      "url": "https://lafe-ep.org/our-clinics/"
+    },
+    {
+      "name": "Nuestra Clinica del Valle \u2014 San Juan Clinic",
+      "type": "FQHC",
+      "region": "South Texas",
+      "county": "Hidalgo County",
+      "city": "San Juan",
+      "address": "801 W 1st St., San Juan, TX 78589",
+      "phone": "(956) 787-0787",
+      "hours": "Mon\u2013Fri 8:00 AM\u20135:00 PM; Night Clinic Tue 6:00 PM\u20139:00 PM",
+      "saturday": false,
+      "slidingFee": "FQHC sliding-fee scale for uninsured Rio Grande Valley families.",
+      "services": [
+        "Family & Internal Medicine",
+        "Dental",
+        "Behavioral Health",
+        "Tuesday Night Clinic",
+        "Bilingual EN/ES"
+      ],
+      "notes": "Flagship Hidalgo County FQHC serving the Valley since 1971 with Tuesday evening clinic.",
+      "url": "https://www.nuestraclinicadelvalle.org/locations/san-juan-clinic"
+    },
+    {
+      "name": "Nuestra Clinica del Valle \u2014 San Juan Women's Health & Drive-Thru Pharmacy",
+      "type": "FQHC",
+      "region": "South Texas",
+      "county": "Hidalgo County",
+      "city": "San Juan",
+      "address": "806 W 3rd St., San Juan, TX 78589",
+      "phone": "(956) 702-0589",
+      "hours": "Clinic Mon\u2013Fri 8:00 AM\u20135:00 PM; Pharmacy Drive-Thru Mon\u2013Fri 8:00 AM\u20134:30 PM",
+      "saturday": false,
+      "slidingFee": "Sliding-fee OB/GYN & preventive care plus on-site drive-thru 340B pharmacy.",
+      "services": [
+        "OB/GYN & Women's Health",
+        "Drive-Thru 340B Pharmacy",
+        "Bilingual EN/ES"
+      ],
+      "notes": "Dedicated women's health center with convenient drive-thru prescription pickup.",
+      "url": "https://www.nuestraclinicadelvalle.org/locations"
+    },
+    {
+      "name": "Nuestra Clinica del Valle \u2014 Mission Clinic",
+      "type": "FQHC",
+      "region": "South Texas",
+      "county": "Hidalgo County",
+      "city": "Mission",
+      "address": "611 N Bryan Rd., Mission, TX 78572",
+      "phone": "(956) 580-9594",
+      "hours": "Mon\u2013Fri 8:00 AM\u20135:00 PM",
+      "saturday": false,
+      "slidingFee": "FQHC sliding-fee scale regardless of insurance status.",
+      "services": [
+        "Primary Care",
+        "Dental",
+        "Behavioral Health",
+        "Bilingual EN/ES"
+      ],
+      "notes": "Western Hidalgo County FQHC serving Mission, Alton, and surrounding colonias.",
+      "url": "https://www.nuestraclinicadelvalle.org/locations"
+    },
+    {
+      "name": "Hope Family Health Center \u2014 McAllen Free Clinic",
+      "type": "Charity",
+      "region": "South Texas",
+      "county": "Hidalgo County",
+      "city": "McAllen",
+      "address": "2332 Jordan Rd., McAllen, TX 78503",
+      "phone": "(956) 994-3319",
+      "hours": "Mon\u2013Thu 8:00 AM\u20135:00 PM; Fri 8:00 AM\u20132:00 PM",
+      "saturday": false,
+      "slidingFee": "Donor-funded free/low-cost medical & counseling care for uninsured low-income RGV families.",
+      "services": [
+        "Primary Care",
+        "Chronic Disease & Obesity Mgmt",
+        "Labs & EKGs",
+        "Medications",
+        "Counseling"
+      ],
+      "notes": "Nonprofit charity clinic offering annual labs, EKGs, chronic disease care, and medications for qualified uninsured patients.",
+      "url": "https://hfhcenter.org/"
+    },
+    {
+      "name": "Nuestra Clinica del Valle \u2014 Rio Grande City Clinic",
+      "type": "FQHC",
+      "region": "South Texas",
+      "county": "Starr County",
+      "city": "Rio Grande City",
+      "address": "600 N Garza St., Ste. A, Rio Grande City, TX 78582",
+      "phone": "(956) 488-1529",
+      "hours": "Mon\u2013Fri 8:00 AM\u20135:00 PM",
+      "saturday": false,
+      "slidingFee": "FQHC sliding-fee scale for uninsured Starr County residents.",
+      "services": [
+        "Family & Internal Medicine",
+        "Chronic Disease / CKM",
+        "Bilingual EN/ES"
+      ],
+      "notes": "Primary safety-net hub in Starr County, one of Texas's highest-uninsured border counties.",
+      "url": "https://www.nuestraclinicadelvalle.org/locations"
+    },
+    {
+      "name": "Nuestra Clinica del Valle \u2014 Roma Clinic",
+      "type": "FQHC",
+      "region": "South Texas",
+      "county": "Starr County",
+      "city": "Roma",
+      "address": "2891 E Grant St., Roma, TX 78584",
+      "phone": "(956) 849-2100",
+      "hours": "Mon\u2013Fri 8:00 AM\u20135:00 PM (Walk-ins welcome)",
+      "saturday": false,
+      "slidingFee": "FQHC sliding-fee scale; walk-ins welcome.",
+      "services": [
+        "Primary Care",
+        "Walk-In Access",
+        "Bilingual EN/ES"
+      ],
+      "notes": "Western Starr County border FQHC explicitly welcoming walk-in patients.",
+      "url": "https://www.nuestraclinicadelvalle.org/locations/roma-clinic"
+    },
+    {
+      "name": "Su Clinica \u2014 Brownsville Full-Service Clinic & Drive-Thru Pharmacy",
+      "type": "FQHC",
+      "region": "South Texas",
+      "county": "Cameron County",
+      "city": "Brownsville",
+      "address": "105 E Alton Gloor Blvd., Brownsville, TX 78526",
+      "phone": "(956) 365-6000 (After-hours nurse advice line)",
+      "hours": "Adult Mon\u2013Fri 8 AM\u20135 PM; Peds Mon\u2013Fri 8 AM\u20138:30 PM, Sat\u2013Sun 11 AM\u20134:30 PM; 2nd Sat Women/Dental/BH; Pharmacy Drive-Thru Mon\u2013Fri 9 AM\u20136 PM",
+      "saturday": true,
+      "slidingFee": "NCQA PCMH FQHC with sliding-fee scale & drive-thru 340B pharmacy.",
+      "services": [
+        "Adult & Pediatric Care",
+        "OB/GYN",
+        "Dental",
+        "Drive-Thru 340B Pharmacy",
+        "Weekend & Night Hours"
+      ],
+      "notes": "Four mini-clinics under one roof with lab, X-ray, night pediatrics, and drive-thru pharmacy.",
+      "url": "https://www.suclinica.org/brownsville/"
+    },
+    {
+      "name": "Brownsville Community Health Center \u2014 New Horizon Medical Center",
+      "type": "FQHC",
+      "region": "South Texas",
+      "county": "Cameron County",
+      "city": "Brownsville",
+      "address": "191 E Price Rd., Brownsville, TX 78521",
+      "phone": "(956) 548-7400",
+      "hours": "Mon\u2013Tue & Thu\u2013Fri 8:00 AM\u20135:00 PM; Wed 10:00 AM\u20136:00 PM; Sat 9:00 AM\u20131:00 PM",
+      "saturday": true,
+      "slidingFee": "HRSA FQHC sliding-fee scale serving uninsured Cameron County residents.",
+      "services": [
+        "Primary Care",
+        "Saturday Hours",
+        "Extended Wednesday",
+        "Bilingual EN/ES"
+      ],
+      "notes": "Flagship Brownsville CHC site with Saturday morning and Wednesday evening hours.",
+      "url": "https://my.tachc.org/s/health-center/0TUHr000000aAxKOAU/brownsville-community-health-center"
+    },
+    {
+      "name": "Gateway Community Health Center \u2014 Laredo Central Clinic & Urgent Care",
+      "type": "FQHC",
+      "region": "South Texas",
+      "county": "Webb County",
+      "city": "Laredo",
+      "address": "1515 Pappas St., Laredo, TX 78041",
+      "phone": "(956) 795-8100",
+      "hours": "Medical/Dental Mon\u2013Fri 8 AM\u20135 PM; Urgent Care Mon\u2013Fri 6 PM\u20139 PM, Sat 9 AM\u201312 PM",
+      "saturday": true,
+      "slidingFee": "FQHC sliding-fee primary care, dental, mental health & evening/Saturday urgent care.",
+      "services": [
+        "Primary Care",
+        "Dental",
+        "Mental Health",
+        "Evening & Saturday Urgent Care",
+        "Bilingual EN/ES"
+      ],
+      "notes": "Core Webb County safety-net hub offering evening and Saturday urgent care to reduce ER visits.",
+      "url": "https://connector.hrsa.gov/connector/site-profile/E977A787-A246-4A9C-B7FD-16C090785D2B"
+    },
+    {
+      "name": "Gateway Community Health Center \u2014 Laredo North & South Clinics",
+      "type": "FQHC",
+      "region": "South Texas",
+      "county": "Webb County",
+      "city": "Laredo",
+      "address": "North: 208 Shiloh Dr., Ste. 1 (78045) | South: 2007 S Zapata Hwy. (78046), Laredo, TX",
+      "phone": "(956) 795-8100",
+      "hours": "North: Mon\u2013Thu 8:00 AM\u20139:00 PM, Fri 8:00 AM\u20135:00 PM; South: Mon\u2013Fri 8:00 AM\u20135:00 PM",
+      "saturday": false,
+      "slidingFee": "FQHC sliding-fee scale with extended weeknight hours until 9 PM at North Clinic.",
+      "services": [
+        "Primary Care",
+        "Extended Hours (until 9 PM)",
+        "Bilingual EN/ES"
+      ],
+      "notes": "Expands sliding-fee access to both North and South Laredo neighborhoods.",
+      "url": "https://gatewaychc.com/contact-us/"
+    }
+  ]
+}

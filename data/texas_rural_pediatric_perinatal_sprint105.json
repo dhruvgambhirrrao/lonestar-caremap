@@ -1,0 +1,52 @@
+{
+  "dataset_id": "texas_rural_pediatric_perinatal_sprint105",
+  "sprint": 105,
+  "release_candidate": "v12.0-rc5",
+  "generated_date": "2026-12-26",
+  "title": "Texas Rural Pediatric, Perinatal & School-Age Safety-Net Access Layer (CHIP Perinatal & Texas Health Steps)",
+  "programs": [
+    {
+      "program_id": "tx_chip_perinatal",
+      "name": "CHIP Perinatal",
+      "target_population": "Unborn children of pregnant Texas women who do not qualify for Medicaid",
+      "eligibility": {
+        "standard_income_band": "199% to 202% FPL",
+        "immigration_ineligible_medicaid_band": "At or below 202% FPL for pregnant women ineligible for Medicaid due to immigration status"
+      },
+      "covered_services": {
+        "prenatal_visits": "Up to 20 prenatal visits plus medically necessary additional visits",
+        "delivery_coverage": "199%–202% FPL covered via CHIP Perinatal; <=198% FPL professional fees via CHIP Perinatal and hospital delivery via Emergency Medicaid",
+        "postpartum_care": "2 postpartum visits for the mother"
+      },
+      "enrollment_channels": {
+        "form": "Form H1205",
+        "portal": "https://www.yourtexasbenefits.com/",
+        "fax": "1-877-447-2839",
+        "helpline": "2-1-1 or 877-541-7905",
+        "enrollment_broker": "800-925-9126"
+      },
+      "source_urls": [
+        "https://www.hhs.texas.gov/providers/health-services-providers/chip-perinatal-providers/chip-perinatal-faqs",
+        "https://fhb.hhs.texas.gov/handbooks/texas-works-handbook/d-110-general-policy"
+      ]
+    },
+    {
+      "program_id": "tx_health_steps",
+      "name": "Texas Health Steps (THSteps)",
+      "target_population": "Texas Medicaid-enrolled children and youth from birth through age 20",
+      "covered_services": {
+        "medical_checkups": "Free comprehensive medical checkups starting from birth",
+        "dental_checkups": "Free dental checkups every 3 to 6 months starting at 6 months of age, including fluoride, sealants, emergency dental care, and Level I–III orthodontics",
+        "screenings_and_support": "Developmental/health screenings and case management",
+        "transportation": "Free rides to medical and dental appointments via Nonemergency Medical Transportation (NEMT)"
+      },
+      "contact": {
+        "toll_free": "877-847-8377 (877-THSTEPS)"
+      },
+      "source_urls": [
+        "https://www.hhs.texas.gov/services/health/medicaid-chip/medicaid-chip-members/texas-health-steps",
+        "https://www.hhs.texas.gov/providers/health-services-providers/texas-health-steps/dental-providers"
+      ]
+    }
+  ]
+}

@@ -1,0 +1,62 @@
+{
+  "dataset_id": "texas_rural_pharmacy_desert_telepharmacy_sprint108",
+  "sprint": 108,
+  "release_candidate": "v12.0-rc8",
+  "generated_date": "2026-12-27",
+  "title": "Texas Rural Pharmacy Desert, Telepharmacy & Mail-Order Safety-Net Layer",
+  "regulatory_framework": {
+    "authority": "Texas State Board of Pharmacy (TSBP)",
+    "rule": "22 TAC §291.121 — Remote Pharmacy Services",
+    "modalities": [
+      {
+        "subsection": "§291.121(a)",
+        "name": "Automated Pharmacy Systems (APS)",
+        "description": "Mechanical system dispensing prescription drugs and maintaining transaction records at a remote site."
+      },
+      {
+        "subsection": "§291.121(b)",
+        "name": "Emergency Medication Kits (E-Kits)",
+        "description": "Emergency medication kits deployed at remote clinical sites under provider pharmacy oversight and biennial renewal."
+      },
+      {
+        "subsection": "§291.121(c)",
+        "name": "Telepharmacy Systems",
+        "description": "Electronic dispensing supervision, drug utilization review, and patient counseling via live audio/video and still-image capture."
+      },
+      {
+        "subsection": "§291.121(d)",
+        "name": "Automated Dispensing and Delivery Systems (ADDS)",
+        "description": "Mechanical system dispensing and delivering prescriptions to patients at remote delivery sites."
+      }
+    ],
+    "source_urls": [
+      "https://www.pharmacy.texas.gov/licensees/add-remote-pharm-services.asp",
+      "https://www.pharmacy.texas.gov/files_pdf/BN/Feb22/F.12.pdf"
+    ]
+  },
+  "affordable_mail_order_and_assistance": [
+    {
+      "program_id": "cost_plus_drugs",
+      "name": "Mark Cuban Cost Plus Drug Company",
+      "pricing_formula": "Manufacturing cost + 15% markup + $5.00 pharmacy labor fee + $5.25 shipping",
+      "texas_footprint": "Operates manufacturing facility in Dallas, Texas; ships nationwide to rural addresses",
+      "source_urls": [
+        "https://www.costplusdrugs.com/mission/"
+      ]
+    },
+    {
+      "program_id": "needymeds",
+      "name": "NeedyMeds",
+      "services": [
+        "Patient Assistance Program (PAP) directory for free/discounted brand and specialty drugs",
+        "Diagnosis-based financial assistance funds",
+        "$4 generic drug program listings",
+        "Free NeedyMeds Drug Discount Card (no insurance, residency, or income requirements; accepted at 65,000+ pharmacies)"
+      ],
+      "helpline": "1-800-503-6897",
+      "source_urls": [
+        "https://www.needymeds.org/"
+      ]
+    }
+  ]
+}

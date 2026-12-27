@@ -1,0 +1,61 @@
+{
+  "sprint": "Sprint 79",
+  "release_tag": "v10.0-rc7",
+  "region": "Panhandle & Rolling Plains Final Coverage",
+  "verified_date": "2026-12-26",
+  "new_counties": ["Donley", "Hartley", "Cottle", "Foard", "Hall"],
+  "zero_hospital_deserts": [
+    {
+      "desert_number": 46,
+      "county": "Cottle",
+      "state": "TX",
+      "population": 1380,
+      "svi": 0.67,
+      "hpsa": ["Mental Health"],
+      "transit_support": "Rolling Plains Management Corp. rural medical transit to Paducah, Crowell, and Childress",
+      "transit_url": "https://rollingplains.org/rolling-plain-programs/transportation/",
+      "source_url": "https://rhtcompass.com/tx/counties/cottle"
+    },
+    {
+      "desert_number": 47,
+      "county": "Foard",
+      "state": "TX",
+      "population": 1095,
+      "svi": 0.61,
+      "hpsa": ["Primary Care", "Mental Health"],
+      "transit_support": "Rolling Plains Management Corp. rural medical transit (Wed/Fri Crowell–Paducah–Childress corridor)",
+      "transit_url": "https://rollingplains.org/rolling-plain-programs/transportation/",
+      "source_url": "https://rhtcompass.com/tx/counties/foard"
+    }
+  ],
+  "clinics": [
+    {
+      "name": "Clarendon Family Medical Center",
+      "type": "Rural Health Clinic",
+      "county": "Donley",
+      "address": "1 Medical Dr., Clarendon, TX 79226",
+      "phone": "(806) 874-3531",
+      "hours": "Mon–Thu 8:00 AM–5:00 PM, Fri 8:00 AM–12:00 PM",
+      "official_url": "https://cityofclarendontx.com/medical-facilities"
+    },
+    {
+      "name": "Fox Rural Health Clinic (Childress Regional Medical Center)",
+      "type": "Rural Health Clinic (Primary Corridor Serving Hall & Cottle Counties)",
+      "county": "Childress",
+      "serves_corridor_counties": ["Hall", "Cottle"],
+      "address": "1001 U.S. Hwy 83 N., Childress, TX 79201",
+      "phone": "(940) 937-3636",
+      "hours": "Mon–Fri 8:00 AM–7:00 PM, Sat 9:00 AM–3:00 PM, Sun 1:00 PM–5:00 PM",
+      "official_url": "https://memphistexas.gov/medical-facilities"
+    },
+    {
+      "name": "High Country Community Rural Health Clinic (Dallam-Hartley Counties Hospital District)",
+      "type": "Medicare-Certified Rural Health Clinic",
+      "county": "Hartley",
+      "address": "320 E. Texas Blvd., Dalhart, TX 79022",
+      "phone": "(806) 249-8324",
+      "hours": "Mon–Fri 8:00 AM–5:00 PM",
+      "official_url": "https://www.uborahealth.com/clinics/high-country-community-rural-health-clinic-673409"
+    }
+  ]
+}

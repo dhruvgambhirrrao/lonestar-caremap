@@ -1,0 +1,61 @@
+{
+  "sprint": "Sprint 83",
+  "release_tag": "v10.0-rc11",
+  "milestone": "100.0% Texas Statewide Coverage (254 of 254 Counties)",
+  "verified_date": "2026-12-26",
+  "final_3_counties": ["Sterling", "King", "Irion"],
+  "cumulative_counties_covered": 254,
+  "texas_total_counties": 254,
+  "zero_hospital_deserts": [
+    {
+      "desert_number": 50,
+      "county": "Sterling",
+      "fips": "48431",
+      "state": "TX",
+      "nearest_hospitals": "Big Spring (45 miles), Midland (65 miles)",
+      "local_ems": "Two local ambulances staffed by volunteer EMTs",
+      "local_clinic": "Sterling County Family Clinic",
+      "source_url": "https://www.sterlingcitytexas.com/health-care"
+    },
+    {
+      "desert_number": 51,
+      "county": "King",
+      "fips": "48269",
+      "state": "TX",
+      "local_safety_net": "King County South Plains Indigent Health Care Program (1667 U.S. Hwy 83, Guthrie, TX 79236)",
+      "nearest_regional_clinic": "Knox County Hospital Clinic (701 SE 5th St., Knox City, TX 79529)",
+      "source_url": "https://www.co.king.tx.us/"
+    },
+    {
+      "desert_number": 52,
+      "county": "Irion",
+      "fips": "48235",
+      "state": "TX",
+      "local_ems": "Irion County EMS — Mertzon (209 N. Park View, Mertzon, TX 76941; DSHS ID 118001)",
+      "nearest_regional_fqhc": "La Esperanza Clinic — San Angelo (Tom Green County)",
+      "source_url": "https://git.nemsis.org/projects/NES/repos/texas/browse/Resources/TX%20EMSTR%20Active%20EMS%20Provider%20Codes%20(DSHS%20ID).pdf?raw&at=refs%2Fheads%2Frelease-3.5.0"
+    }
+  ],
+  "clinics_and_access_points": [
+    {
+      "name": "Sterling County Family Clinic",
+      "type": "Rural Family & Minor Emergency Clinic",
+      "county": "Sterling",
+      "address": "304 4th St., Sterling City, TX 76951",
+      "phone": "(325) 378-2100",
+      "hours": "Mon–Thu 8:00 AM–12:00 PM, 1:00 PM–5:00 PM; Fri 8:00 AM–12:00 PM",
+      "providers": ["Ezekiel Duke, MD", "Michele Foster, FNP"],
+      "official_url": "https://www.sterlingcitytexas.com/directoryListings/index/22"
+    },
+    {
+      "name": "King County South Plains Indigent Health Care Program",
+      "type": "County Indigent Health Care Access Office",
+      "county": "King",
+      "address": "1667 U.S. Hwy 83, Guthrie, TX 79236",
+      "phone": "(806) 596-4411",
+      "hours": "Mon–Fri 8:00 AM–5:00 PM",
+      "services": "Assists low-income Texas residents who do not qualify for other state or federal health programs in accessing medical services",
+      "official_url": "https://tx211tirn.communityos.org/resource-public/render/id/10278/form/service/record_id/38939"
+    }
+  ]
+}

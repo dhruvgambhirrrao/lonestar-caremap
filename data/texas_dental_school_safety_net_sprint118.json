@@ -1,0 +1,71 @@
+{
+  "dataset_id": "texas_dental_school_safety_net_sprint118",
+  "sprint": 118,
+  "release_candidate": "v13.0-rc6",
+  "generated_date": "2026-12-27",
+  "title": "Texas Dental School Reduced-Cost Safety-Net Clinic Network (4 Statewide Academic Hubs)",
+  "dental_school_clinics": [
+    {
+      "school_id": "uthealth_houston_sod",
+      "name": "UTHealth Houston School of Dentistry — Student & Resident Clinics",
+      "address": "7500 Cambridge St., Houston, TX 77054",
+      "hours": "Monday–Friday, 8:00 AM – 5:00 PM",
+      "phones": {
+        "main_and_student_clinics": "713-486-4000",
+        "pediatric_student": "713-486-4334",
+        "pediatric_postgraduate": "713-500-8220",
+        "special_patient_clinic": "713-486-4296",
+        "oral_surgery": "713-790-4600"
+      },
+      "source_urls": [
+        "https://dentistry.uth.edu/patient-care/student-clinics",
+        "https://dentistry.uth.edu/contact-us"
+      ]
+    },
+    {
+      "school_id": "tamu_college_of_dentistry",
+      "name": "Texas A&M University College of Dentistry (Dallas)",
+      "address": "3302 Gaston Ave., Dallas, TX 75246",
+      "hours": "Monday–Friday, 8:00 AM – 5:00 PM",
+      "phones": {
+        "main": "214-828-8100",
+        "adult_screening": "214-828-8981",
+        "pediatric_screening": "214-828-8133",
+        "urgent_care_extractions": "214-828-8489",
+        "oral_surgery": "214-828-8228"
+      },
+      "pricing_notes": "Material-cost basis with no residence restrictions; Urgent Care emergency extraction clinic lists $131 (exam, X-ray, first extraction) and $43 per additional same-side tooth.",
+      "source_urls": [
+        "https://tx211tirn.communityos.org/resource-public/render/id/10885/form/service/record_id/31648"
+      ]
+    },
+    {
+      "school_id": "ut_health_sa_dentistry",
+      "name": "UT Health San Antonio — UT Dentistry Center for Oral Health Care & Research",
+      "address": "8210 Floyd Curl Dr., San Antonio, TX 78229",
+      "hours": "Monday–Friday, 8:00 AM – 5:00 PM",
+      "phones": {
+        "appointments": "210-450-3700",
+        "billing": "210-567-6405"
+      },
+      "emergency_care_note": "Emergency Care Clinic offers appointments within 24 to 48 hours for pain, infection, or fractured teeth.",
+      "source_urls": [
+        "https://uthscsa.edu/utdentistry/make-appointment"
+      ]
+    },
+    {
+      "school_id": "ttuhsc_el_paso_dental",
+      "name": "TTUHSC El Paso — Texas Tech Dental Oral Health Clinic (Woody L. Hunt School of Dental Medicine)",
+      "address": "222 Rick Francis St., El Paso, TX 79905",
+      "hours": "Monday–Friday, 8:00 AM – 5:00 PM",
+      "phones": {
+        "appointments_and_after_hours": "915-215-6700"
+      },
+      "care_model": "Affordable student-delivered care under direct licensed faculty supervision serving the El Paso and Far West Texas borderland.",
+      "source_urls": [
+        "https://ttdentalcare.com/becoming-a-patient/index.aspx",
+        "https://ttdentalcare.com/About-Us/index.aspx"
+      ]
+    }
+  ]
+}

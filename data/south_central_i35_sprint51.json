@@ -1,0 +1,236 @@
+{
+  "meta": {
+    "sprint": 51,
+    "version": "v6.4",
+    "title": "South-Central Texas & I-35 Crossroads Expansion (250+ Clinics & 50%+ of Texas Milestone)",
+    "verified_date": "2026-12-26",
+    "new_counties": [
+      "Bastrop County",
+      "Caldwell County",
+      "Gonzales County",
+      "Guadalupe County",
+      "Hays County",
+      "Atascosa County",
+      "Wilson County"
+    ],
+    "new_zero_hospital_deserts": []
+  },
+  "clinics": [
+    {
+      "name": "Community Health Centers of South Central Texas \u2014 Bastrop Community Health Center",
+      "type": "FQHC",
+      "region": "Central Texas",
+      "county": "Bastrop County",
+      "address": "275 Jackson St., Bastrop, TX 78602",
+      "phone": "(512) 321-7137",
+      "hours": "Mon/Wed\u2013Thu 8:00 AM\u20135:00 PM; Tue 8:00 AM\u20138:00 PM; Fri 8:00 AM\u201312:00 PM",
+      "services": [
+        "Primary Care",
+        "Pediatrics",
+        "Women's Health",
+        "Behavioral Health",
+        "Chronic Disease Management"
+      ],
+      "url": "https://communityhealthtx.com/clinics/bastrop/",
+      "eligibility": "Yes (HRSA FQHC Sliding Fee Discount Program based on income & household size; uninsured welcome)"
+    },
+    {
+      "name": "Community Health Centers of South Central Texas \u2014 Family Health Center at Elgin",
+      "type": "FQHC",
+      "region": "Central Texas",
+      "county": "Bastrop County",
+      "address": "711 W. 10th St., Elgin, TX 78621",
+      "phone": "(512) 229-3334",
+      "hours": "Mon\u2013Thu 8:00 AM\u20135:00 PM; Fri 8:00 AM\u201312:00 PM",
+      "services": [
+        "Primary Care",
+        "Family Medicine",
+        "Pediatrics",
+        "Preventive Care",
+        "Chronic Disease Management"
+      ],
+      "url": "https://communityhealthtx.com/clinics/elgin/",
+      "eligibility": "Yes (HRSA FQHC Sliding Fee Discount Program; uninsured & Medicaid/CHIP accepted)"
+    },
+    {
+      "name": "Lone Star Circle of Care at Bastrop",
+      "type": "FQHC",
+      "region": "Central Texas",
+      "county": "Bastrop County",
+      "address": "605 Old Austin Hwy., Bastrop, TX 78602",
+      "phone": "(877) 800-5722",
+      "hours": "Mon\u2013Fri 8:00 AM\u20135:00 PM",
+      "services": [
+        "Primary Care",
+        "Family Medicine",
+        "Behavioral Health",
+        "Dental",
+        "Pharmacy Navigation"
+      ],
+      "url": "https://lonestarcares.org/location/lone-star-circle-of-care-at-bastrop/",
+      "eligibility": "Yes (HRSA FQHC Sliding Fee Scale; uninsured, Medicaid, CHIP & Medicare accepted)"
+    },
+    {
+      "name": "Community Health Centers of South Central Texas \u2014 Lockhart Family Practice Center",
+      "type": "FQHC",
+      "region": "Central Texas",
+      "county": "Caldwell County",
+      "address": "2060 S. Colorado St., Lockhart, TX 78644",
+      "phone": "(830) 494-4001",
+      "hours": "Mon\u2013Fri 8:00 AM\u20135:00 PM",
+      "services": [
+        "Primary Care",
+        "Family Medicine",
+        "Pediatrics",
+        "Behavioral Health",
+        "Lab Services"
+      ],
+      "url": "https://communityhealthtx.com/clinics/lockhart/",
+      "eligibility": "Yes (HRSA FQHC Sliding Fee Discount Program; uninsured welcome)"
+    },
+    {
+      "name": "Community Health Centers of South Central Texas \u2014 Luling Community Health Center",
+      "type": "FQHC",
+      "region": "Central Texas",
+      "county": "Caldwell County",
+      "address": "111 S. Laurel Ave., Luling, TX 78648",
+      "phone": "(830) 875-6399",
+      "hours": "Mon/Wed\u2013Fri 8:00 AM\u20135:00 PM; Tue 8:00 AM\u20138:00 PM",
+      "services": [
+        "Primary Care",
+        "Family Medicine",
+        "Preventive Care",
+        "Chronic Disease Management"
+      ],
+      "url": "https://communityhealthtx.com/clinics/lockhart/",
+      "eligibility": "Yes (HRSA FQHC Sliding Fee Discount Program; uninsured welcome)"
+    },
+    {
+      "name": "Community Health Centers of South Central Texas \u2014 Gonzales Community Health Center",
+      "type": "FQHC",
+      "region": "Central Texas",
+      "county": "Gonzales County",
+      "address": "228 Saint George St., Gonzales, TX 78629",
+      "phone": "(830) 672-6511",
+      "hours": "Mon\u2013Tue 8:00 AM\u20138:00 PM; Wed\u2013Fri 8:00 AM\u20135:00 PM",
+      "services": [
+        "Primary Care",
+        "Dental",
+        "Pediatrics",
+        "Women's Health",
+        "Behavioral Health"
+      ],
+      "url": "https://communityhealthtx.com/clinics/gonzales/",
+      "eligibility": "Yes (HRSA FQHC Sliding Fee Discount Program; uninsured & rural patients welcome)"
+    },
+    {
+      "name": "Community Health Centers of South Central Texas \u2014 Seguin Family Health Center",
+      "type": "FQHC",
+      "region": "Central Texas",
+      "county": "Guadalupe County",
+      "address": "1104 Jefferson Ave., Seguin, TX 78155",
+      "phone": "(830) 379-9797",
+      "hours": "Mon/Wed\u2013Fri 8:00 AM\u20135:00 PM; Tue 8:00 AM\u20138:00 PM",
+      "services": [
+        "Primary Care",
+        "Family Medicine",
+        "Pediatrics",
+        "Women's Health",
+        "Behavioral Health"
+      ],
+      "url": "https://lonestarspecialcare.com/listing/centers/community-health-centers-of-south-central-texas-seguin/",
+      "eligibility": "Yes (HRSA FQHC Sliding Fee Discount Program; uninsured welcome)"
+    },
+    {
+      "name": "CommuniCare Health Centers \u2014 San Marcos Campus",
+      "type": "FQHC",
+      "region": "Central Texas",
+      "county": "Hays County",
+      "address": "1941 S. I-35, Ste. 101, San Marcos, TX 78666",
+      "phone": "(512) 268-8900",
+      "hours": "Mon\u2013Fri 8:00 AM\u20137:00 PM",
+      "services": [
+        "Primary Care",
+        "Pediatrics",
+        "OB/GYN",
+        "Dental",
+        "Behavioral Health",
+        "Lab Services"
+      ],
+      "url": "https://communicaresa.org/locations/san-marcos-campus/",
+      "eligibility": "Yes (HRSA FQHC Sliding Fee Scale; uninsured, Medicaid, CHIP & Medicare accepted)"
+    },
+    {
+      "name": "CommuniCare Health Centers \u2014 Kyle Campus",
+      "type": "FQHC",
+      "region": "Central Texas",
+      "county": "Hays County",
+      "address": "2810 Dacy Ln., Kyle, TX 78640",
+      "phone": "(512) 268-8900",
+      "hours": "Mon\u2013Fri 8:00 AM\u20137:00 PM",
+      "services": [
+        "Primary Care",
+        "Pediatrics",
+        "Women's Health",
+        "Behavioral Health",
+        "Dental"
+      ],
+      "url": "https://communicaresa.org/locations/kyle-campus/",
+      "eligibility": "Yes (HRSA FQHC Sliding Fee Scale; uninsured welcome)"
+    },
+    {
+      "name": "CommuniCare Pediatrics \u2014 Wimberley Campus",
+      "type": "FQHC",
+      "region": "Central Texas",
+      "county": "Hays County",
+      "address": "203 Stillwater Rd., Ste. 6, Wimberley, TX 78676",
+      "phone": "(512) 268-8900",
+      "hours": "Mon\u2013Fri 8:00 AM\u20135:00 PM",
+      "services": [
+        "Pediatrics",
+        "Immunizations",
+        "Well-Child Visits",
+        "Behavioral Health"
+      ],
+      "url": "https://communicaresa.org/wimberley/",
+      "eligibility": "Yes (HRSA FQHC Sliding Fee Scale; uninsured & CHIP/Medicaid accepted)"
+    },
+    {
+      "name": "Atascosa Health Center \u2014 Pleasanton Medical, Dental & Pharmacy",
+      "type": "FQHC",
+      "region": "South Texas",
+      "county": "Atascosa County",
+      "address": "310 W. Oaklawn Rd., Pleasanton, TX 78064",
+      "phone": "(830) 569-2527",
+      "hours": "Mon\u2013Fri 8:00 AM\u20135:00 PM",
+      "services": [
+        "Primary Care",
+        "Dental",
+        "340B Pharmacy",
+        "Pediatrics",
+        "Behavioral Health",
+        "Chronic Disease Management"
+      ],
+      "url": "https://atascosahealthcenter.org/contact-us/",
+      "eligibility": "Yes (HRSA FQHC Sliding Fee Scale + on-site 340B Pharmacy; Dental (830) 569-5818)"
+    },
+    {
+      "name": "Atascosa Health Center \u2014 Wilson Community Health Center (Floresville)",
+      "type": "FQHC",
+      "region": "South Texas",
+      "county": "Wilson County",
+      "address": "260 US Hwy. 181 N., Floresville, TX 78114",
+      "phone": "(830) 382-5855",
+      "hours": "Mon\u2013Fri 8:00 AM\u20135:00 PM",
+      "services": [
+        "Primary Care",
+        "Family Medicine",
+        "Pediatrics",
+        "Behavioral Health",
+        "Preventive Care"
+      ],
+      "url": "https://atascosahealthcenter.org/wilson-community-health-center/",
+      "eligibility": "Yes (HRSA FQHC Sliding Fee Scale; uninsured, Medicaid & Medicare accepted)"
+    }
+  ]
+}

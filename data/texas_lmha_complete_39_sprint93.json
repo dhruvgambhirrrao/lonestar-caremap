@@ -1,0 +1,32 @@
+{
+  "sprint": "Sprint 93",
+  "release_tag": "v11.0-rc6",
+  "module": "Complete 39/39 Texas LMHA Crisis Directory & 988 Texas Network Expansion",
+  "verified_date": "2026-12-26",
+  "statewide_lmha_total": 39,
+  "primary_hhsc_sources": [
+    "https://www.hhs.texas.gov/services/mental-health-substance-use/mental-health-crisis-services",
+    "https://resources.hhs.texas.gov/directories/lmha",
+    "https://www.hhs.texas.gov/sites/default/files/documents/lmha-lmbha-ccp-list.pdf",
+    "https://www.hhs.texas.gov/sites/default/files/documents/about-hhs/process-improvement/improving-services-texans/hhsc-crisis-services-guide.pdf"
+  ],
+  "texas_hhsc_contracted_988_crisis_centers": [
+    "My Health My Resources (MHMR) of Tarrant County",
+    "Emergence Health Network (El Paso)",
+    "The Harris Center (Houston / Harris County)",
+    "Bluebonnet Trails Community Services (Central Texas)",
+    "Integral Care (Travis County — 24/7 Crisis Line: 512-472-4357)"
+  ],
+  "additional_verified_lmha_entries": [
+    {"name": "Heart of Texas Region MHMR Center", "crisis_24_7": "866-752-3451", "alt_phone": "254-776-1101", "counties": ["Bosque", "Falls", "Freestone", "Hill", "Limestone", "McLennan"]},
+    {"name": "Helen Farabee Centers", "crisis_24_7": "888-484-0799", "intake_phone": "800-669-4166", "main_phone": "940-397-3143", "region": "North Texas / Wichita Falls & Archer Corridor"},
+    {"name": "Lakes Regional MHMR Center", "intake_phone": "903-243-9088", "region": "Northeast Texas"},
+    {"name": "Pecan Valley Centers for Behavioral & Developmental HealthCare", "crisis_24_7": "800-772-5987", "region": "North Central Texas"},
+    {"name": "Spindletop Center", "crisis_24_7": "800-937-8097", "intake_phone": "800-317-5809", "counties": ["Chambers", "Hardin", "Jasper", "Jefferson", "Orange"]},
+    {"name": "Texana Center", "intake_phone": "281-239-1363", "main_phone": "866-483-9262", "region": "Fort Bend & Gulf Coast Rural Fringe"},
+    {"name": "Permian Basin Community Centers", "region": "Permian Basin (West Texas)", "directory_url": "https://resources.hhs.texas.gov/directories/lmha"},
+    {"name": "StarCare Specialty Health System", "region": "Lubbock & South Plains", "directory_url": "https://resources.hhs.texas.gov/directories/lmha"},
+    {"name": "Tropical Texas Behavioral Health", "region": "Rio Grande Valley", "directory_url": "https://resources.hhs.texas.gov/directories/lmha"},
+    {"name": "West Texas Centers", "region": "Big Country & West Texas (23 rural counties)", "directory_url": "https://resources.hhs.texas.gov/directories/lmha"}
+  ]
+}

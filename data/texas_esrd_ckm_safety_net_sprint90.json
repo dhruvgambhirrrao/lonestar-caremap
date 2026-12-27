@@ -1,0 +1,43 @@
+{
+  "sprint": "Sprint 90",
+  "release_tag": "v11.0-rc3",
+  "module": "Rural Dialysis, ESRD & Chronic CKM Safety-Net Access Layer",
+  "verified_date": "2026-12-26",
+  "primary_sources": [
+    "https://www.dshs.texas.gov/sites/default/files/legislative/2025-Reports/2025-texas-diabetes-council-assessment-report.pdf",
+    "https://www.hhs.texas.gov/sites/default/files/documents/about-hhs/services-a-z.pdf"
+  ],
+  "statewide_ckm_and_esrd_programs": [
+    {
+      "program": "Texas Kidney Health Care (KHC) Program (DSHS)",
+      "target_condition": "End-Stage Renal Disease (ESRD) — regular dialysis or kidney transplant",
+      "eligibility": {
+        "residency": "Texas resident",
+        "income_limit": "Less than $60,000 per year",
+        "insurance_rule": "Not eligible for medical or drug Medicaid benefits"
+      }
+    },
+    {
+      "program": "County Indigent Health Care Program (CIHCP)",
+      "eligibility": {
+        "income_limit": "At or below 21% FPL",
+        "resource_limit": "$3,000 (aged/disabled household) or $2,000 (all other households)",
+        "insurance_rule": "Not categorically eligible for Medicaid"
+      }
+    },
+    {
+      "program": "Aging and Disability Resource Centers (ADRCs)",
+      "coverage": "All 254 Texas counties",
+      "phone": "1-855-937-2372",
+      "eligibility": "Older Americans Act services for adults 60+ and caregivers; no income or resource limits"
+    },
+    {
+      "program": "Children with Special Health Care Needs (CSHCN)",
+      "eligibility": "Texas residents age 20 and under, income <=200% FPL, chronic condition expected to last >=12 months"
+    },
+    {
+      "program": "Texas CHIP",
+      "eligibility": "Uninsured Texas children under age 19, income <=201% FPL (co-payments waived under ARPA)"
+    }
+  ]
+}

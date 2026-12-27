@@ -1,0 +1,59 @@
+{
+  "metadata": {
+    "dataset_id": "texas_medicaid_mtp_nemt_transportation_sprint158",
+    "title": "Texas Rural Non-Emergency Medical Transportation (NEMT) & Medicaid Medical Transportation Program (MTP) Layer",
+    "sprint": 158,
+    "release_candidate": "v17.0-rc6",
+    "geographic_scope": "Statewide Texas (254/254 counties, plus qualifying neighboring-state travel to LA, AR, OK, NM)",
+    "last_verified": "2026-12-27",
+    "pii_contained": false,
+    "sources": [
+      {
+        "name": "Texas HHSC — Nonemergency Medical Transportation Program",
+        "url": "https://www.hhs.texas.gov/services/health/medicaid-chip/medicaid-chip-members/nonemergency-medical-transportation-program"
+      },
+      {
+        "name": "Texas Health Steps — Nonemergency Medical Transportation (NEMT) Program",
+        "url": "https://txhealthsteps.com/nonemergency-medical-transportation-program"
+      },
+      {
+        "name": "Texas HHSC Provider Finance — Medical Transportation Program (MTP)",
+        "url": "https://pfd.hhs.texas.gov/managed-care-services/medical-transportation-program-mtp"
+      }
+    ]
+  },
+  "program": {
+    "name": "Texas Nonemergency Medical Transportation (NEMT) / Medical Transportation Program (MTP)",
+    "administering_agency": "Texas Health and Human Services Commission (HHSC)",
+    "eligible_programs": [
+      "Texas Medicaid (beneficiary or child)",
+      "Children with Special Health Care Needs (CSHCN) Services Program",
+      "Transportation for Indigent Cancer Patients (TICP)"
+    ],
+    "no_other_transportation_requirement": true,
+    "covered_ride_and_support_types": [
+      "Public transportation (e.g., city bus)",
+      "Taxi or accessible van service (wheelchair, lift, or walker accommodation)",
+      "Commercial transit (bus or plane to another city for a covered appointment)",
+      "Gas money reimbursement via Individual Transportation Participant (ITP) — patient or relative/friend/neighbor with valid driver license, plates, registration, and car insurance",
+      "Meals and lodging for children and youth age 20 and younger staying overnight for covered care",
+      "Qualifying out-of-state travel to neighboring states (Louisiana, Arkansas, Oklahoma, New Mexico)"
+    ],
+    "scheduling_rules": {
+      "in_county_advance_notice": "At least 2 workdays before the appointment",
+      "out_of_county_advance_notice": "At least 5 days before the appointment",
+      "same_day_ride_exceptions": [
+        "Same-day urgent doctor or dentist visit",
+        "Discharge from a hospital, clinic, or other health care facility",
+        "Trip to a pharmacy/drugstore for prescription medications"
+      ],
+      "recurring_appointments": "Up to an entire month of ongoing appointments (such as renal dialysis) may be scheduled in a single call.",
+      "minor_accompaniment": "Children 14 and younger must travel with a parent or guardian; ages 15–17 may travel without an adult with prior written parental/guardian permission."
+    },
+    "contacts": {
+      "medicaid_managed_care_members": "Call the medical transportation contact number listed on your Medicaid health plan card.",
+      "fee_for_service_or_no_health_plan_phone": "877-633-8747 (877-MED-TRIP)",
+      "call_center_hours": "Monday–Friday, 8:00 AM–5:00 PM local/CT"
+    }
+  }
+}

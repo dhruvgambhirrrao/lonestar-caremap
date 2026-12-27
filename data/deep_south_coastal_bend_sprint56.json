@@ -1,0 +1,200 @@
+{
+  "meta": {
+    "sprint": 56,
+    "version": "v7.4",
+    "title": "Deep South Texas, Winter Garden & Coastal Bend Expansion (290+ Clinics & 61%+ of Texas)",
+    "verified_date": "2026-12-26",
+    "new_counties": [
+      "Frio County",
+      "Medina County",
+      "Kendall County",
+      "Colorado County"
+    ],
+    "new_zero_hospital_deserts": []
+  },
+  "clinics": [
+    {
+      "name": "South Texas Rural Health Services \u2014 Alma H. Salinas Medical & Dental Center (Pearsall)",
+      "county": "Frio County",
+      "region": "South Texas",
+      "type": "FQHC",
+      "address": "158 Medical Dr., Pearsall, TX 78061",
+      "phone": "(830) 334-4102",
+      "hours": "Mon 9:00 AM\u20136:00 PM; Tue\u2013Fri 8:00 AM\u20135:00 PM",
+      "eligibility": "HRSA FQHC Sliding Fee Scale; FTCA-deemed; uninsured, Medicaid & Medicare accepted",
+      "services": [
+        "Primary Care",
+        "Dental",
+        "Behavioral Health",
+        "Preventive Care"
+      ],
+      "url": "https://southtexasruralhealth.com/locations/"
+    },
+    {
+      "name": "South Texas Rural Health Services \u2014 Dilley Medical, Dental & Behavioral Health",
+      "county": "Frio County",
+      "region": "South Texas",
+      "type": "FQHC",
+      "address": "606 W. Leona, Dilley, TX 78017",
+      "phone": "(830) 965-1797",
+      "hours": "Mon 9:00 AM\u20136:00 PM; Tue\u2013Fri 8:00 AM\u20135:00 PM (Dental Fri)",
+      "eligibility": "HRSA FQHC Sliding Fee Scale; uninsured & farmworker families welcome",
+      "services": [
+        "Primary Care",
+        "Dental",
+        "Behavioral Health"
+      ],
+      "url": "https://southtexasruralhealth.com/locations/"
+    },
+    {
+      "name": "South Texas Rural Health Services \u2014 Devine Medical & Dental Clinic",
+      "county": "Medina County",
+      "region": "South Texas",
+      "type": "FQHC",
+      "address": "1010 W. Hondo Ave., Devine, TX 78016",
+      "phone": "(830) 663-5450",
+      "hours": "Mon 9:00 AM\u20136:00 PM; Tue\u2013Fri 8:00 AM\u20135:00 PM",
+      "eligibility": "HRSA FQHC Sliding Fee Scale; uninsured, Medicaid & CHIP accepted",
+      "services": [
+        "Primary Care",
+        "Dental",
+        "Behavioral Health",
+        "Wellness Gym"
+      ],
+      "url": "https://southtexasruralhealth.com/locations/"
+    },
+    {
+      "name": "South Texas Rural Health Services \u2014 Hondo Medical Clinic",
+      "county": "Medina County",
+      "region": "South Texas",
+      "type": "FQHC",
+      "address": "2912 Avenue E, Hondo, TX 78861",
+      "phone": "(830) 426-5288",
+      "hours": "Mon 9:00 AM\u20136:00 PM; Tue\u2013Fri 8:00 AM\u20135:00 PM",
+      "eligibility": "HRSA FQHC Sliding Fee Scale; uninsured welcome",
+      "services": [
+        "Primary Care",
+        "Family Medicine",
+        "Chronic Disease Management"
+      ],
+      "url": "https://southtexasruralhealth.com/locations/"
+    },
+    {
+      "name": "CommuniCare Health Centers \u2014 Boerne Campus",
+      "county": "Kendall County",
+      "region": "Central Texas",
+      "type": "FQHC",
+      "address": "430 W. Bandera Rd., Ste. 9, Boerne, TX 78006",
+      "phone": "(830) 816-1717",
+      "hours": "Mon\u2013Fri 8:00 AM\u20137:00 PM",
+      "eligibility": "HRSA Section 330 FQHC Sliding Fee Scale; uninsured, Medicaid & CHIP accepted",
+      "services": [
+        "Primary Care",
+        "Pediatrics",
+        "Women's Health",
+        "Behavioral Health"
+      ],
+      "url": "https://communicaresa.org/locations/boerne-campus/"
+    },
+    {
+      "name": "Four Oaks Medical Clinic (Columbus RHC)",
+      "county": "Colorado County",
+      "region": "Coastal Bend & Gulf Coast",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "109 Shult Dr., Ste. 101, Columbus, TX 78934",
+      "phone": "(979) 732-2371",
+      "hours": "Mon\u2013Fri 8:00 AM\u20135:00 PM",
+      "eligibility": "Medicare-certified Rural Health Clinic adjacent to Columbus Community Hospital; Medicaid/Medicare/self-pay",
+      "services": [
+        "Primary Care",
+        "Family Medicine",
+        "Preventive Care"
+      ],
+      "url": "https://www.uborahealth.com/clinics/four-oaks-medical-clinic-453415"
+    },
+    {
+      "name": "Amistad Community Health Center \u2014 Brownlee Main Clinic",
+      "county": "Nueces County",
+      "region": "Coastal Bend & Gulf Coast",
+      "type": "FQHC",
+      "address": "1533 S. Brownlee Blvd., Corpus Christi, TX 78404",
+      "phone": "(361) 884-2242",
+      "hours": "Mon\u2013Thu 7:30 AM\u20138:00 PM; Fri 7:30 AM\u20135:00 PM; Sat 9:00 AM\u20132:00 PM",
+      "eligibility": "HRSA FQHC Sliding Fee Scale + Community Health Worker enrollment navigation",
+      "services": [
+        "Primary Care",
+        "Pediatrics",
+        "Behavioral Health",
+        "Telehealth",
+        "Enrollment Assistance"
+      ],
+      "url": "https://amistadchc.com/for-patients/"
+    },
+    {
+      "name": "Amistad Community Health Center \u2014 Robstown Clinic",
+      "county": "Nueces County",
+      "region": "Coastal Bend & Gulf Coast",
+      "type": "FQHC",
+      "address": "814 E. Main Ave., Robstown, TX 78380",
+      "phone": "(361) 886-3040",
+      "hours": "Mon\u2013Fri 8:00 AM\u20135:00 PM",
+      "eligibility": "HRSA FQHC Sliding Fee Scale; uninsured welcome",
+      "services": [
+        "Primary Care",
+        "Family Medicine",
+        "Chronic Disease Management"
+      ],
+      "url": "https://amistadchc.com/for-patients/"
+    },
+    {
+      "name": "Amistad Community Health Center \u2014 Aransas Pass Clinic",
+      "county": "San Patricio County",
+      "region": "Coastal Bend & Gulf Coast",
+      "type": "FQHC",
+      "address": "1711 W. Wheeler Ave., Ste. 1, Aransas Pass, TX 78336",
+      "phone": "(361) 886-3025",
+      "hours": "Mon & Thu 8:00 AM\u20138:00 PM; Tue\u2013Wed & Fri 8:00 AM\u20135:00 PM",
+      "eligibility": "HRSA FQHC Sliding Fee Scale; extended evening hours Mon/Thu; uninsured welcome",
+      "services": [
+        "Primary Care",
+        "Pediatrics",
+        "Preventive Care"
+      ],
+      "url": "https://amistadchc.com/for-patients/"
+    },
+    {
+      "name": "Coastal Bend Wellness Foundation \u2014 Holly Road FQHC & Pharmacy",
+      "county": "Nueces County",
+      "region": "Coastal Bend & Gulf Coast",
+      "type": "FQHC",
+      "address": "2882 Holly Rd., Corpus Christi, TX 78415",
+      "phone": "(361) 814-2001",
+      "hours": "Mon\u2013Fri 8:00 AM\u20135:00 PM (Pharmacy Mon\u2013Fri 8\u20136, Sat 9\u201312: (361) 491-7011)",
+      "eligibility": "HRSA Section 330 FQHC Sliding Fee Scale + on-site 340B Pharmacy",
+      "services": [
+        "Primary Care",
+        "Behavioral Health",
+        "340B Pharmacy",
+        "Substance-Use Treatment"
+      ],
+      "url": "https://www.blackhealth.org/clinic/coastal-bend-wellness-foundation-corpus-christi-tx-95bee815/"
+    },
+    {
+      "name": "South Texas Rural Health Services \u2014 Cotulla Medical Clinic",
+      "county": "La Salle County",
+      "region": "South Texas",
+      "type": "FQHC",
+      "address": "105 S. Stewart St., Cotulla, TX 78014",
+      "phone": "(830) 879-2502",
+      "hours": "Mon 9:00 AM\u20136:00 PM; Tue\u2013Fri 8:00 AM\u20135:00 PM",
+      "eligibility": "HRSA FQHC Sliding Fee Scale; FTCA-deemed; uninsured & rural patients welcome",
+      "services": [
+        "Primary Care",
+        "Family Medicine",
+        "Preventive Care",
+        "Wellness"
+      ],
+      "url": "https://southtexasruralhealth.com/locations/"
+    }
+  ]
+}

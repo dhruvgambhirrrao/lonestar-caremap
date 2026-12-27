@@ -1,0 +1,51 @@
+{
+  "dataset_id": "texas_rural_food_wic_feeding_texas_sprint120",
+  "sprint": 120,
+  "release_candidate": "v13.0-rc8",
+  "generated_date": "2026-12-27",
+  "title": "Texas Rural Food-as-Medicine, WIC & Feeding Texas 20-Food-Bank Network Layer",
+  "programs": [
+    {
+      "program_id": "feeding_texas",
+      "name": "Feeding Texas Statewide Food Bank Network",
+      "coverage": "20 regional food banks and 4,000+ local partners serving all 254 Texas counties",
+      "impact_metrics": {
+        "texans_served_annually": "Over 4 million",
+        "meals_provided_2023": "584 million meals",
+        "food_distributed_2023_lbs": "701 million lbs"
+      },
+      "rural_services": [
+        "Mobile food pantries for rural and geographically isolated communities",
+        "Benefits assistance (SNAP/Medicaid referrals) and nutrition education",
+        "Statewide disaster food response"
+      ],
+      "source_urls": [
+        "https://www.feedingtexas.org/about-us/our-network/",
+        "https://www.feedingtexas.org/"
+      ]
+    },
+    {
+      "program_id": "texas_hhsc_wic",
+      "name": "Texas HHSC WIC (Women, Infants, and Children)",
+      "eligibility": {
+        "categories": [
+          "Pregnant women",
+          "Breastfeeding women (baby under 1 year)",
+          "Postpartum women (baby within past 6 months)",
+          "Infants and children under age 5 (parents, fathers, step-parents, guardians, foster parents may apply)"
+        ],
+        "income_limit": "Gross household income at or below 185% Federal Poverty Level (unborn baby counts as household member)",
+        "citizenship_requirement": "U.S. citizenship is NOT required; Texas residency and nutritional risk screening apply"
+      },
+      "clinic_footprint": "Over 300 full-time permanent WIC offices and more than 200 part-time satellite sites statewide (many with evening and Saturday hours)",
+      "benefits": [
+        "Free nutrition education and breastfeeding support",
+        "Monthly nutritious food packages (fruits, vegetables, whole grains, dairy, infant formula/food)",
+        "Health and human services referrals"
+      ],
+      "source_urls": [
+        "https://www.hhs.texas.gov/providers/wic-providers/wic-general-information"
+      ]
+    }
+  ]
+}

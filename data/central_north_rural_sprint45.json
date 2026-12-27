@@ -1,0 +1,321 @@
+{
+  "meta": {
+    "sprint": "Sprint 45 (v5.3 — Phase 12)",
+    "title": "Central & North-Central Texas Rural Corridor Expansion (7 New Counties)",
+    "last_verified": "2026-12-26",
+    "new_counties": [
+      "Lampasas County",
+      "Coryell County",
+      "Bosque County",
+      "Hamilton County",
+      "Comanche County",
+      "Erath County",
+      "Palo Pinto County"
+    ],
+    "zero_hospital_deserts_added": [],
+    "clinic_count": 14,
+    "sources": [
+      "https://business.lampasaschamber.org/list/member/adventhealth-family-medicine-rural-health-clinic-inc-58",
+      "https://comanchecmc.org/clinic/doctors-medical-center/",
+      "https://comanchecmc.org/clinic/dublin-family-medicine/",
+      "https://coryellhealth.org/clinics/cove/",
+      "https://coryellhealth.org/clinics/medical-clinic/contact-us/",
+      "https://crosstimbersinc.org/locations/accelhealth-de-leon-healthcare/",
+      "https://crosstimbersinc.org/locations/ccelhealth-stephenville-healthcare/",
+      "https://hamiltonhospital.org/hico-clinic/",
+      "https://hamiltonhospital.org/rural-health-clinic/",
+      "https://www.gwhealthcare.org/about-us/about-goodall-witcher",
+      "https://www.gwhealthcare.org/contact-us",
+      "https://www.ppgh.com/locations/",
+      "https://www.ppgh.com/locations/mineral-wells-family-health/"
+    ]
+  },
+  "clinics": [
+    {
+      "id": "adventhealth-lampasas-rhc-s45",
+      "name": "AdventHealth Family Medicine Rural Health Clinic — Lampasas",
+      "type": "Rural Health Clinic",
+      "region": "Central Texas",
+      "county": "Lampasas County",
+      "city": "Lampasas",
+      "address": "187 Private Road 4060, Lampasas, TX 76550",
+      "phone": "(512) 556-3621",
+      "hours": "Mon–Fri 8:00 AM–5:00 PM; Sat 9:00 AM–12:00 PM",
+      "saturday": true,
+      "payment": "Rural Health Clinic; Medicaid, Medicare, uninsured & financial assistance accepted",
+      "services": [
+        "Primary Care",
+        "Pediatrics",
+        "Chronic CKM / Diabetes",
+        "Saturday Hours"
+      ],
+      "url": "https://business.lampasaschamber.org/list/member/adventhealth-family-medicine-rural-health-clinic-inc-58"
+    },
+    {
+      "id": "coryell-gatesville-rhc-s45",
+      "name": "Coryell Health Medical Clinic — Gatesville",
+      "type": "Rural Health Clinic",
+      "region": "Central Texas",
+      "county": "Coryell County",
+      "city": "Gatesville",
+      "address": "227 Memorial Dr., Bldg. 2, Gatesville, TX 76528",
+      "phone": "(254) 865-2166",
+      "hours": "Mon–Fri 8:00 AM–8:00 PM; Sat 8:00 AM–6:00 PM",
+      "saturday": true,
+      "payment": "Hospital-district Rural Health Clinic; Medicaid, Medicare, uninsured & indigent care accepted",
+      "services": [
+        "Primary Care",
+        "Walk-In / Extended Hours",
+        "Cardiology & Nephrology Access",
+        "Chronic CKM / Diabetes",
+        "Telehealth"
+      ],
+      "url": "https://coryellhealth.org/clinics/medical-clinic/contact-us/"
+    },
+    {
+      "id": "coryell-cove-rhc-s45",
+      "name": "Coryell Health Medical Clinic — Copperas Cove",
+      "type": "Rural Health Clinic",
+      "region": "Central Texas",
+      "county": "Coryell County",
+      "city": "Copperas Cove",
+      "address": "1007 US-190 Bus., Ste. A, Copperas Cove, TX 76522",
+      "phone": "(254) 865-2166",
+      "hours": "Mon–Fri 8:00 AM–5:00 PM (walk-ins welcome)",
+      "saturday": false,
+      "payment": "Hospital-district Rural Health Clinic; Medicaid, Medicare & uninsured self-pay accepted",
+      "services": [
+        "Primary Care",
+        "Walk-In",
+        "Pediatrics",
+        "Women's Health",
+        "Chronic CKM / Diabetes",
+        "Labs & Radiology"
+      ],
+      "url": "https://coryellhealth.org/clinics/cove/"
+    },
+    {
+      "id": "goodall-witcher-clifton-s45",
+      "name": "Goodall-Witcher Clinic — Clifton",
+      "type": "Rural Health Clinic",
+      "region": "Central Texas",
+      "county": "Bosque County",
+      "city": "Clifton",
+      "address": "201 Posey Ave., Clifton, TX 76634",
+      "phone": "(254) 675-8621",
+      "hours": "Mon–Fri 7:00 AM–5:00 PM; Sat 8:00 AM–12:00 PM",
+      "saturday": true,
+      "payment": "Bosque County Hospital District Rural Health Clinic; Medicaid, Medicare & uninsured financial assistance",
+      "services": [
+        "Primary Care",
+        "Walk-In Urgent Care",
+        "Chronic CKM / Diabetes",
+        "Cardiac Rehab & Labs",
+        "Saturday Hours"
+      ],
+      "url": "https://www.gwhealthcare.org/about-us/about-goodall-witcher"
+    },
+    {
+      "id": "goodall-witcher-meridian-s45",
+      "name": "Goodall-Witcher Rural Health Clinic — Meridian",
+      "type": "Rural Health Clinic",
+      "region": "Central Texas",
+      "county": "Bosque County",
+      "city": "Meridian",
+      "address": "9432 Hwy. 6, Meridian, TX 76665",
+      "phone": "(254) 675-8322",
+      "hours": "Mon–Fri 8:00 AM–5:00 PM",
+      "saturday": false,
+      "payment": "Bosque County Hospital District Rural Health Clinic; Medicaid, Medicare & uninsured accepted",
+      "services": [
+        "Primary Care",
+        "Preventive Care",
+        "Chronic CKM / Diabetes"
+      ],
+      "url": "https://www.gwhealthcare.org/contact-us"
+    },
+    {
+      "id": "hamilton-family-practice-rhc-s45",
+      "name": "Hamilton Healthcare System — Family Practice Rural Health Clinic",
+      "type": "Rural Health Clinic",
+      "region": "Central Texas",
+      "county": "Hamilton County",
+      "city": "Hamilton",
+      "address": "303 N. Brown St., Hamilton, TX 76531",
+      "phone": "(254) 386-1700",
+      "hours": "Mon–Thu 7:00 AM–7:00 PM; Fri 7:00 AM–5:00 PM",
+      "saturday": false,
+      "payment": "Hospital-district Rural Health Clinic; Medicaid, Medicare, uninsured & indigent care accepted",
+      "services": [
+        "Primary Care",
+        "Extended Evening Hours",
+        "Chronic CKM / Diabetes",
+        "On-Site Lab & Radiology"
+      ],
+      "url": "https://hamiltonhospital.org/rural-health-clinic/"
+    },
+    {
+      "id": "hamilton-hico-clinic-s45",
+      "name": "Hamilton Healthcare System — Hico Clinic",
+      "type": "Rural Health Clinic",
+      "region": "Central Texas",
+      "county": "Hamilton County",
+      "city": "Hico",
+      "address": "104 Walnut St., Hico, TX 76457",
+      "phone": "(254) 796-4224",
+      "hours": "Mon–Tue & Thu–Fri 8:00 AM–5:00 PM; Wed 9:00 AM–5:00 PM",
+      "saturday": false,
+      "payment": "Hospital-district Rural Health Clinic; Medicaid, Medicare & uninsured accepted",
+      "services": [
+        "Primary Care",
+        "Preventive Care",
+        "Chronic CKM / Diabetes"
+      ],
+      "url": "https://hamiltonhospital.org/hico-clinic/"
+    },
+    {
+      "id": "accelhealth-de-leon-s45",
+      "name": "AccelHealth — De Leon Health Center (HQ)",
+      "type": "FQHC",
+      "region": "North Texas",
+      "county": "Comanche County",
+      "city": "De Leon",
+      "address": "1100 W. Reynosa Ave., De Leon, TX 76444",
+      "phone": "(254) 893-5895",
+      "hours": "Mon & Wed–Fri 7:30 AM–5:30 PM; Tue 7:30 AM–7:00 PM",
+      "saturday": false,
+      "payment": "HRSA Section 330 FQHC sliding-fee scale; uninsured welcome; Medicaid/Medicare accepted",
+      "services": [
+        "Primary Care",
+        "Behavioral Health",
+        "Substance Use Care",
+        "Chronic CKM / Diabetes",
+        "Bilingual EN/ES"
+      ],
+      "url": "https://crosstimbersinc.org/locations/accelhealth-de-leon-healthcare/"
+    },
+    {
+      "id": "ccmc-doctors-medical-comanche-s45",
+      "name": "Comanche County Medical Center — Doctors Medical Center",
+      "type": "Rural Health Clinic",
+      "region": "North Texas",
+      "county": "Comanche County",
+      "city": "Comanche",
+      "address": "10201 TX-16, Comanche, TX 76442",
+      "phone": "(254) 879-4910 (Pharmacy: (254) 879-4980)",
+      "hours": "Mon–Tue & Thu 8:00 AM–6:00 PM; Wed 8:00 AM–5:00 PM; Fri 8:00 AM–4:30 PM; Sat 9:00 AM–11:30 AM",
+      "saturday": true,
+      "payment": "Hospital-district Rural Health Clinic & CCMC Pharmacy; Medicaid, Medicare & uninsured accepted",
+      "services": [
+        "Primary Care",
+        "Pediatrics",
+        "Behavioral Health",
+        "Chronic CKM / Diabetes",
+        "On-Site Pharmacy",
+        "Saturday Hours"
+      ],
+      "url": "https://comanchecmc.org/clinic/doctors-medical-center/"
+    },
+    {
+      "id": "accelhealth-stephenville-s45",
+      "name": "AccelHealth — Stephenville Health Center",
+      "type": "FQHC",
+      "region": "North Texas",
+      "county": "Erath County",
+      "city": "Stephenville",
+      "address": "135 River North Blvd., Stephenville, TX 76401",
+      "phone": "(254) 965-2810",
+      "hours": "Mon & Wed–Fri 7:30 AM–5:30 PM; Tue 7:30 AM–7:00 PM",
+      "saturday": false,
+      "payment": "HRSA Section 330 FQHC sliding-fee scale; uninsured welcome; Medicaid/Medicare accepted",
+      "services": [
+        "Primary Care",
+        "Behavioral Health",
+        "Substance Use Care",
+        "Chronic CKM / Diabetes",
+        "Bilingual EN/ES"
+      ],
+      "url": "https://crosstimbersinc.org/locations/ccelhealth-stephenville-healthcare/"
+    },
+    {
+      "id": "ccmc-dublin-family-med-s45",
+      "name": "Dublin Family Medicine (CCMC)",
+      "type": "Rural Health Clinic",
+      "region": "North Texas",
+      "county": "Erath County",
+      "city": "Dublin",
+      "address": "305 N. Patrick St., Dublin, TX 76446",
+      "phone": "(254) 445-4900",
+      "hours": "Mon–Thu 8:00 AM–5:00 PM; Fri 8:00 AM–3:00 PM; Sat 8:00 AM–12:00 PM",
+      "saturday": true,
+      "payment": "Hospital-district Rural Health Clinic; Medicaid, Medicare & uninsured accepted",
+      "services": [
+        "Primary Care",
+        "Pediatrics",
+        "Chronic CKM / Diabetes",
+        "Saturday Hours"
+      ],
+      "url": "https://comanchecmc.org/clinic/dublin-family-medicine/"
+    },
+    {
+      "id": "ppgh-mineral-wells-family-s45",
+      "name": "Mineral Wells Family Health (PPGH)",
+      "type": "Rural Health Clinic",
+      "region": "North Texas",
+      "county": "Palo Pinto County",
+      "city": "Mineral Wells",
+      "address": "101 Holly Hill Rd., Mineral Wells, TX 76067",
+      "phone": "(940) 463-7092",
+      "hours": "Mon–Fri 8:00 AM–5:00 PM",
+      "saturday": false,
+      "payment": "Texas DSHS Designated Rural Health Clinic (Palo Pinto Hospital District); Medicaid, Medicare & indigent care",
+      "services": [
+        "Primary Care",
+        "Women's Health",
+        "Chronic CKM / Diabetes",
+        "Preventive Care"
+      ],
+      "url": "https://www.ppgh.com/locations/mineral-wells-family-health/"
+    },
+    {
+      "id": "ppgh-community-care-center-s45",
+      "name": "Palo Pinto General Hospital — Community Care Center & Urgent Care",
+      "type": "Rural Health Clinic",
+      "region": "North Texas",
+      "county": "Palo Pinto County",
+      "city": "Mineral Wells",
+      "address": "202 SW 25th Ave., Ste. 300, Mineral Wells, TX 76067",
+      "phone": "(940) 328-6521 (Urgent Care: (940) 328-7580)",
+      "hours": "Community Care Mon–Fri 8:00 AM–5:30 PM; Urgent Care Mon–Fri 8:00 AM–8:00 PM, Sat–Sun 10:00 AM–4:00 PM",
+      "saturday": true,
+      "payment": "Palo Pinto Hospital District safety-net & County Indigent Health Care; Medicaid, Medicare & uninsured welcome",
+      "services": [
+        "Primary Care",
+        "Walk-In Urgent Care",
+        "Endocrinology & Heart Center Access",
+        "Chronic CKM / Diabetes",
+        "Weekend Hours"
+      ],
+      "url": "https://www.ppgh.com/locations/"
+    },
+    {
+      "id": "ppgh-gordon-santo-rhc-s45",
+      "name": "Gordon Family Health & Santo Family Health (PPGH)",
+      "type": "Rural Health Clinic",
+      "region": "North Texas",
+      "county": "Palo Pinto County",
+      "city": "Gordon",
+      "address": "118 S. Main St., Gordon, TX 76453 (Santo: 13965 S. FM 4, Santo, TX 76472)",
+      "phone": "(254) 693-5211 (Santo: (940) 769-2303)",
+      "hours": "Gordon Mon–Thu 8:00 AM–4:30 PM; Santo Tue–Fri 8:00 AM–4:30 PM",
+      "saturday": false,
+      "payment": "Palo Pinto Hospital District Rural Health Clinics; Medicaid, Medicare & uninsured accepted",
+      "services": [
+        "Primary Care",
+        "Preventive Care",
+        "Chronic CKM / Diabetes"
+      ],
+      "url": "https://www.ppgh.com/locations/"
+    }
+  ]
+}

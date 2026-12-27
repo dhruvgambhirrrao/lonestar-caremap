@@ -1,0 +1,44 @@
+[
+  {
+    "id": "hrsa-340b",
+    "name": "HRSA 340B Drug Pricing Program",
+    "category": "340B Clinic Pharmacies",
+    "summary": "Enables FQHCs (like HOPE Alief, Su Clinica, PCHS Presidio & GCHC) to offer deeply discounted outpatient prescriptions for uninsured & sliding-fee patients.",
+    "url": "https://www.hrsa.gov/opa"
+  },
+  {
+    "id": "211-texas",
+    "name": "2-1-1 Texas (Texas HHSC)",
+    "category": "Statewide Navigation",
+    "summary": "Dial 2-1-1 (24/7, free, multilingual) for local prescription expense assistance, diabetes/BP screenings, and county indigent health offices.",
+    "url": "https://www.211texas.org/guided-search/"
+  },
+  {
+    "id": "texas-cihcp",
+    "name": "Texas County Indigent Health Care Program",
+    "category": "County Safety-Net",
+    "summary": "Covers physicals, labs, vaccines & hospital visits for eligible uninsured Texas residents not eligible for Medicaid (income <=21% FPL, resources <$2,000).",
+    "url": "https://www.hhs.texas.gov/services/health/county-indigent-health-care-program"
+  },
+  {
+    "id": "healthy-tx-women",
+    "name": "Healthy Texas Women (HTW)",
+    "category": "Free Preventive & CKM Care",
+    "summary": "No-cost care for eligible uninsured Texas women including cholesterol, diabetes & high blood pressure screening/treatment (expanded medications Jul 2026).",
+    "url": "https://www.healthytexaswomen.org/healthcare-programs/healthy-texas-women/htw-benefits"
+  },
+  {
+    "id": "lilly-35",
+    "name": "Lilly Insulin Value Program ($35/mo)",
+    "category": "Diabetes & Insulin",
+    "summary": "All Lilly insulins available for $35/month for eligible patients with commercial insurance or no insurance.",
+    "url": "https://insulins.lilly.com/lilly-insulin-value-program"
+  },
+  {
+    "id": "novocare-pap",
+    "name": "NovoCare Patient Assistance Program",
+    "category": "Diabetes & Insulin",
+    "summary": "12-month enrollment for eligible uninsured patients needing Novo Nordisk diabetes medications (online portal or call 1-866-310-7549).",
+    "url": "https://www.novocare.com/diabetes/help-with-costs/pap.html"
+  }
+]

@@ -1,0 +1,41 @@
+{
+  "sprint": "Sprint 86",
+  "release_tag": "v10.0-rc14",
+  "target_ga_release": "v10.0.0",
+  "verified_date": "2026-12-26",
+  "committed_baseline": {
+    "tag": "v8.0.0",
+    "commit": "9f17ae1",
+    "clinics": 290,
+    "counties": 157,
+    "zero_hospital_deserts": 27
+  },
+  "staged_254_county_totals": {
+    "clinics_and_access_points": 396,
+    "counties_covered": 254,
+    "texas_coverage_pct": 100.0,
+    "zero_hospital_deserts_verified": 52,
+    "staged_json_files_count": 24
+  },
+  "recent_staged_modules": [
+    "data/hill_country_west_deserts_sprint73.json",
+    "data/panhandle_caprock_final_sprint74.json",
+    "data/brush_country_border_sprint75.json",
+    "data/south_texas_plains_sprint76.json",
+    "data/frontier_zero_provider_deserts_sprint78.json",
+    "data/panhandle_rolling_plains_sprint79.json",
+    "data/coastal_bend_south_tx_sprint80.json",
+    "data/border_gulf_final_counties_sprint81.json",
+    "data/final_3_counties_254_closure_sprint83.json",
+    "data/texas_closure_vulnerability_index_sprint84.json",
+    "data/bilingual_desert_navigation_matrix_sprint85.json"
+  ],
+  "ga_integration_checklist": [
+    "Merge all 24 staged JSON modules (Sprints 58–85) into master clinic, desert, and equity-lifeline registries.",
+    "Verify all 254 Texas county FIPS codes (48001–48507) resolve cleanly with zero duplicates.",
+    "Refresh 254-county CDC PLACES CKM indicators from https://data.cdc.gov/resource/i46a-9kgh.json?stateabbr=TX.",
+    "Run Headless-Chromium E2E DOM test suite and Link-Health Audit v10 across all 396+ records.",
+    "Render Publication Figure 9 (254-County Texas Care Desert & Closure Vulnerability Choropleth).",
+    "Tag annotated release v10.0.0 and package lonestar-caremap-v10.0.0.zip."
+  ]
+}

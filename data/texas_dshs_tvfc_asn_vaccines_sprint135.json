@@ -1,0 +1,33 @@
+{
+  "dataset_id": "texas_dshs_tvfc_asn_vaccines_sprint135",
+  "sprint": 135,
+  "release_candidate": "v15.0-rc3",
+  "generated_date": "2026-12-27",
+  "title": "Texas Rural Immunizations — Texas Vaccines for Children (TVFC) & Adult Safety Net (ASN) Free Vaccine Layer",
+  "programs": [
+    {
+      "program_id": "tx_dshs_tvfc",
+      "name": "Texas Vaccines for Children (TVFC)",
+      "agency": "Texas Department of State Health Services (DSHS) Immunization Section",
+      "eligibility": "Children ages 0–18 who are uninsured, underinsured, Medicaid-eligible, CHIP-enrolled, or American Indian / Alaska Native.",
+      "hotline": "800-252-9152",
+      "contact_email": "vaccallcenter@dshs.texas.gov",
+      "source_urls": [
+        "https://www.dshs.texas.gov/immunizations/what-we-do/programs"
+      ]
+    },
+    {
+      "program_id": "tx_dshs_asn",
+      "name": "Texas Adult Safety Net (ASN) Program",
+      "agency": "Texas Department of State Health Services (DSHS) Immunization Section",
+      "eligibility": "Uninsured adults age 19 and older (individuals with private insurance, Medicare, or Medicaid are not eligible, except 19-year-olds completing a series started under TVFC).",
+      "covered_vaccines": ["Hepatitis A", "Hepatitis B", "Combination Hepatitis A–B", "MMR", "Meningococcal ACWY", "Tdap", "Td"],
+      "eligible_rural_provider_types": ["FQHCs", "Rural Health Clinics (RHCs)", "Local Health Departments (LHDs)", "DSHS Public Health Region Offices", "Federally Recognized Indian Tribes", "Off-site mobile vaccination clinics"],
+      "fee_protection": "Vaccine is free; providers may charge up to $25 administration fee per dose, but CANNOT deny vaccination if a patient is unable to pay.",
+      "hotline": "800-252-9152",
+      "source_urls": [
+        "https://www.dshs.texas.gov/immunizations/what-we-do/programs/asn"
+      ]
+    }
+  ]
+}

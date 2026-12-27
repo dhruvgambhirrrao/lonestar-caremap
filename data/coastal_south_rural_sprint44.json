@@ -1,0 +1,301 @@
+{
+  "meta": {
+    "sprint": "Sprint 44 (v5.2 — Phase 12)",
+    "title": "Deep South Texas & Coastal Bend Rural Corridor Expansion (7 New Counties + Sinton)",
+    "last_verified": "2026-12-26",
+    "new_counties": [
+      "Kleberg County",
+      "Jim Wells County",
+      "Bee County",
+      "Live Oak County",
+      "Karnes County",
+      "Refugio County",
+      "Aransas County"
+    ],
+    "zero_hospital_deserts_added": [
+      "Live Oak County",
+      "Aransas County"
+    ],
+    "clinic_count": 13,
+    "sources": [
+      "https://cacost.org/programs/fqhc/",
+      "https://stfphc.org/kingsville/",
+      "https://stfphc.org/rockport/",
+      "https://atascosahealthcenter.org/contact-us/",
+      "https://npin.cdc.gov/organization/atascosa-health-center-incorporated-4",
+      "https://www.refugiohospital.com/rural-health-clinics/",
+      "https://www.aptx.gov/414/Community-Resources"
+    ]
+  },
+  "clinics": [
+    {
+      "id": "cacost-kingsville-s44",
+      "name": "CACOST — Kingsville Health Center",
+      "type": "FQHC",
+      "region": "Coastal Bend & Gulf Coast",
+      "county": "Kleberg County",
+      "city": "Kingsville",
+      "address": "1311 E. General Cavazos Blvd., Ste. 303 & Ste. C, Kingsville, TX 78363",
+      "phone": "(361) 592-3237",
+      "hours": "Mon–Fri 8:00 AM–12:00 PM & 1:00–5:00 PM; 3rd Sat 8:00 AM–12:00 PM",
+      "saturday": true,
+      "payment": "HRSA Section 330 FQHC sliding-fee scale; uninsured welcome; Medicaid/Medicare accepted",
+      "services": [
+        "Primary Care",
+        "Pediatrics",
+        "Dental",
+        "Women's Health",
+        "Behavioral Health",
+        "Chronic CKM / Diabetes",
+        "Bilingual EN/ES"
+      ],
+      "url": "https://cacost.org/programs/fqhc/"
+    },
+    {
+      "id": "stfphc-kingsville-s44",
+      "name": "South Texas Family Planning & Health Corp. — Kingsville Clinic",
+      "type": "Charity",
+      "region": "Coastal Bend & Gulf Coast",
+      "county": "Kleberg County",
+      "city": "Kingsville",
+      "address": "1218 N. Armstrong St., Kingsville, TX 78363",
+      "phone": "(361) 595-1929",
+      "hours": "Mon 9:00 AM–6:00 PM; Tue 8:00 AM–6:00 PM; Wed 8:00 AM–1:00 PM & 2:00–7:00 PM; Thu 9:00 AM–5:00 PM; Fri 9:00 AM–12:00 PM",
+      "saturday": false,
+      "payment": "Free or low-cost Title X / state-funded primary & preventive care; uninsured welcome",
+      "services": [
+        "Primary Care",
+        "Women's Health",
+        "Men's Health",
+        "Breast & Cervical Cancer Screening",
+        "Bilingual EN/ES"
+      ],
+      "url": "https://stfphc.org/kingsville/"
+    },
+    {
+      "id": "cacost-alice-s44",
+      "name": "CACOST — Alice Health Center & 340B Pharmacy",
+      "type": "FQHC",
+      "region": "South Texas",
+      "county": "Jim Wells County",
+      "city": "Alice",
+      "address": "700 N. Flournoy Rd., Ste. 2A, Alice, TX 78332",
+      "phone": "(361) 664-1417",
+      "hours": "Family Mon–Thu 8:00 AM–6:00 PM, Fri 8:00 AM–5:00 PM, Sat 8:00 AM–12:00 PM; 340B Pharmacy Mon–Thu 8:30 AM–6:00 PM, Fri 8:30 AM–5:00 PM",
+      "saturday": true,
+      "payment": "HRSA Section 330 FQHC sliding-fee scale & on-site 340B pharmacy; uninsured welcome; Medicaid/Medicare accepted",
+      "services": [
+        "Primary Care",
+        "Dental",
+        "Women's Health",
+        "Behavioral Health",
+        "340B Pharmacy",
+        "Chronic CKM / Diabetes",
+        "Bilingual EN/ES"
+      ],
+      "url": "https://cacost.org/programs/fqhc/"
+    },
+    {
+      "id": "cacost-beeville-s44",
+      "name": "CACOST — Beeville Health Center",
+      "type": "FQHC",
+      "region": "Coastal Bend & Gulf Coast",
+      "county": "Bee County",
+      "city": "Beeville",
+      "address": "301 S. Hillside Dr., Beeville, TX 78102",
+      "phone": "(361) 362-0307",
+      "hours": "Mon–Fri 8:00 AM–12:00 PM & 1:00–5:00 PM; 3rd Sat 8:00 AM–12:00 PM",
+      "saturday": true,
+      "payment": "HRSA Section 330 FQHC sliding-fee scale; uninsured welcome; Medicaid/Medicare accepted",
+      "services": [
+        "Primary Care",
+        "Pediatrics",
+        "Women's Health",
+        "Behavioral Health",
+        "Chronic CKM / Diabetes",
+        "Bilingual EN/ES"
+      ],
+      "url": "https://cacost.org/programs/fqhc/"
+    },
+    {
+      "id": "stfphc-beeville-s44",
+      "name": "South Texas Family Planning & Health Corp. — Beeville Clinic",
+      "type": "Charity",
+      "region": "Coastal Bend & Gulf Coast",
+      "county": "Bee County",
+      "city": "Beeville",
+      "address": "1400 W. Corpus Christi St., #4, Beeville, TX 78102",
+      "phone": "(361) 358-2974",
+      "hours": "Mon 8:00 AM–7:00 PM; Tue–Wed 9:00 AM–6:00 PM; Thu 9:00 AM–5:00 PM; Fri 9:00 AM–12:00 PM",
+      "saturday": false,
+      "payment": "Free or low-cost Title X / state-funded primary & preventive care; uninsured welcome",
+      "services": [
+        "Primary Care",
+        "Women's Health",
+        "Men's Health",
+        "Bilingual EN/ES"
+      ],
+      "url": "https://stfphc.org/rockport/"
+    },
+    {
+      "id": "ahc-live-oak-s44",
+      "name": "Atascosa Health Center — Live Oak Community Health Center",
+      "type": "FQHC",
+      "region": "South Texas",
+      "county": "Live Oak County",
+      "city": "Three Rivers",
+      "address": "300 E. Martin St., Three Rivers, TX 78071",
+      "phone": "(361) 786-3618",
+      "hours": "Mon–Fri 8:00 AM–5:00 PM",
+      "saturday": false,
+      "payment": "HRSA Section 330 FQHC sliding-fee scale; uninsured welcome; Medicaid/Medicare accepted",
+      "services": [
+        "Primary Care",
+        "Chronic CKM / Diabetes",
+        "Preventive Care",
+        "Bilingual EN/ES"
+      ],
+      "url": "https://atascosahealthcenter.org/contact-us/"
+    },
+    {
+      "id": "ahc-karnes-s44",
+      "name": "Atascosa Health Center — Karnes Community Health Center",
+      "type": "FQHC",
+      "region": "South Texas",
+      "county": "Karnes County",
+      "city": "Karnes City",
+      "address": "757 S. Panna Maria Ave., Karnes City, TX 78118",
+      "phone": "(830) 780-3100 (Dental: (830) 780-3600)",
+      "hours": "Mon–Thu 7:00 AM–5:00 PM; Fri 7:00 AM–11:00 AM",
+      "saturday": false,
+      "payment": "HRSA Section 330 FQHC sliding-fee scale; uninsured welcome; Medicaid/Medicare accepted",
+      "services": [
+        "Primary Care",
+        "Dental",
+        "Chronic CKM / Diabetes",
+        "Bilingual EN/ES"
+      ],
+      "url": "https://npin.cdc.gov/organization/atascosa-health-center-incorporated-4"
+    },
+    {
+      "id": "rcmh-refugio-rhc-s44",
+      "name": "Refugio Rural Health Clinic (RCMH)",
+      "type": "Rural Health Clinic",
+      "region": "Coastal Bend & Gulf Coast",
+      "county": "Refugio County",
+      "city": "Refugio",
+      "address": "107 1/2 Swift St., Refugio, TX 78377",
+      "phone": "(361) 526-5328 (Hospital: (361) 526-2321)",
+      "hours": "Mon–Fri 8:00 AM–12:00 PM & 1:00–5:00 PM; Sat 8:00 AM–4:00 PM",
+      "saturday": true,
+      "payment": "Hospital-district Rural Health Clinic; Medicaid, Medicare, uninsured & indigent care accepted",
+      "services": [
+        "Primary Care",
+        "Chronic CKM / Diabetes",
+        "Extended Saturday Hours",
+        "Bilingual EN/ES"
+      ],
+      "url": "https://www.refugiohospital.com/rural-health-clinics/"
+    },
+    {
+      "id": "rcmh-woodsboro-rhc-s44",
+      "name": "Woodsboro Medical Clinic (RCMH)",
+      "type": "Rural Health Clinic",
+      "region": "Coastal Bend & Gulf Coast",
+      "county": "Refugio County",
+      "city": "Woodsboro",
+      "address": "120 Wood Ave., Woodsboro, TX 78393",
+      "phone": "(361) 543-5414",
+      "hours": "Mon–Fri 8:00 AM–12:00 PM & 1:00–5:00 PM",
+      "saturday": false,
+      "payment": "Hospital-district Rural Health Clinic; Medicaid, Medicare, uninsured & indigent care accepted",
+      "services": [
+        "Primary Care",
+        "Chronic CKM / Diabetes",
+        "Bilingual EN/ES"
+      ],
+      "url": "https://www.refugiohospital.com/rural-health-clinics/"
+    },
+    {
+      "id": "rcmh-tivoli-rhc-s44",
+      "name": "Austwell-Tivoli Medical Clinic (RCMH)",
+      "type": "Rural Health Clinic",
+      "region": "Coastal Bend & Gulf Coast",
+      "county": "Refugio County",
+      "city": "Tivoli",
+      "address": "106 W. Wilson St., Tivoli, TX 77950",
+      "phone": "(361) 286-0115",
+      "hours": "Mon & Wed 8:00 AM–12:00 PM & 1:00–5:00 PM; Fri 8:00 AM–12:00 PM",
+      "saturday": false,
+      "payment": "Hospital-district Rural Health Clinic; Medicaid, Medicare, uninsured & indigent care accepted",
+      "services": [
+        "Primary Care",
+        "Chronic CKM / Diabetes",
+        "Bilingual EN/ES"
+      ],
+      "url": "https://www.refugiohospital.com/rural-health-clinics/"
+    },
+    {
+      "id": "stfphc-rockport-s44",
+      "name": "South Texas Family Planning & Health Corp. — Rockport Clinic",
+      "type": "Charity",
+      "region": "Coastal Bend & Gulf Coast",
+      "county": "Aransas County",
+      "city": "Rockport",
+      "address": "2871 N. TX-35 Bus., Rockport, TX 78382",
+      "phone": "(361) 729-7512 / (361) 729-1885",
+      "hours": "Mon 8:30 AM–6:00 PM; Tue 8:30 AM–7:00 PM; Wed 8:30 AM–6:30 PM; Thu 9:00 AM–5:30 PM; Fri 9:00 AM–12:00 PM",
+      "saturday": false,
+      "payment": "Free or low-cost Title X / state-funded primary & preventive care; uninsured welcome",
+      "services": [
+        "Primary Care",
+        "Women's Health",
+        "Men's Health",
+        "Breast & Cervical Cancer Screening",
+        "Bilingual EN/ES"
+      ],
+      "url": "https://stfphc.org/rockport/"
+    },
+    {
+      "id": "aransas-indigent-s44",
+      "name": "Aransas County Indigent Health Care Program",
+      "type": "Charity",
+      "region": "Coastal Bend & Gulf Coast",
+      "county": "Aransas County",
+      "city": "Rockport",
+      "address": "2840 Hwy. 35 N., Rockport, TX 78382",
+      "phone": "(361) 790-0132",
+      "hours": "Mon–Fri 8:00 AM–5:00 PM",
+      "saturday": false,
+      "payment": "Statutory Texas County Indigent Health Care safety-net enrollment (<=21% FPL uninsured residents)",
+      "services": [
+        "Indigent Care Enrollment",
+        "Primary Care Coverage",
+        "Prescription Assistance",
+        "Hospital & Lab Coverage"
+      ],
+      "url": "https://www.aptx.gov/414/Community-Resources"
+    },
+    {
+      "id": "cacost-sinton-s44",
+      "name": "CACOST — Sinton Community Health Center",
+      "type": "FQHC",
+      "region": "Coastal Bend & Gulf Coast",
+      "county": "San Patricio County",
+      "city": "Sinton",
+      "address": "621 E. Sinton St., Sinton, TX 78387 (Pediatrics: 1133 E. Sinton St.)",
+      "phone": "(361) 364-4486",
+      "hours": "Mon–Fri 8:00 AM–12:00 PM & 1:00–5:00 PM",
+      "saturday": false,
+      "payment": "HRSA Section 330 FQHC sliding-fee scale; uninsured welcome; Medicaid/Medicare accepted",
+      "services": [
+        "Primary Care",
+        "Pediatrics",
+        "Behavioral Health",
+        "Chronic CKM / Diabetes",
+        "Bilingual EN/ES"
+      ],
+      "url": "https://cacost.org/programs/fqhc/"
+    }
+  ]
+}

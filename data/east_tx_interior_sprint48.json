@@ -1,0 +1,222 @@
+{
+  "meta": {
+    "sprint": 48,
+    "version": "v6.1",
+    "title": "Piney Woods & Deep East Texas Interior Corridor Expansion",
+    "verified_date": "2026-12-26",
+    "new_counties": [
+      "Harrison County",
+      "Panola County",
+      "Shelby County",
+      "San Augustine County",
+      "Rusk County",
+      "Anderson County",
+      "Freestone County"
+    ],
+    "new_zero_hospital_deserts": [
+      "Shelby County"
+    ]
+  },
+  "clinics": [
+    {
+      "name": "Genesis PrimeCare \u2014 Marshall Family 1 Clinic",
+      "county": "Harrison County",
+      "region": "East Texas",
+      "type": "FQHC",
+      "address": "805 Lindsey Dr., Marshall, TX 75670",
+      "phone": "(903) 938-1146",
+      "hours": "Mon\u2013Fri 8:00 AM\u20135:00 PM",
+      "eligibility": "Sliding-fee scale based on income/family size; Medicaid, Medicare, uninsured welcome",
+      "services": [
+        "Primary care",
+        "family medicine",
+        "diabetes/hypertension management",
+        "preventive screenings"
+      ],
+      "url": "https://www.genesisprimecare.org/marshall-tx-providers"
+    },
+    {
+      "name": "Genesis PrimeCare \u2014 Marshall Family 3 Clinic",
+      "county": "Harrison County",
+      "region": "East Texas",
+      "type": "FQHC",
+      "address": "705 S. Grove St., Marshall, TX 75670",
+      "phone": "(903) 472-7307",
+      "hours": "Mon\u2013Wed 7:00 AM\u20137:00 PM; Thu 8:00 AM\u20135:00 PM",
+      "eligibility": "Sliding-fee scale; uninsured, Medicaid, Medicare welcome",
+      "services": [
+        "Extended-hours family medicine",
+        "chronic disease management",
+        "immunizations"
+      ],
+      "url": "https://www.genesisprimecare.org/marshall-tx-family-3-clinic"
+    },
+    {
+      "name": "Hope Community Medicine \u2014 Carthage Clinic",
+      "county": "Panola County",
+      "region": "East Texas",
+      "type": "FQHC",
+      "address": "820 W. Panola St., Carthage, TX 75633",
+      "phone": "(903) 690-8395",
+      "hours": "Mon\u2013Fri 8:00 AM\u20135:00 PM",
+      "eligibility": "HRSA Section 330 FQHC sliding-fee scale; no refusal for inability to pay",
+      "services": [
+        "Primary care",
+        "chronic disease/CKM management",
+        "pediatrics",
+        "behavioral health"
+      ],
+      "url": "https://hcmtx.org/contact-us/"
+    },
+    {
+      "name": "UT Health East Texas Physicians \u2014 Family Medicine Clinic (Carthage)",
+      "county": "Panola County",
+      "region": "East Texas",
+      "type": "Rural Health Clinic",
+      "address": "702 Davis St., Carthage, TX 75633",
+      "phone": "(903) 694-4876",
+      "hours": "Mon\u2013Thu 8:00 AM\u20135:00 PM; Fri 8:00 AM\u201312:00 PM",
+      "eligibility": "Medicaid, Medicare, and rural primary care access",
+      "services": [
+        "Family medicine",
+        "diabetes/hypertension care",
+        "preventive exams",
+        "lab referrals"
+      ],
+      "url": "https://uthealtheasttexas.com/location/entity25610/"
+    },
+    {
+      "name": "Hope Community Medicine \u2014 Center Medical Clinic",
+      "county": "Shelby County",
+      "region": "East Texas",
+      "type": "FQHC",
+      "address": "620 Tenaha St., Center, TX 75935",
+      "phone": "(936) 598-2716",
+      "hours": "Mon\u2013Thu 7:30 AM\u20135:00 PM; Fri 7:30 AM\u20133:00 PM; Sat 8:00 AM\u201312:00 PM",
+      "eligibility": "FQHC sliding-fee scale in a zero-hospital desert county; uninsured welcome",
+      "services": [
+        "Primary care",
+        "Saturday walk-in/urgent access",
+        "pediatrics",
+        "chronic disease & bilingual support"
+      ],
+      "url": "https://hcmtx.org/contact-us/"
+    },
+    {
+      "name": "Hope Community Medicine \u2014 Center Behavioral Health",
+      "county": "Shelby County",
+      "region": "East Texas",
+      "type": "FQHC",
+      "address": "304 Logansport St., Center, TX 75935",
+      "phone": "(936) 591-8380",
+      "hours": "Mon\u2013Thu 8:00 AM\u20135:00 PM; Fri 8:00 AM\u20133:00 PM",
+      "eligibility": "FQHC sliding-fee scale; uninsured, Medicaid, Medicare welcome",
+      "services": [
+        "Behavioral health counseling",
+        "integrated primary-mental health support",
+        "telehealth"
+      ],
+      "url": "https://hcmtx.org/contact-us/"
+    },
+    {
+      "name": "Hope Community Medicine \u2014 Joaquin Clinic",
+      "county": "Shelby County",
+      "region": "East Texas",
+      "type": "FQHC",
+      "address": "12815 U.S. 84, Joaquin, TX 75954",
+      "phone": "(936) 220-1442",
+      "hours": "Mon\u2013Fri 8:00 AM\u20135:00 PM",
+      "eligibility": "FQHC sliding-fee scale; uninsured welcome (Zero-Hospital Desert)",
+      "services": [
+        "Rural primary care",
+        "preventive screenings",
+        "diabetes & hypertension follow-up"
+      ],
+      "url": "https://hcmtx.org/contact-us/"
+    },
+    {
+      "name": "Hope Community Medicine \u2014 San Augustine Medical Clinic",
+      "county": "San Augustine County",
+      "region": "East Texas",
+      "type": "FQHC",
+      "address": "600 Hospital St., San Augustine, TX 75972",
+      "phone": "(936) 275-4420",
+      "hours": "Mon\u2013Thu 7:30 AM\u20135:00 PM; Fri 7:30 AM\u20133:00 PM",
+      "eligibility": "FQHC sliding-fee scale; uninsured, Medicaid, Medicare welcome",
+      "services": [
+        "Primary care",
+        "pediatrics",
+        "women's health",
+        "chronic disease management"
+      ],
+      "url": "https://hcmtx.org/contact-us/"
+    },
+    {
+      "name": "Crossroads Family Care \u2014 Henderson Family & Dental Care",
+      "county": "Rusk County",
+      "region": "East Texas",
+      "type": "FQHC",
+      "address": "1115 Hwy. 259 South, Henderson, TX 75654",
+      "phone": "(903) 392-8203",
+      "hours": "Mon\u2013Thu 8:00 AM\u20135:00 PM; Fri 8:00 AM\u20133:00 PM",
+      "eligibility": "FQHC sliding-fee scale; Medicaid, Medicare, uninsured welcome",
+      "services": [
+        "Family medicine",
+        "dental care",
+        "pediatrics",
+        "diabetes/hypertension management"
+      ],
+      "url": "https://crossroadsfamilycare.com/"
+    },
+    {
+      "name": "Crossroads Family Care \u2014 Mt. Enterprise Family Care Center",
+      "county": "Rusk County",
+      "region": "East Texas",
+      "type": "FQHC",
+      "address": "106 W. Rusk St., Mt. Enterprise, TX 75681",
+      "phone": "(903) 822-3076",
+      "hours": "Mon\u2013Fri 8:00 AM\u20135:00 PM",
+      "eligibility": "FQHC sliding-fee scale; uninsured, Medicaid, Medicare welcome",
+      "services": [
+        "Rural family medicine",
+        "chronic disease management",
+        "preventive screenings"
+      ],
+      "url": "https://crossroadsfamilycare.com/"
+    },
+    {
+      "name": "Crossroads Family Care \u2014 Palestine Family Care Center",
+      "county": "Anderson County",
+      "region": "East Texas",
+      "type": "FQHC",
+      "address": "4002 S. Texas 256 Loop, Palestine, TX 75801",
+      "phone": "(903) 729-3015",
+      "hours": "Mon & Wed 8:00 AM\u20135:00 PM; Tue & Thu 8:00 AM\u20137:00 PM; Fri 8:00 AM\u20134:00 PM",
+      "eligibility": "FQHC sliding-fee scale; extended evening hours; uninsured welcome",
+      "services": [
+        "Extended-hours family medicine",
+        "chronic disease management",
+        "pediatrics",
+        "preventive care"
+      ],
+      "url": "https://crossroadsfamilycare.com/"
+    },
+    {
+      "name": "Freestone Health Clinic",
+      "county": "Freestone County",
+      "region": "East Texas",
+      "type": "Rural Health Clinic",
+      "address": "734 W. Commerce St., Fairfield, TX 75840",
+      "phone": "(903) 389-2181",
+      "hours": "Mon\u2013Thu 8:00 AM\u20135:00 PM; Fri 8:00 AM\u201312:00 PM",
+      "eligibility": "CMS-certified Rural Health Clinic; Medicare, Medicaid, self-pay accepted",
+      "services": [
+        "Family medicine",
+        "pediatrics",
+        "women's health",
+        "diabetes/hypertension & cardiology referrals"
+      ],
+      "url": "https://freestonemc.com/freestone-health-clinic/"
+    }
+  ]
+}

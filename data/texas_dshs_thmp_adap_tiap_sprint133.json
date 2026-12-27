@@ -1,0 +1,49 @@
+{
+  "dataset_id": "texas_dshs_thmp_adap_tiap_sprint133",
+  "sprint": 133,
+  "release_candidate": "v15.0-rc1",
+  "generated_date": "2026-12-27",
+  "title": "Texas HIV Medication Program (THMP / ADAP) & Texas Insurance Assistance Program (TIAP-PLUS) Safety-Net Layer",
+  "programs": [
+    {
+      "program_id": "tx_dshs_thmp_adap",
+      "name": "Texas HIV Medication Program (THMP — Texas ADAP)",
+      "agency": "Texas Department of State Health Services (DSHS)",
+      "eligibility": {
+        "diagnosis": "HIV-positive diagnosis with reported CD4+ T-lymphocyte count and Plasma RNA Viral Load",
+        "residency": "Texas resident",
+        "income_limit": "At or below 200% FPL (2026 gross annual limit: $31,920 for family of 1, plus $11,360 per additional person)",
+        "insurance_status": "Uninsured or underinsured for prescription drug coverage (also assists Medicaid members exceeding the 3-Rx/month cap)"
+      },
+      "benefits": {
+        "patient_dispensing_fee": "$0 (approved clients cannot be charged a dispensing fee)",
+        "antiretroviral_limit": "Up to 4 antiretrovirals per month",
+        "priority_populations": "Newborn infants and pregnant women prioritized",
+        "recertification_cycle": "Every 6 months (based on birth month)"
+      },
+      "application": {
+        "portal": "TakeChargeTexas (TCT)",
+        "toll_free": "800-255-1090",
+        "alternate_phone": "737-255-4300",
+        "eligibility_fax": "512-533-3178"
+      },
+      "source_urls": [
+        "https://www.dshs.texas.gov/hivstd/meds",
+        "https://www.dshs.texas.gov/hivstd/meds/faq",
+        "https://www.dshs.texas.gov/sites/default/files/IDP-HIVSTD/meds/guidelines.pdf"
+      ]
+    },
+    {
+      "program_id": "tx_dshs_tiap_plus",
+      "name": "Texas Insurance Assistance Program (TIAP & TIAP-PLUS)",
+      "scope": "Helps HIV-positive Texas residents (<=200% FPL) pay Healthcare.gov Marketplace insurance premiums, COBRA premiums, HIV medication co-payments, and deductibles.",
+      "enrollment_partners": [
+        "American Exchange: 888-409-0076",
+        "Pride Life: 888-857-6593"
+      ],
+      "source_urls": [
+        "https://www.dshs.texas.gov/hivstd/meds"
+      ]
+    }
+  ]
+}

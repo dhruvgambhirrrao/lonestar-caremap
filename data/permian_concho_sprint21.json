@@ -1,0 +1,293 @@
+{
+  "sprint": "Sprint 21 \u2014 Permian Basin & Concho Valley Safety-Net Expansion (v2.1)",
+  "region": "Permian Basin & Concho Valley",
+  "counties_added": [
+    "Midland County",
+    "Ector County",
+    "Tom Green County",
+    "Taylor County"
+  ],
+  "verified_date": "2026-12-25",
+  "clinics": [
+    {
+      "name": "Midland Community Healthcare Services \u2014 Coleman Family Clinic",
+      "type": "FQHC",
+      "region": "Permian Basin & Concho Valley",
+      "county": "Midland County",
+      "city": "Midland",
+      "address": "801 E Florida Ave., Midland, TX 79701",
+      "phone": "(432) 685-0450",
+      "altPhone": "Financial Assistance (432) 699-3817",
+      "hours": "Mon & Thu 8:00 AM\u20136:00 PM; Tue & Wed 8:00 AM\u20135:00 PM; Fri 8:00 AM\u20133:00 PM",
+      "saturday": false,
+      "slidingFee": "HRSA FQHC sliding-fee scale & financial assistance for uninsured Midland County residents.",
+      "services": [
+        "Primary Care",
+        "Hypertension & Diabetes Management",
+        "General Dentistry",
+        "Prescription Assistance",
+        "Preventive Screenings"
+      ],
+      "notes": "Main Permian Basin FQHC hub on EZ Rider Bus Route Midland 6; bilingual EN/ES care coordination.",
+      "url": "https://midlandchs.org/index.php/locations/"
+    },
+    {
+      "name": "Midland Community Healthcare Services \u2014 Pediatric Clinic (F. Marie Hall)",
+      "type": "FQHC",
+      "region": "Permian Basin & Concho Valley",
+      "county": "Midland County",
+      "city": "Midland",
+      "address": "4214 Andrews Hwy., Ste. 310, Midland, TX 79703",
+      "phone": "(432) 697-4747",
+      "altPhone": "Financial Assistance (432) 699-3817",
+      "hours": "Mon & Thu 8:00 AM\u20136:00 PM; Tue & Wed 8:00 AM\u20135:00 PM; Fri 8:00 AM\u20133:00 PM",
+      "saturday": false,
+      "slidingFee": "HRSA FQHC sliding-fee scale for uninsured children (birth\u201318); Medicaid & CHIP accepted.",
+      "services": [
+        "Pediatrics",
+        "Texas Health Steps",
+        "Immunizations",
+        "Chronic Illness Management",
+        "Vision & Hearing Screenings"
+      ],
+      "notes": "Located inside F. Marie Hall Outpatient Center; comprehensive pediatric medical home.",
+      "url": "https://midlandchs.org/index.php/locations/"
+    },
+    {
+      "name": "Midland Community Healthcare Services \u2014 Women's & OB/GYN Clinic",
+      "type": "FQHC",
+      "region": "Permian Basin & Concho Valley",
+      "county": "Midland County",
+      "city": "Midland",
+      "address": "400 Rosalind Redfern Grover Pkwy., 3rd Fl., Midland, TX 79701",
+      "phone": "(432) 681-3100",
+      "altPhone": "Financial Assistance (432) 699-3817",
+      "hours": "Mon & Thu 8:00 AM\u20136:00 PM; Tue & Wed 8:00 AM\u20135:00 PM; Fri 8:00 AM\u20133:00 PM",
+      "saturday": false,
+      "slidingFee": "HRSA FQHC sliding-fee scale for prenatal, obstetrics & women's health patients.",
+      "services": [
+        "OB/GYN",
+        "Prenatal Care",
+        "Family Planning",
+        "Childbirth Education"
+      ],
+      "notes": "Located on 3rd floor of Midland Memorial Hospital serving uninsured and Medicaid maternal patients.",
+      "url": "https://midlandchs.org/index.php/locations/"
+    },
+    {
+      "name": "MCH Family Health Clinic \u2014 West University",
+      "type": "FQHC",
+      "region": "Permian Basin & Concho Valley",
+      "county": "Ector County",
+      "city": "Odessa",
+      "address": "6030 W University Blvd., Odessa, TX 79764",
+      "phone": "(432) 640-6600",
+      "altPhone": "24/7 Bilingual Nurse Advice (833) 730-4967",
+      "hours": "Mon\u2013Fri 8:00 AM\u20135:00 PM; Sat 10:00 AM\u20135:30 PM",
+      "saturday": true,
+      "slidingFee": "HRSA FQHC sliding-fee scale (Ector County Hospital District); uninsured welcome.",
+      "services": [
+        "Family Practice",
+        "Internal Medicine",
+        "Endocrinology",
+        "Optometry",
+        "Bilingual EN/ES"
+      ],
+      "notes": "Saturday hours plus bilingual after-hours nurse advice line; adjacent MCH Urgent Care on campus.",
+      "url": "https://www.mchodessa.com/services/mch-family-health-clinics/"
+    },
+    {
+      "name": "MCH Family Health Clinic \u2014 Clements",
+      "type": "FQHC",
+      "region": "Permian Basin & Concho Valley",
+      "county": "Ector County",
+      "city": "Odessa",
+      "address": "840 W Clements St., Odessa, TX 79763",
+      "phone": "(432) 640-4860",
+      "altPhone": "24/7 Bilingual Nurse Advice (833) 730-4967",
+      "hours": "Mon\u2013Thu 7:30 AM\u20135:00 PM; Fri 8:00 AM\u201312:00 PM",
+      "saturday": false,
+      "slidingFee": "HRSA FQHC sliding-fee scale (Ector County Hospital District); uninsured welcome.",
+      "services": [
+        "Primary Care",
+        "Chronic Disease Management",
+        "Preventive Care",
+        "Bilingual EN/ES"
+      ],
+      "notes": "South Odessa community medical home with early 7:30 AM weekday appointments.",
+      "url": "https://www.mchodessa.com/services/mch-family-health-clinics/"
+    },
+    {
+      "name": "MCH Healthy Kids Clinic (JBS Parkway)",
+      "type": "FQHC",
+      "region": "Permian Basin & Concho Valley",
+      "county": "Ector County",
+      "city": "Odessa",
+      "address": "3001 John Ben Shepperd Pkwy., Ste. 100, Odessa, TX 79762",
+      "phone": "(432) 640-6772",
+      "altPhone": "24/7 Bilingual Nurse Advice (833) 730-4967",
+      "hours": "Mon\u2013Thu 7:30 AM\u201312:00 PM & 1:00 PM\u20136:30 PM; Fri 8:00 AM\u201312:00 PM & 1:00 PM\u20135:00 PM",
+      "saturday": false,
+      "slidingFee": "HRSA FQHC sliding-fee scale for uninsured & Medicaid/CHIP pediatric patients.",
+      "services": [
+        "Pediatrics",
+        "Well-Child Visits",
+        "Immunizations",
+        "Bilingual EN/ES"
+      ],
+      "notes": "Extended weekday evening hours until 6:30 PM Mon\u2013Thu for Odessa families.",
+      "url": "https://www.uborahealth.com/clinics/mch-family-health-clinic-451162"
+    },
+    {
+      "name": "MCH Women's Clinic (Odessa)",
+      "type": "FQHC",
+      "region": "Permian Basin & Concho Valley",
+      "county": "Ector County",
+      "city": "Odessa",
+      "address": "375 N Sam Houston Ave., Odessa, TX 79761",
+      "phone": "(432) 640-2491",
+      "altPhone": "24/7 Bilingual Nurse Advice (833) 730-4967",
+      "hours": "Mon\u2013Thu 8:00 AM\u20135:00 PM; Fri 8:00 AM\u20131:00 PM",
+      "saturday": false,
+      "slidingFee": "HRSA FQHC sliding-fee scale for uninsured & Medicaid maternal/OB-GYN care.",
+      "services": [
+        "OB/GYN",
+        "Prenatal Care",
+        "Women's Health",
+        "Bilingual EN/ES"
+      ],
+      "notes": "Dedicated Ector County safety-net obstetrics and gynecology clinic.",
+      "url": "https://www.mchodessa.com/services/mch-family-health-clinics/"
+    },
+    {
+      "name": "La Esperanza Clinic \u2014 Chadbourne Clinic",
+      "type": "FQHC",
+      "region": "Permian Basin & Concho Valley",
+      "county": "Tom Green County",
+      "city": "San Angelo",
+      "address": "1610 S Chadbourne St., San Angelo, TX 76903",
+      "phone": "(325) 658-5339",
+      "altPhone": "",
+      "hours": "Mon 8:00 AM\u20135:00 PM; Tue\u2013Thu 8:00 AM\u20138:00 PM; Fri\u2013Sat 8:00 AM\u201312:00 PM",
+      "saturday": true,
+      "slidingFee": "HRSA FQHC sliding-fee scale (HRSA Gold Quality Leader \u2014 top 10% nationwide).",
+      "services": [
+        "Primary Care",
+        "Walk-In Care",
+        "Chronic Disease Management",
+        "Medicaid Enrollment",
+        "Bilingual EN/ES"
+      ],
+      "notes": "Walk-in care available; extended Tue\u2013Thu evening hours until 8 PM plus Saturday morning clinic.",
+      "url": "https://www.esperanzahealth.org/locations"
+    },
+    {
+      "name": "La Esperanza Clinic \u2014 Lake View Clinic",
+      "type": "FQHC",
+      "region": "Permian Basin & Concho Valley",
+      "county": "Tom Green County",
+      "city": "San Angelo",
+      "address": "35 E 31st St., San Angelo, TX 76903",
+      "phone": "(325) 658-5339",
+      "altPhone": "",
+      "hours": "Mon\u2013Fri 8:00 AM\u20135:00 PM (Pediatric Extended Mon 8:00 AM\u20138:00 PM)",
+      "saturday": false,
+      "slidingFee": "HRSA FQHC sliding-fee scale for uninsured Concho Valley adults, children & prenatal patients.",
+      "services": [
+        "Primary Care",
+        "Pediatrics",
+        "Dental",
+        "Women's Health & Prenatal",
+        "Walk-In Care",
+        "Bilingual EN/ES"
+      ],
+      "notes": "Full-service San Angelo FQHC with adult/pediatric dental, prenatal care, and Monday pediatric evening clinic.",
+      "url": "https://www.esperanzahealth.org/locations/lake-view"
+    },
+    {
+      "name": "La Esperanza Clinic \u2014 West Clinic",
+      "type": "FQHC",
+      "region": "Permian Basin & Concho Valley",
+      "county": "Tom Green County",
+      "city": "San Angelo",
+      "address": "34 Buick St., San Angelo, TX 76901",
+      "phone": "(325) 658-5339",
+      "altPhone": "",
+      "hours": "Mon\u2013Fri 8:00 AM\u20135:00 PM",
+      "saturday": false,
+      "slidingFee": "HRSA FQHC sliding-fee scale; same-day & walk-in care available.",
+      "services": [
+        "Primary Care",
+        "Pediatrics",
+        "Behavioral Health & Counseling",
+        "Walk-In Care",
+        "Bilingual EN/ES"
+      ],
+      "notes": "Integrated behavioral health (medication management & counseling for PTSD, depression, anxiety) plus primary care.",
+      "url": "https://www.esperanzahealth.org/locations/west"
+    },
+    {
+      "name": "Abilene Community Health Center (TTUHSC Larry Combest)",
+      "type": "FQHC",
+      "region": "Permian Basin & Concho Valley",
+      "county": "Taylor County",
+      "city": "Abilene",
+      "address": "1749 Pine St., Abilene, TX 79601",
+      "phone": "(325) 696-0600",
+      "altPhone": "",
+      "hours": "Mon\u2013Fri 8:00 AM\u201312:00 PM & 1:00 PM\u20135:00 PM; 3rd Sat 8:00 AM\u20131:00 PM",
+      "saturday": true,
+      "slidingFee": "HRSA Section 330 FQHC sliding-fee scale based on household income; self-pay & Medicaid welcome.",
+      "services": [
+        "Primary Care",
+        "Behavioral Health",
+        "Walk-In Care",
+        "Patient Transportation Assistance"
+      ],
+      "notes": "Operated by TTUHSC School of Nursing; walk-ins welcome, 3rd Saturday clinic, and transportation help for established patients.",
+      "url": "https://www.ttuhsc.edu/combest/abilene"
+    },
+    {
+      "name": "Presbyterian Medical Care Mission (Abilene)",
+      "type": "Charity",
+      "region": "Permian Basin & Concho Valley",
+      "county": "Taylor County",
+      "city": "Abilene",
+      "address": "1857 Pine St., Abilene, TX 79601",
+      "phone": "(325) 672-5601",
+      "altPhone": "",
+      "hours": "Mon\u2013Thu 7:45 AM\u20134:45 PM; Fri 7:45 AM\u201311:45 AM",
+      "saturday": false,
+      "slidingFee": "Low-cost charity care for uninsured adults 18\u201364 (\u2264300% FPL) across Taylor & 18 surrounding counties; 3-month Rx assistance.",
+      "services": [
+        "Primary Care",
+        "Endocrinology & Rheumatology",
+        "Diabetes Education",
+        "Prescription Assistance",
+        "Food Is Medicine"
+      ],
+      "notes": "Fills 400+ prescriptions/month via 15+ pharmaceutical PAPs; volunteer endocrinologist & nutrition/diabetes education.",
+      "url": "https://pmcm.org/"
+    },
+    {
+      "name": "ResourceCare \u2014 Merkel Clinic",
+      "type": "FQHC",
+      "region": "Permian Basin & Concho Valley",
+      "county": "Taylor County",
+      "city": "Merkel",
+      "address": "217 Edwards St., Merkel, TX 79536",
+      "phone": "(325) 928-0014",
+      "altPhone": "",
+      "hours": "Mon\u2013Fri 8:00 AM\u20135:00 PM",
+      "saturday": false,
+      "slidingFee": "Sliding-fee scale primary care welcoming uninsured rural Big Country residents.",
+      "services": [
+        "Primary Care",
+        "Preventive Care",
+        "Chronic Disease Management"
+      ],
+      "notes": "Rural western Taylor County safety-net clinic serving Merkel and surrounding Big Country towns.",
+      "url": "https://www.blackhealth.org/clinic/abilene-community-health-center-abilene-tx-80b09c2d/"
+    }
+  ]
+}

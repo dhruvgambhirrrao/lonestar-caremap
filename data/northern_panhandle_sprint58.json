@@ -1,0 +1,183 @@
+{
+  "metadata": {
+    "sprint": 58,
+    "version": "v8.1",
+    "title": "Northern Panhandle & Top-of-Texas Frontier (300+ Clinics Milestone)",
+    "status": "Commit-Ready Staged JSON",
+    "new_clinics_count": 11,
+    "new_counties": [
+      "Ochiltree County",
+      "Wheeler County",
+      "Gray County",
+      "Hemphill County",
+      "Hansford County",
+      "Hutchinson County",
+      "Moore County",
+      "Carson County",
+      "Armstrong County"
+    ],
+    "new_deserts": [
+      {
+        "county": "Armstrong County",
+        "desert_number": 28,
+        "verification_url": "https://rhtcompass.com/tx/counties/armstrong"
+      }
+    ]
+  },
+  "clinics": [
+    {
+      "name": "Perryton Health Center (Ochiltree General Hospital RHC)",
+      "county": "Ochiltree County",
+      "region": "Panhandle & Plains",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "3101 Garrett Dr., Perryton, TX 79070",
+      "phone": "(806) 435-7224",
+      "hours": "Mon–Thu 7:30 AM–5:00 PM; Fri 8:00 AM–9:00 PM; Sat–Sun 9:00 AM–8:00 PM (Walk-In)",
+      "eligibility": "Hospital-district Rural Health Clinic; Medicaid, Medicare & self-pay options; weekend walk-ins",
+      "services": ["Family Medicine", "Obstetrics", "Pediatrics", "Diabetes Education", "Walk-In Urgent Care"],
+      "lat": 36.4,
+      "lng": -100.8026,
+      "url": "https://www.ochiltreehospital.com/perryton-health-center"
+    },
+    {
+      "name": "Shamrock Family Care Clinic (RHC)",
+      "county": "Wheeler County",
+      "region": "Panhandle & Plains",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "1010 S. Main St., Shamrock, TX 79079",
+      "phone": "(806) 256-5148",
+      "hours": "Mon–Thu 8:00 AM–5:00 PM; Fri 8:00 AM–12:00 PM",
+      "eligibility": "Medicare-certified Rural Health Clinic affiliated with Shamrock General Hospital; Medicaid/Medicare/self-pay",
+      "services": ["Primary Care", "Family Medicine", "Preventive Care", "Chronic Disease Management"],
+      "lat": 35.2142,
+      "lng": -100.2487,
+      "url": "https://www.uborahealth.com/clinics/shamrock-family-care-clinic-458617"
+    },
+    {
+      "name": "Harvester Family Medical Clinic (Hemphill County Hospital District)",
+      "county": "Gray County",
+      "region": "Panhandle & Plains",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "2931 Perryton Pkwy., Ste. B, Pampa, TX 79065",
+      "phone": "(806) 639-5916",
+      "hours": "Mon–Fri 8:00 AM–12:20 PM, 1:20 PM–5:00 PM",
+      "eligibility": "Hospital-district primary care & behavioral health clinic accepting Medicaid, Medicare & self-pay",
+      "services": ["Primary Care", "Pediatrics", "Geriatrics", "Immunizations", "Behavioral Health"],
+      "lat": 35.5362,
+      "lng": -100.9599,
+      "url": "https://hchdst.org/harvester-family-clinic/"
+    },
+    {
+      "name": "Canadian Family Physicians (Hemphill County Hospital District)",
+      "county": "Hemphill County",
+      "region": "Panhandle & Plains",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "1010 S. 4th St., Canadian, TX 79014",
+      "phone": "(806) 323-8882",
+      "hours": "Mon–Fri 7:40 AM–5:00 PM",
+      "eligibility": "Hospital-district rural primary care clinic; Medicaid, Medicare & uninsured self-pay accepted",
+      "services": ["Primary Care", "Family Medicine", "Preventive Care", "Chronic Care"],
+      "lat": 35.9128,
+      "lng": -100.3821,
+      "url": "https://hchdst.org/harvester-family-clinic/"
+    },
+    {
+      "name": "Family Medical Clinic of Hansford County (RHC)",
+      "county": "Hansford County",
+      "region": "Panhandle & Plains",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "705 W. 7th Ave., Spearman, TX 79081",
+      "phone": "(806) 659-2846",
+      "hours": "Mon–Fri 8:00 AM–5:00 PM",
+      "eligibility": "Medicare-certified Rural Health Clinic (Hansford County Hospital District); Medicaid/Medicare/self-pay",
+      "services": ["Primary Care", "Family Medicine", "Preventive Care", "Chronic Disease Management"],
+      "lat": 36.1973,
+      "lng": -101.1927,
+      "url": "https://www.uborahealth.com/clinics/family-medical-clinic-of-hansford-458707"
+    },
+    {
+      "name": "Borger Health Clinic (RHC)",
+      "county": "Hutchinson County",
+      "region": "Panhandle & Plains",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "503 W. 1st St., Ste. A, Borger, TX 79007",
+      "phone": "(806) 591-2270",
+      "hours": "Mon–Thu 8:00 AM–12:00 PM, 1:00 PM–5:00 PM",
+      "eligibility": "Medicare-certified Rural Health Clinic serving Hutchinson County; Medicaid, Medicare & self-pay",
+      "services": ["Primary Care", "Family Medicine", "Chronic Care"],
+      "lat": 35.6678,
+      "lng": -101.3974,
+      "url": "https://www.uborahealth.com/clinics/borger-health-clinic-678579"
+    },
+    {
+      "name": "Northwest Physicians Group — Primary Care Borger",
+      "county": "Hutchinson County",
+      "region": "Panhandle & Plains",
+      "type": "Community Clinic",
+      "address": "104 N. Bryan St., Borger, TX 79007",
+      "phone": "(806) 274-3627",
+      "hours": "Mon–Thu 8:00 AM–5:00 PM; Fri 8:00 AM–12:00 PM",
+      "eligibility": "Primary care & walk-in clinic serving Borger & Hutchinson County",
+      "services": ["Primary Care", "Walk-In Care", "Preventive Care"],
+      "lat": 35.6678,
+      "lng": -101.3974,
+      "url": "https://nwtpg.com/locations/primary-care-borger/"
+    },
+    {
+      "name": "Dumas Family Practice",
+      "county": "Moore County",
+      "region": "Panhandle & Plains",
+      "type": "Community Clinic",
+      "address": "120 Beard Ave., Dumas, TX 79029",
+      "phone": "(806) 935-9005",
+      "hours": "Mon–Fri 8:00 AM–5:00 PM",
+      "eligibility": "Rural family medicine clinic serving Moore County residents; Medicare, Medicaid & self-pay",
+      "services": ["Primary Care", "Family Medicine", "Chronic Disease Management"],
+      "lat": 35.8656,
+      "lng": -101.9732,
+      "url": "https://doctors.wellmedhealthcare.com/locations/details/16748"
+    },
+    {
+      "name": "Family Care Clinic of Panhandle (RHC)",
+      "county": "Carson County",
+      "region": "Panhandle & Plains",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "102 US-60 E., Panhandle, TX 79068",
+      "phone": "(806) 532-2273",
+      "hours": "Mon–Fri 8:00 AM–5:00 PM",
+      "eligibility": "Medicare-certified Rural Health Clinic serving Carson County; Medicaid, Medicare & self-pay",
+      "services": ["Primary Care", "Family Medicine", "Preventive Care"],
+      "lat": 35.3462,
+      "lng": -101.3807,
+      "url": "https://www.uborahealth.com/clinics/family-care-clinic-of-panhandle-673962"
+    },
+    {
+      "name": "Family Care Clinic of Claude (RHC)",
+      "county": "Armstrong County",
+      "region": "Panhandle & Plains",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "201 Parks St., Claude, TX 79019",
+      "phone": "(806) 226-5611",
+      "hours": "Mon–Thu 8:00 AM–5:00 PM",
+      "eligibility": "Rural Health Clinic serving Armstrong County (Zero-Hospital Desert #28); Medicaid, Medicare & self-pay",
+      "services": ["Primary Care", "Preventive Care", "Family Medicine"],
+      "lat": 35.1095,
+      "lng": -101.3638,
+      "url": "https://www.familycarepanhandle.com/copy-of-bushland-1"
+    },
+    {
+      "name": "Clarendon Family Medicine",
+      "county": "Donley County",
+      "region": "Panhandle & Plains",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "1 Medical Dr., Clarendon, TX 79226",
+      "phone": "(806) 874-3531",
+      "hours": "Mon–Thu 8:00 AM–5:00 PM; Fri 8:00 AM–12:00 PM",
+      "eligibility": "Full-spectrum rural family clinic for children, adults & seniors in Donley County",
+      "services": ["Primary Care", "Pediatrics", "Geriatrics", "Preventive Care"],
+      "lat": 34.9378,
+      "lng": -100.8882,
+      "url": "https://www.clarendon.clinic/"
+    }
+  ]
+}

@@ -1,0 +1,44 @@
+{
+  "dataset_id": "texas_puct_critical_care_ceap_utility_sprint141",
+  "sprint": 141,
+  "release_candidate": "v15.0-rc9",
+  "generated_date": "2026-12-27",
+  "title": "Texas Rural Medical-Baseline Electric Protection (PUCT 16 TAC §25.497) & TDHCA CEAP Utility Assistance Layer",
+  "programs": [
+    {
+      "program_id": "puct_critical_care_25497",
+      "name": "PUCT Critical Care & Chronic Condition Residential Customer Designation",
+      "authority": "Public Utility Commission of Texas (16 TAC §25.497)",
+      "tiers": [
+        {
+          "tier": "Critical Care Residential Customer",
+          "criteria": "Permanent resident diagnosed by a physician as dependent upon an electric-powered medical device to sustain life.",
+          "duration": "2 years (requires renewal every 24 months)"
+        },
+        {
+          "tier": "Chronic Condition Residential Customer",
+          "criteria": "Permanent resident diagnosed by a physician with a serious medical condition requiring an electric-powered medical device or electric heating/cooling to prevent impairment of a major life function.",
+          "duration": "1 year for life-long condition (or 90 days otherwise)"
+        }
+      ],
+      "protections_and_limits": "Provides advance planned-outage notifications and disconnection buffers/outreach; does NOT guarantee uninterrupted power during grid emergencies or waive electric bills (pair with TDEM STEAR).",
+      "application": "Physician completes PUCT-approved Application for Chronic Condition or Critical Care Residential Customer Status (English/Spanish) and submits to the electric utility (TDU).",
+      "source_urls": [
+        "https://www.puc.texas.gov/consumer-help/electricity/medical-condition/",
+        "https://www.law.cornell.edu/regulations/texas/16-Tex-Admin-Code-SS-25-497",
+        "https://www.puc.texas.gov/agency/rulesnlaws/subrules/electric/25.497/"
+      ]
+    },
+    {
+      "program_id": "tdhca_ceap",
+      "name": "Texas Comprehensive Energy Assistance Program (CEAP — LIHEAP)",
+      "agency": "Texas Department of Housing and Community Affairs (TDHCA) via local providers in all 254 counties",
+      "eligibility": "Households at or below 150% FPL (2026: $23,940 for 1 person, $49,500 for 4); categorical eligibility for SNAP, TANF, SSI, or means-tested veterans benefits.",
+      "benefit_caps_fy2027": "Up to $1,800 (<=50% FPL), $1,500 (51%–75% FPL), or $1,200 (76%–150% FPL) per component (Utility & Crisis Assistance), plus up to $9,000 for heating/cooling unit repair or replacement.",
+      "hotlines": "877-399-8939 or 2-1-1 / 877-541-7905",
+      "source_urls": [
+        "https://grantsights.com/blog/texas-energy-assistance-ceap"
+      ]
+    }
+  ]
+}

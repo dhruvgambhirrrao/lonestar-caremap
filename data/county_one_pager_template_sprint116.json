@@ -1,0 +1,43 @@
+{
+  "dataset_id": "county_one_pager_template_sprint116",
+  "sprint": 116,
+  "release_candidate": "v13.0-rc4",
+  "generated_date": "2026-12-27",
+  "title": "LoneStar CareMap Printable County One-Pager Fact Sheet Schema (Top 10 Zero-Hospital Care Deserts)",
+  "print_specification": {
+    "paper_size": "US Letter (8.5 x 11 in), single-page front/back optional (EN front / ES back)",
+    "color_mode": "High-contrast grayscale-safe for rural library, church, and CHW laser printers",
+    "minimum_font_size_pt": 11,
+    "wcag_contrast_ratio_min": "7:1 (AAA print legibility)"
+  },
+  "auto_populated_sections": [
+    {
+      "section_id": "header_banner",
+      "fields": ["county_name", "fips_code", "region_name", "zero_hospital_desert_flag", "last_verified_date"]
+    },
+    {
+      "section_id": "nearest_safety_net_clinics",
+      "fields": ["top_3_verified_fqhc_or_rhc_clinics", "address", "phone", "sliding_fee_eligibility", "hours"]
+    },
+    {
+      "section_id": "emergency_and_crisis_strip",
+      "fixed_verified_numbers": {
+        "medical_emergency": "9-1-1",
+        "mental_health_crisis": "9-8-8 (24/7 EN/ES)",
+        "texas_211_benefits_and_stear": "2-1-1 or 877-541-7905",
+        "texas_health_steps_pediatric_and_rides": "877-847-8377 (877-THSTEPS)",
+        "aaa_senior_services": "800-252-9240",
+        "twc_older_blind_oib": "844-633-3642 (844-NEED-OIB)",
+        "esrd_network_14_disaster_dialysis": "877-886-4435"
+      }
+    },
+    {
+      "section_id": "specialty_and_rx_savings_box",
+      "fields": ["regional_osar_phone", "bccs_cancer_screening_200_fpl_note", "chip_perinatal_note", "sb827_insulin_and_costplus_note"]
+    },
+    {
+      "section_id": "offline_pwa_qr",
+      "fields": ["county_deep_link_qr_svg", "zero_pii_privacy_badge"]
+    }
+  ]
+}

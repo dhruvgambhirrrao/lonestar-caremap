@@ -1,0 +1,74 @@
+{
+  "metadata": {
+    "dataset_id": "texas_hhsc_cshcn_services_program_sprint151",
+    "title": "Texas HHSC Children with Special Health Care Needs (CSHCN) Services Program Layer",
+    "sprint": 151,
+    "release_candidate": "v16.0-rc9",
+    "geographic_scope": "Statewide Texas (254/254 counties)",
+    "last_verified": "2026-12-27",
+    "pii_contained": false,
+    "sources": [
+      {
+        "name": "Texas HHSC — CSHCN Services Program (Client Portal)",
+        "url": "https://www.hhs.texas.gov/services/disability/children-special-health-care-needs-services-program"
+      },
+      {
+        "name": "Texas HHSC — CSHCN Services Program (Providers)",
+        "url": "https://www.hhs.texas.gov/providers/health-services-providers/children-special-health-care-needs-services-program-providers"
+      },
+      {
+        "name": "Texas DSHS — Public Health Region 9/10 CSHCN Program",
+        "url": "https://www.dshs.texas.gov/regional-local-health-operations/texas-public-health-region-9-10/programs/cshcn"
+      }
+    ]
+  },
+  "program": {
+    "name": "Children with Special Health Care Needs (CSHCN) Services Program",
+    "administering_agency": "Texas Health and Human Services Commission (HHSC)",
+    "eligibility_criteria": {
+      "residency": "Texas resident",
+      "age": "Age 20 or younger, OR any age with a diagnosis of cystic fibrosis",
+      "income_limit": "Household income at or below 200% of the Federal Poverty Level (FPL)",
+      "medical_requirement": "Medical condition expected to last at least 1 year, limiting 1 or more major life activities, requiring a higher level of health care, and having physical symptoms (mental, behavioral, or developmental-only conditions do not qualify)."
+    },
+    "covered_medically_necessary_services": [
+      "Medical care",
+      "Mental health services",
+      "Dental care",
+      "Vision care",
+      "Special medical equipment and supplies",
+      "Family services",
+      "Community services",
+      "Case management"
+    ],
+    "application_requirements": {
+      "required_forms": [
+        {
+          "form_number": "Form 3031",
+          "form_name": "CSHCN Services Program Application"
+        },
+        {
+          "form_number": "Form 3034",
+          "form_name": "Physician or Dentist Assessment Form"
+        }
+      ],
+      "supporting_documentation": [
+        "Proof of birth",
+        "Proof of Texas residency",
+        "Proof of household income",
+        "Proof of insurance (if applicable)"
+      ]
+    },
+    "contacts": {
+      "tmhp_cshcn_client_line": {
+        "phone": "877-888-2350",
+        "hours": "Monday–Friday, 8:00 AM–5:00 PM CT"
+      },
+      "program_helpline": {
+        "phone": "800-222-3986",
+        "hours": "Monday–Friday, 8:00 AM–5:00 PM CT"
+      },
+      "fax": "512-206-3988"
+    }
+  }
+}

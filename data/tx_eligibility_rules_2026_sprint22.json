@@ -1,0 +1,101 @@
+{
+  "sprint": "Sprint 22 \u2014 Interactive Patient Eligibility & Coverage Triage Wizard (v2.2)",
+  "verified_date": "2026-12-25",
+  "fpl_year": 2026,
+  "fpl_source": "https://aspe.hhs.gov/topics/poverty-economic-mobility/poverty-guidelines",
+  "federal_register_url": "https://www.federalregister.gov/documents/2026/01/15/2026-00755/annual-update-of-the-hhs-poverty-guidelines",
+  "fpl_annual_48_states": {
+    "1": 15960,
+    "2": 21640,
+    "3": 27320,
+    "4": 33000,
+    "5": 38680,
+    "6": 44360,
+    "7": 50040,
+    "8": 55720,
+    "additional_person": 5680
+  },
+  "programs": [
+    {
+      "id": "fqhc-sliding-fee",
+      "name": "HRSA Section 330 FQHC Sliding-Fee Scale & 340B Pharmacy",
+      "threshold_fpl_pct": 200,
+      "nominal_fpl_pct": 100,
+      "summary": "Nominal or $0 fee at or below 100% FPL; income-based sliding-fee discounts from 101% to 200% FPL; no patient turned away for inability to pay.",
+      "url": "https://www.hrsa.gov/opa"
+    },
+    {
+      "id": "tx-cihcp",
+      "name": "Texas County Indigent Health Care Program (CIHCP)",
+      "threshold_fpl_pct": 21,
+      "resource_limit_usd": 2000,
+      "summary": "Statutory county safety-net program for Medicaid-ineligible Texas residents at or below 21% FPL with countable resources under $2,000.",
+      "url": "https://www.hhs.texas.gov/services/health/county-indigent-health-care-program"
+    },
+    {
+      "id": "htw-2026",
+      "name": "Healthy Texas Women (HTW)",
+      "threshold_fpl_pct": 204.2,
+      "effective_date": "2026-03-01",
+      "monthly_limits": {
+        "1": 2716,
+        "2": 3682,
+        "3": 4649,
+        "4": 5616,
+        "5": 6582,
+        "6": 7549,
+        "7": 8515,
+        "additional": 967
+      },
+      "summary": "No-cost preventive care, cancer screenings, and diabetes/cholesterol/hypertension screening & treatment for uninsured Texas women ages 18\u201344 (15\u201317 w/ parent).",
+      "url": "https://www.healthytexaswomen.org/healthcare-programs/healthy-texas-women/htw-who-can-apply"
+    },
+    {
+      "id": "tx-fpp-2026",
+      "name": "Texas Family Planning Program (FPP)",
+      "threshold_fpl_pct": 250,
+      "effective_date": "2026-03-01",
+      "monthly_limits": {
+        "1": 3325,
+        "2": 4508,
+        "3": 5692,
+        "4": 6875,
+        "5": 8058,
+        "6": 9242,
+        "7": 10425,
+        "8": 11608
+      },
+      "summary": "Low-cost or free preventive exams, screenings, and reproductive health care for Texas residents age 64 or younger at or below 250% FPL.",
+      "url": "https://www.healthytexaswomen.org/healthcare-programs/family-planning-program/fpp-who-can-apply"
+    },
+    {
+      "id": "medicaid-pregnant-tx",
+      "name": "Medicaid for Pregnant Women (STAR \u2014 12-Month Postpartum)",
+      "threshold_fpl_pct": 198,
+      "summary": "Free full prenatal, labor/delivery, mental health, prescription, and 12 months continuous postpartum coverage for eligible pregnant Texans.",
+      "url": "https://www.hhs.texas.gov/services/health/medicaid-chip/medicaid-chip-programs-services/medicaid-pregnant-women-chip-perinatal"
+    },
+    {
+      "id": "chip-perinatal-tx",
+      "name": "CHIP Perinatal (Texas HHSC)",
+      "threshold_fpl_pct": 202,
+      "summary": "Free prenatal visits, vitamins, labor/delivery, and newborn checkups for uninsured pregnant Texans ineligible for Medicaid.",
+      "url": "https://www.hhs.texas.gov/services/health/medicaid-chip/medicaid-chip-programs-services/programs-women"
+    },
+    {
+      "id": "lilly-insulin-35",
+      "name": "Lilly Insulin Value Program ($35/month cap)",
+      "threshold_fpl_pct": null,
+      "summary": "Caps out-of-pocket cost for all Lilly insulins at $35/month for eligible uninsured or commercially insured patients.",
+      "url": "https://insulins.lilly.com/lilly-insulin-value-program"
+    },
+    {
+      "id": "novocare-pap",
+      "name": "NovoCare Diabetes Patient Assistance Program (PAP)",
+      "threshold_fpl_pct": 400,
+      "ozempic_uninsured_fpl_pct": 200,
+      "summary": "Free 12-month supply of eligible Novo Nordisk diabetes medications for uninsured U.S. residents at or below 400% FPL (200% FPL for uninsured Ozempic pen).",
+      "url": "https://www.novocare.com/diabetes/help-with-costs/pap.html"
+    }
+  ]
+}

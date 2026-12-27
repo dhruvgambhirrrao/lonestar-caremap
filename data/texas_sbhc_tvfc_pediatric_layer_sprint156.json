@@ -1,0 +1,88 @@
+{
+  "metadata": {
+    "dataset_id": "texas_sbhc_tvfc_pediatric_layer_sprint156",
+    "title": "Texas Rural School-Based Health Centers (SBHCs) & Pediatric Immunization Safety-Net Layer (TVFC & ImmTrac2)",
+    "sprint": 156,
+    "release_candidate": "v17.0-rc4",
+    "geographic_scope": "Statewide Texas (254/254 counties)",
+    "last_verified": "2026-12-27",
+    "pii_contained": false,
+    "sources": [
+      {
+        "name": "Texas DSHS — Immunization Programs (TVFC, Adult Safety Net & ImmTrac2)",
+        "url": "https://www.dshs.texas.gov/immunizations/what-we-do/programs"
+      },
+      {
+        "name": "Texas DSHS — Texas Vaccines for Children (TVFC) Eligibility Guide (PDF)",
+        "url": "https://www.dshs.texas.gov/sites/default/files/LIDS-Immunizations/pdf/pdf_stock/11-16915.pdf"
+      },
+      {
+        "name": "Texas DSHS — Texas School Health Program",
+        "url": "https://www.dshs.texas.gov/texas-school-health"
+      },
+      {
+        "name": "Texas DSHS — Biennial Report on School-Based Health Centers",
+        "url": "https://www.dshs.texas.gov/sites/default/files/legislative/2018-Reports/SBHC-Report.pdf"
+      }
+    ]
+  },
+  "immunization_safety_net": {
+    "tvfc_program": {
+      "name": "Texas Vaccines for Children (TVFC)",
+      "administering_agency": "Texas Department of State Health Services (DSHS)",
+      "age_group": "Children ages 0–18 (younger than 19 years old)",
+      "screening_rule": "Patients must be screened for TVFC eligibility at each visit.",
+      "eligible_categories": [
+        "Medicaid-enrolled or Medicaid-eligible (including Medicaid as secondary insurance)",
+        "Enrolled in Children's Health Insurance Program (CHIP) — covered via Texas state funds by special arrangement",
+        "American Indian or Alaska Native (as defined by 25 U.S.C. 1603)",
+        "Uninsured (no health insurance coverage)",
+        "Underinsured (commercial insurance excludes vaccines, covers only selected vaccines, or has a fixed dollar cap once reached — eligible at FQHCs, RHCs, or Deputized TVFC Providers)"
+      ],
+      "contact_phone": "800-252-9152",
+      "contact_email": "vaccallcenter@dshs.texas.gov",
+      "source_urls": [
+        "https://www.dshs.texas.gov/immunizations/what-we-do/programs",
+        "https://www.dshs.texas.gov/sites/default/files/LIDS-Immunizations/pdf/pdf_stock/11-16915.pdf"
+      ]
+    },
+    "adult_safety_net": {
+      "name": "Texas Adult Safety Net (ASN)",
+      "eligibility": "Uninsured adults (19+); not eligible if enrolled in Medicare, Medicaid, or other health insurance.",
+      "fee_waiver_protection": "If a patient cannot pay the administration fee, notify the provider and the patient will not be denied vaccination.",
+      "contact_phone": "800-252-9152",
+      "source_url": "https://www.dshs.texas.gov/immunizations/what-we-do/programs"
+    },
+    "immtrac2_registry": {
+      "name": "ImmTrac2 (Texas Immunization Registry)",
+      "cost": "Free and confidential for all Texans",
+      "consent_rules": "One-time parental consent covers children 17 and younger until age 18; adults 18 and older complete Adult Consent Form (F11-13366).",
+      "immunization_branch_phone": "800-348-9158",
+      "source_url": "https://www.dshs.texas.gov/immunizations/what-we-do/programs"
+    }
+  },
+  "school_based_health_centers": {
+    "statutory_authority": "Texas Education Code, Section 38.063",
+    "administering_agency": "Texas Department of State Health Services (DSHS)",
+    "core_services": [
+      "Primary and preventive health care",
+      "Immunizations",
+      "Texas Health Steps exams and sports physicals",
+      "Dental, mental health, and weight screenings",
+      "Chronic condition management (asthma, diabetes, mental health, oral health)",
+      "Continuity-of-care linkage to a primary care provider and Medicaid/CHIP enrollment assistance"
+    ],
+    "school_emergency_medication_programs": {
+      "reporting_categories": [
+        "Unassigned administered epinephrine",
+        "Unassigned administered medications for respiratory distress (asthma)",
+        "Administered opioid antagonist medication"
+      ],
+      "free_epinephrine_program": "Eligible Texas schools may apply for two free boxes of neffy (four free devices) with free replenishment upon use or expiration via School Health Corp (connect@schoolhealth.com)."
+    },
+    "source_urls": [
+      "https://www.dshs.texas.gov/texas-school-health",
+      "https://www.dshs.texas.gov/sites/default/files/legislative/2018-Reports/SBHC-Report.pdf"
+    ]
+  }
+}

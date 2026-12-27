@@ -1,0 +1,330 @@
+[
+  {
+    "id": "gchc-jasper",
+    "name": "Gulf Coast Health Center \u2014 Jasper Clinic",
+    "region": "East Texas",
+    "county": "Jasper County",
+    "city": "Jasper",
+    "type": "FQHC",
+    "address": "561 State St., Jasper, TX 75951",
+    "phone": "(409) 983-1161",
+    "altPhone": "Virtual visits & Express RX Refill",
+    "hours": "Mon\u2013Fri 8:00 AM\u20135:00 PM",
+    "saturday": false,
+    "payment": "Federally Qualified Health Center offering sliding-fee scale options, primary care, dental, vision, behavioral health, and pharmacy.",
+    "services": [
+      "Primary Care",
+      "Dental & Vision",
+      "Behavioral Health",
+      "Pharmacy & Telehealth"
+    ],
+    "url": "https://gulfcoasthc.org/pages/gulf-coast-health-center-jasper-clinic"
+  },
+  {
+    "id": "gchc-silsbee",
+    "name": "Gulf Coast Health Center \u2014 Silsbee Clinic",
+    "region": "East Texas",
+    "county": "Hardin County",
+    "city": "Silsbee",
+    "type": "FQHC",
+    "address": "755 N 4th St., Silsbee, TX 77656",
+    "phone": "(409) 983-1161",
+    "altPhone": "Fax: (409) 385-0472",
+    "hours": "Mon\u2013Fri 8:00 AM\u20135:00 PM",
+    "saturday": false,
+    "payment": "FQHC providing comprehensive family care, dental, behavioral health, pharmacy, and telehealth across Hardin County.",
+    "services": [
+      "Family Care",
+      "Dental & Vision",
+      "Telehealth",
+      "Pharmacy Access"
+    ],
+    "url": "https://gulfcoasthc.org/pages/gulf-coast-health-center-silsbee-clinic"
+  },
+  {
+    "id": "hcset-livingston",
+    "name": "Health Center of Southeast Texas \u2014 Livingston",
+    "region": "East Texas",
+    "county": "Polk County",
+    "city": "Livingston",
+    "type": "FQHC",
+    "address": "204 West Park Drive, Livingston, TX 77351",
+    "phone": "(936) 327-4660",
+    "altPhone": "Pediatrics: (936) 327-8661",
+    "hours": "Family Practice Mon\u2013Fri 8:00 AM\u20136:00 PM; Pediatrics Mon\u2013Thu 8:00 AM\u20136:00 PM",
+    "saturday": false,
+    "payment": "Community health center serving Polk County with after-hours appointments and uninsured/sliding-fee support.",
+    "services": [
+      "Family Practice",
+      "Pediatrics",
+      "After-Hours Slots",
+      "Sliding Fee Scale"
+    ],
+    "url": "https://hcset.com/locations/"
+  },
+  {
+    "id": "hcset-shepherd",
+    "name": "Health Center of Southeast Texas \u2014 Shepherd",
+    "region": "East Texas",
+    "county": "San Jacinto County",
+    "city": "Shepherd",
+    "type": "FQHC",
+    "address": "11 Woodland Park Dr., Shepherd, TX 77371",
+    "phone": "(936) 628-1100",
+    "altPhone": "Serves San Jacinto Hospital Desert",
+    "hours": "Mon 7:00 AM\u20135:00 PM; Tue\u2013Thu 7:00 AM\u20136:00 PM; Fri 8:00 AM\u20136:00 PM",
+    "saturday": false,
+    "payment": "FQHC serving zero-hospital San Jacinto County with early morning and after-hours appointments.",
+    "services": [
+      "Primary Care",
+      "Hospital-Desert Lifeline",
+      "Early Morning Hours",
+      "Sliding Fee Scale"
+    ],
+    "url": "https://hcset.com/locations/"
+  },
+  {
+    "id": "hcset-cleveland",
+    "name": "Health Center of Southeast Texas \u2014 Cleveland",
+    "region": "East Texas",
+    "county": "Liberty County",
+    "city": "Cleveland",
+    "type": "FQHC",
+    "address": "307 N William Barnett Ave., Cleveland, TX 77327",
+    "phone": "(281) 592-2224",
+    "altPhone": "Open 1 Saturday/month",
+    "hours": "Mon\u2013Fri 8:00 AM\u20138:00 PM (Open one Saturday per month)",
+    "saturday": true,
+    "payment": "Extended-hours Southeast Texas FQHC hub offering evening primary care and sliding-fee options.",
+    "services": [
+      "Extended Evening Hours",
+      "Primary Care",
+      "Monthly Saturday Clinic",
+      "Sliding Fee Scale"
+    ],
+    "url": "https://hcset.com/locations/"
+  },
+  {
+    "id": "hcset-liberty",
+    "name": "Health Center of Southeast Texas \u2014 Liberty",
+    "region": "East Texas",
+    "county": "Liberty County",
+    "city": "Liberty",
+    "type": "FQHC",
+    "address": "1400 N Travis St., Liberty, TX 77575",
+    "phone": "(936) 334-1185",
+    "altPhone": "After-hours appointments available",
+    "hours": "Tue\u2013Fri 8:00 AM\u20136:00 PM (Closed Monday)",
+    "saturday": false,
+    "payment": "Community health center serving Liberty County with sliding-fee scale options.",
+    "services": [
+      "Primary Care",
+      "After-Hours Slots",
+      "Sliding Fee Scale",
+      "Chronic Care"
+    ],
+    "url": "https://hcset.com/locations/"
+  },
+  {
+    "id": "hcset-roman-forest",
+    "name": "Health Center of Southeast Texas \u2014 Roman Forest",
+    "region": "East Texas",
+    "county": "Montgomery County",
+    "city": "Roman Forest",
+    "type": "FQHC",
+    "address": "2503 Roman Forest Blvd., Roman Forest, TX 77357",
+    "phone": "(281) 602-7126",
+    "altPhone": "East TX / North Houston corridor",
+    "hours": "Mon\u2013Thu 8:00 AM\u20136:00 PM (Closed Friday)",
+    "saturday": false,
+    "payment": "HCSET community health center site serving East Montgomery and San Jacinto corridor residents.",
+    "services": [
+      "Primary Care",
+      "Preventive Medicine",
+      "Sliding Fee Scale"
+    ],
+    "url": "https://hcset.com/locations/"
+  },
+  {
+    "id": "etchs-lufkin",
+    "name": "ETCHS \u2014 Lufkin Sayers Street Community Clinic",
+    "region": "East Texas",
+    "county": "Angelina County",
+    "city": "Lufkin",
+    "type": "FQHC",
+    "address": "1717 Sayers St., Lufkin, TX 75904",
+    "phone": "(936) 899-5368",
+    "altPhone": "After-hours triage: (936) 560-5668",
+    "hours": "Mon & Fri 8:00 AM\u20135:00 PM; Tue\u2013Thu 8:00 AM\u20136:00 PM",
+    "saturday": false,
+    "payment": "FQHC sliding-fee clinic in Angelina County (14.5% adult diabetes rate) with on-site dental and chronic disease management.",
+    "services": [
+      "Diabetes & Heart Disease",
+      "On-Site Dental",
+      "Lab Services",
+      "Sliding Fee Scale"
+    ],
+    "url": "https://www.etchc.com/locations/lakeview-community-clinic-sayers/"
+  },
+  {
+    "id": "angelina-ihc",
+    "name": "Angelina County Indigent Health Care Program",
+    "region": "East Texas",
+    "county": "Angelina County",
+    "city": "Lufkin",
+    "type": "Charity",
+    "address": "211 East Shepherd Ave., Lufkin, TX 75901",
+    "phone": "(936) 634-5431",
+    "altPhone": "Angelina County Courthouse Annex",
+    "hours": "Mon\u2013Fri 8:00 AM\u20135:00 PM",
+    "saturday": false,
+    "payment": "Statutory Texas Indigent Health Care program covering eligible low-income Angelina County residents.",
+    "services": [
+      "County Indigent Coverage",
+      "Eligibility Case Management",
+      "Uninsured Assistance"
+    ],
+    "url": "https://www.angelinacounty.net/ihc/"
+  },
+  {
+    "id": "toledo-bend-hemphill",
+    "name": "Toledo Bend Family Medicine (Sabine County Hospital)",
+    "region": "East Texas",
+    "county": "Sabine County",
+    "city": "Hemphill",
+    "type": "Rural Health Clinic",
+    "address": "2421 Worth St., Hemphill, TX 75948",
+    "phone": "(409) 787-1416",
+    "altPhone": "24/7 Hospital ER: (409) 787-3300",
+    "hours": "Mon\u2013Fri 8:00 AM\u201312:00 PM & 1:00 PM\u20135:00 PM",
+    "saturday": false,
+    "payment": "Federally designated Rural Health Clinic serving all patients regardless of ability to pay; CHIP & Texas Health Steps.",
+    "services": [
+      "Rural Health Clinic",
+      "All Patients Regardless of Pay",
+      "Preventive Wellness",
+      "24/7 ER Adjacent"
+    ],
+    "url": "https://sabinecountyhospital.com/clinics/tbfm/"
+  },
+  {
+    "id": "fhc-woodville",
+    "name": "Family Healthcare \u2014 Woodville",
+    "region": "East Texas",
+    "county": "Tyler County",
+    "city": "Woodville",
+    "type": "Rural Health Clinic",
+    "address": "920 N Magnolia St., Woodville, TX 75979",
+    "phone": "(409) 283-5556",
+    "altPhone": "Fax: (409) 283-5557",
+    "hours": "Mon\u2013Thu 8:00 AM\u20135:00 PM; Fri 8:00 AM\u20132:00 PM",
+    "saturday": false,
+    "payment": "Local Tyler County primary care clinic serving Woodville and surrounding rural East Texas communities.",
+    "services": [
+      "Primary Care",
+      "Chronic Disease Follow-Up",
+      "Rural Access"
+    ],
+    "url": "https://fhcclinics.com/contact/"
+  },
+  {
+    "id": "fhc-newton",
+    "name": "Family Healthcare \u2014 Newton",
+    "region": "East Texas",
+    "county": "Newton County",
+    "city": "Newton",
+    "type": "Rural Health Clinic",
+    "address": "1304 W Court St., Newton, TX 75966",
+    "phone": "(409) 379-2177",
+    "altPhone": "Serves Newton County Hospital Desert",
+    "hours": "Mon\u2013Thu 8:00 AM\u20135:00 PM; Fri 8:00 AM\u20132:00 PM",
+    "saturday": false,
+    "payment": "Local primary care clinic in zero-hospital Newton County (17.2 mi from nearest hospital).",
+    "services": [
+      "Primary Care",
+      "Internal Medicine",
+      "Hospital-Desert Access"
+    ],
+    "url": "https://fhcclinics.com/contact/"
+  },
+  {
+    "id": "fhc-jasper",
+    "name": "Family Healthcare \u2014 Jasper",
+    "region": "East Texas",
+    "county": "Jasper County",
+    "city": "Jasper",
+    "type": "Rural Health Clinic",
+    "address": "1273 S Peachtree St., Jasper, TX 75951",
+    "phone": "(409) 384-9200",
+    "altPhone": "Saturday clinic open in Jasper",
+    "hours": "Mon\u2013Thu 8:00 AM\u20135:00 PM; Fri 8:00 AM\u20132:00 PM; Sat 9:00 AM\u20132:00 PM",
+    "saturday": true,
+    "payment": "Rural primary care clinic with Saturday hours serving Jasper and neighboring Newton/Tyler counties.",
+    "services": [
+      "Primary Care",
+      "Saturday Clinic",
+      "Chronic Care"
+    ],
+    "url": "https://fhcclinics.com/contact/"
+  },
+  {
+    "id": "fhc-kirbyville",
+    "name": "Family Healthcare \u2014 Kirbyville",
+    "region": "East Texas",
+    "county": "Jasper County",
+    "city": "Kirbyville",
+    "type": "Rural Health Clinic",
+    "address": "1905 N Margaret Ave., Kirbyville, TX 75956",
+    "phone": "(409) 420-0816",
+    "altPhone": "Fax: (409) 420-0821",
+    "hours": "Mon\u2013Thu 8:00 AM\u20135:00 PM; Fri 8:00 AM\u20132:00 PM",
+    "saturday": false,
+    "payment": "Southern Jasper County primary care access point serving rural East Texas families.",
+    "services": [
+      "Primary Care",
+      "Rural Family Medicine"
+    ],
+    "url": "https://fhcclinics.com/contact/"
+  },
+  {
+    "id": "christus-jasper",
+    "name": "CHRISTUS Southeast Texas \u2014 Jasper Memorial & Outpatient",
+    "region": "East Texas",
+    "county": "Jasper County",
+    "city": "Jasper",
+    "type": "Rural Health Clinic",
+    "address": "1275 Marvin Hancock Dr., Jasper, TX 75951",
+    "phone": "(409) 384-5461",
+    "altPhone": "24/7 ER: (409) 384-1951",
+    "hours": "ER Open 24/7; Outpatient Center Mon\u2013Fri 7:00 AM\u20137:00 PM",
+    "saturday": true,
+    "payment": "Regional rural hospital, imaging, lab, outpatient center, and virtual visit access serving Jasper, Newton, and Tyler counties.",
+    "services": [
+      "24/7 Emergency Care",
+      "Outpatient & Imaging",
+      "Virtual Visits",
+      "Lab Services"
+    ],
+    "url": "https://www.christushealth.org/locations/southeast-texas-jasper"
+  },
+  {
+    "id": "family-first-silsbee",
+    "name": "Family First Health & Wellness \u2014 Silsbee",
+    "region": "East Texas",
+    "county": "Hardin County",
+    "city": "Silsbee",
+    "type": "Rural Health Clinic",
+    "address": "105 Hwy 96 South, Silsbee, TX 77656",
+    "phone": "(409) 385-3118",
+    "altPhone": "Secure patient portal available",
+    "hours": "Mon\u2013Thu 8:30 AM\u20135:00 PM (Closed Fri\u2013Sun)",
+    "saturday": false,
+    "payment": "Local Hardin County primary care and wellness clinic in Silsbee.",
+    "services": [
+      "Primary Care",
+      "Preventive Wellness",
+      "Patient Portal"
+    ],
+    "url": "https://familyfirsthealthwellness.com/contact.html"
+  }
+]

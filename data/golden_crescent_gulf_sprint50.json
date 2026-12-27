@@ -1,0 +1,200 @@
+{
+  "meta": {
+    "sprint": 50,
+    "version": "v6.3",
+    "title": "Golden Crescent & Gulf Coast Plains Rural Corridor Expansion",
+    "verified_date": "2026-12-26",
+    "new_counties": [
+      "Victoria County",
+      "Calhoun County",
+      "Jackson County",
+      "Matagorda County",
+      "Wharton County",
+      "Austin County",
+      "DeWitt County"
+    ],
+    "new_zero_hospital_deserts": []
+  },
+  "clinics": [
+    {
+      "name": "Community Health Centers of South Central Texas \u2014 Victoria Community Health Center",
+      "county": "Victoria County",
+      "region": "Coastal Bend & Gulf Coast",
+      "type": "FQHC",
+      "address": "4206 Retama Circle, Victoria, TX 77901",
+      "phone": "(361) 576-2110",
+      "hours": "Mon, Wed\u2013Fri 8:00 AM\u20135:00 PM; Tue 8:00 AM\u20138:00 PM",
+      "eligibility": "HRSA Section 330 FQHC sliding-fee scale; Medicaid, Medicare, uninsured welcome",
+      "services": [
+        "Primary Care",
+        "Extended Tuesday Evening Hours",
+        "Chronic Disease / Diabetes",
+        "Bilingual Services"
+      ],
+      "url": "https://communityhealthtx.com/clinics/victoria/"
+    },
+    {
+      "name": "Memorial Medical Clinic \u2014 Hospital Campus (Port Lavaca)",
+      "county": "Calhoun County",
+      "region": "Coastal Bend & Gulf Coast",
+      "type": "Rural Health Clinic",
+      "address": "815 N. Virginia St., Port Lavaca, TX 77979",
+      "phone": "(361) 552-0379",
+      "hours": "Mon\u2013Fri 7:00 AM\u20135:00 PM (Hospital ER 24/7: (361) 552-6713)",
+      "eligibility": "Rural Health Clinic; Medicaid, Medicare, self-pay accepted",
+      "services": [
+        "Primary Care",
+        "Chronic Disease Management",
+        "Preventive Screenings",
+        "Hospital ER Access"
+      ],
+      "url": "https://payerprice.com/hospitals/memorial-medical-center-451356"
+    },
+    {
+      "name": "Jackson County Hospital District \u2014 Edna Medical Access",
+      "county": "Jackson County",
+      "region": "Coastal Bend & Gulf Coast",
+      "type": "Rural Health Clinic",
+      "address": "1013 S. Wells St., Edna, TX 77957",
+      "phone": "(361) 782-7813",
+      "hours": "Mon\u2013Fri 8:00 AM\u20135:00 PM (24/7 Emergency Services)",
+      "eligibility": "County hospital district rural health & indigent care access",
+      "services": [
+        "Rural Primary Care",
+        "Chronic Disease Follow-Up",
+        "Emergency Care"
+      ],
+      "url": "https://www.gulfbend.org/media/ufnh1wuc/resource-guide-edits-6-30-2026.pdf"
+    },
+    {
+      "name": "Vibrance Health Family Medicine (formerly MEHOP) \u2014 Bay City",
+      "county": "Matagorda County",
+      "region": "Coastal Bend & Gulf Coast",
+      "type": "FQHC",
+      "address": "1700 Golden Ave., Bay City, TX 77414",
+      "phone": "(979) 245-2008",
+      "hours": "Mon 7:00 AM\u20135:00 PM; Tue\u2013Fri 7:00 AM\u20137:00 PM; Sat 7:00 AM\u20134:00 PM; Sun 8:00 AM\u201312:00 PM",
+      "eligibility": "FQHC sliding-fee scale based on household income; uninsured, Medicaid, Medicare welcome",
+      "services": [
+        "Primary Care",
+        "7-Day Extended & Weekend Hours",
+        "Behavioral Health",
+        "Texas VFC Vaccines",
+        "Prescription Assistance"
+      ],
+      "url": "https://www.matagordaregional.org/community-health"
+    },
+    {
+      "name": "Matagorda Regional Medical Center \u2014 Community Health Programs & MAP",
+      "county": "Matagorda County",
+      "region": "Coastal Bend & Gulf Coast",
+      "type": "Charity",
+      "address": "1413 Avenue G, Bay City, TX 77414",
+      "phone": "(979) 245-8421",
+      "hours": "Mon\u2013Fri 8:00 AM\u201312:00 PM & 1:00 PM\u20135:00 PM (MAP Office: (979) 244-8136)",
+      "eligibility": "Matagorda County Medical Assistance Program (MAP) for eligible uninsured county residents",
+      "services": [
+        "Indigent Medical Assistance",
+        "Prescription Coordination",
+        "WIC & Health Navigation"
+      ],
+      "url": "https://www.matagordaregional.org/community-health"
+    },
+    {
+      "name": "Mid Coast Medical Clinic \u2014 Palacios",
+      "county": "Matagorda County",
+      "region": "Coastal Bend & Gulf Coast",
+      "type": "Rural Health Clinic",
+      "address": "307 Green Ave., Palacios, TX 77465",
+      "phone": "(361) 972-2000",
+      "hours": "Mon\u2013Fri 8:00 AM\u20135:00 PM",
+      "eligibility": "Rural Health Clinic; Medicaid, Medicare, self-pay accepted",
+      "services": [
+        "Family Medicine",
+        "Chronic Disease Management",
+        "Preventive Care"
+      ],
+      "url": "https://midcoasthealthsystem.org/service/clinics/"
+    },
+    {
+      "name": "Mid Coast Medical Clinic \u2014 El Campo",
+      "county": "Wharton County",
+      "region": "Coastal Bend & Gulf Coast",
+      "type": "Rural Health Clinic",
+      "address": "305 Sandy Corner Rd., Ste. 120, El Campo, TX 77437",
+      "phone": "(979) 543-5510",
+      "hours": "Mon\u2013Thu 8:00 AM\u20135:00 PM; Fri 8:00 AM\u20134:00 PM",
+      "eligibility": "CMS Rural Health Clinic; Medicaid, Medicare, self-pay accepted",
+      "services": [
+        "Walk-In & Scheduled Primary Care",
+        "Diabetes & Hypertension Care",
+        "Preventive Screenings"
+      ],
+      "url": "https://midcoasthealthsystem.org/service/clinics/"
+    },
+    {
+      "name": "Mid Coast WellCare Midtown \u2014 El Campo Walk-In",
+      "county": "Wharton County",
+      "region": "Coastal Bend & Gulf Coast",
+      "type": "Rural Health Clinic",
+      "address": "1201 N. Mechanic St., El Campo, TX 77437",
+      "phone": "(979) 942-3687",
+      "hours": "Mon\u2013Thu 7:30 AM\u20136:30 PM; Fri 7:30 AM\u20134:30 PM; Sat\u2013Sun 8:00 AM\u20132:00 PM",
+      "eligibility": "Rural walk-in clinic; Medicaid, Medicare, self-pay accepted",
+      "services": [
+        "7-Day Walk-In Primary Care",
+        "Extended Evening & Weekend Hours",
+        "Acute & Chronic Care"
+      ],
+      "url": "https://midcoasthealthsystem.org/service/clinics/"
+    },
+    {
+      "name": "Mid Coast Medical Clinic \u2014 Wharton",
+      "county": "Wharton County",
+      "region": "Coastal Bend & Gulf Coast",
+      "type": "Rural Health Clinic",
+      "address": "1403 Valhalla Dr., Wharton, TX 77488",
+      "phone": "(979) 532-2000",
+      "hours": "Mon\u2013Fri 7:00 AM\u20135:00 PM",
+      "eligibility": "Rural Health Clinic; Medicaid, Medicare, self-pay accepted",
+      "services": [
+        "Walk-In Primary Care",
+        "Family Medicine",
+        "Chronic Disease Management"
+      ],
+      "url": "https://midcoasthealthsystem.org/service/clinics/"
+    },
+    {
+      "name": "Mid Coast Medical Clinic \u2014 Bellville",
+      "county": "Austin County",
+      "region": "Greater Houston",
+      "type": "Rural Health Clinic",
+      "address": "235 W. Palm St., Bellville, TX 77418",
+      "phone": "(979) 413-7300",
+      "hours": "Mon\u2013Fri 8:00 AM\u20135:00 PM",
+      "eligibility": "Rural Health Clinic; Medicaid, Medicare, self-pay accepted",
+      "services": [
+        "Family Medicine",
+        "Chronic Disease Management",
+        "Preventive Care"
+      ],
+      "url": "https://midcoasthealthsystem.org/service/clinics/"
+    },
+    {
+      "name": "Cuero Regional Hospital \u2014 Cuero Medical Clinic",
+      "county": "DeWitt County",
+      "region": "Coastal Bend & Gulf Coast",
+      "type": "Rural Health Clinic",
+      "address": "2500 N. Esplanade St., Ste. 102, Cuero, TX 77954",
+      "phone": "(361) 275-3466",
+      "hours": "Mon\u2013Fri 8:00 AM\u20135:00 PM (Hospital ER 24/7: (361) 275-6191)",
+      "eligibility": "Rural Health Clinic; Medicaid, Medicare, hospital financial assistance",
+      "services": [
+        "Family Medicine",
+        "Cardiac Screening & CKM Care",
+        "Preventive Care"
+      ],
+      "url": "https://www.cueroregionalhospital.org/"
+    }
+  ]
+}

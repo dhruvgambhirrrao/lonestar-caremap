@@ -1,0 +1,32 @@
+name: Validate LoneStar CareMap Dataset & E2E DOM
+
+on:
+  push:
+    branches: [ main ]
+  pull_request:
+    branches: [ main ]
+
+jobs:
+  validate-and-test:
+    runs-on: ubuntu-latest
+    steps:
+      - name: Checkout repository
+        uses: actions/checkout@v4
+
+      - name: Set up Python 3.11
+        uses: actions/setup-python@v5
+        with:
+          python-version: '3.11'
+
+      - name: Set up Node.js 20
+        uses: actions/setup-node@v4
+        with:
+          node-version: '20'
+
+      - name: Validate JSON schema, duplicates, URLs & embedded index.html
+        run: python3 scripts/validate_dataset.py
+
+      - name: Install Selenium & run Headless-Chromium E2E DOM regression suite
+        run: |
+          pip install --quiet selenium
+          python3 scripts/test_e2e_dom.py

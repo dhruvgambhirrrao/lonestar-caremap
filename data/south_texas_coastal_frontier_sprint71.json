@@ -1,0 +1,85 @@
+{
+  "metadata": {
+    "sprint": 71,
+    "version": "v9.8",
+    "title": "South Texas Borderland & Coastal Bend Frontier (85%+ Texas Coverage)",
+    "status": "Commit-Ready Staged JSON",
+    "new_clinics_count": 4,
+    "new_counties": [
+      "Kinney County",
+      "Brooks County",
+      "Jim Hogg County",
+      "Refugio County"
+    ],
+    "new_deserts": [
+      {
+        "county": "Kinney County",
+        "desert_number": 35,
+        "verification_url": "https://rhtcompass.com/tx/counties/kinney"
+      },
+      {
+        "county": "Brooks County",
+        "desert_number": 36,
+        "verification_url": "https://rhtcompass.com/tx/counties/brooks"
+      }
+    ]
+  },
+  "clinics": [
+    {
+      "name": "Kinney County Medical Clinic (United Medical Center)",
+      "county": "Kinney County",
+      "region": "South Texas & Rio Grande Valley",
+      "type": "FQHC",
+      "address": "202 James St., Brackettville, TX 78832",
+      "phone": "(830) 563-2434",
+      "hours": "Mon–Fri 8:30 AM–5:30 PM",
+      "eligibility": "Community health center serving Brackettville & Kinney County (Zero-Hospital Desert #35); sliding-fee & Medicaid/Medicare",
+      "services": ["Primary Care", "Family Medicine", "Preventive Care", "Chronic Care"],
+      "lat": 29.3138,
+      "lng": -100.4176,
+      "url": "https://www.kinneycounty.org/medical-clinics-emergency"
+    },
+    {
+      "name": "Brooks County Clinic (Coastal Plains Integrated Health)",
+      "county": "Brooks County",
+      "region": "South Texas & Rio Grande Valley",
+      "type": "Behavioral Health / LMHA",
+      "address": "101 W. Potts St., Falfurrias, TX 78355",
+      "phone": "(361) 325-3673",
+      "hours": "Mon–Fri 8:00 AM–5:00 PM (24/7 Crisis Hotline: 1-800-841-6467)",
+      "eligibility": "Regional LMHA behavioral health & integrated care clinic serving Brooks County (Zero-Hospital Desert #36)",
+      "services": ["Behavioral Health", "Counseling", "Crisis Support", "Youth Empowerment Services"],
+      "lat": 27.2248,
+      "lng": -98.1444,
+      "url": "https://coastalplainsctr.org/brooks/"
+    },
+    {
+      "name": "Gateway Community Health Center — Hebbronville Clinic",
+      "county": "Jim Hogg County",
+      "region": "South Texas & Rio Grande Valley",
+      "type": "FQHC",
+      "address": "473 State Hwy. 285, Hebbronville, TX 78361",
+      "phone": "(956) 795-8100",
+      "hours": "Mon–Fri 8:00 AM–5:00 PM (24/7 on-call provider line)",
+      "eligibility": "HRSA FQHC with sliding-fee scale; medical, dental, lab & next-day pharmacy delivery serving Jim Hogg County",
+      "services": ["Primary Care", "OB/GYN", "Dental", "On-Site Lab", "Pharmacy Delivery"],
+      "lat": 27.3111,
+      "lng": -98.6681,
+      "url": "https://gatewaychc.com/hebbronville-clinic/"
+    },
+    {
+      "name": "Refugio Rural Health Clinic (Refugio County Memorial)",
+      "county": "Refugio County",
+      "region": "Gulf Coast & Coastal Bend",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "107 1/2 Swift St., Refugio, TX 78377",
+      "phone": "(361) 526-5328",
+      "hours": "Mon–Fri 8:00 AM–12:00 PM, 1:00 PM–5:00 PM",
+      "eligibility": "Hospital-district Rural Health Clinic serving Refugio County; Medicaid, Medicare & rural self-pay",
+      "services": ["Primary Care", "Family Medicine", "Preventive Care", "Chronic Care"],
+      "lat": 28.3081,
+      "lng": -97.2747,
+      "url": "https://www.refugiohospital.com/rural-health-clinics/"
+    }
+  ]
+}

@@ -1,0 +1,25 @@
+{
+  "sprint": "Sprint 99",
+  "release_tag": "v11.0-rc12",
+  "module": "Rural EMS, Air-Ambulance & Ground-Ambulance Balance-Billing Protections Layer",
+  "verified_date": "2026-12-26",
+  "protection_matrix": {
+    "air_ambulance": {
+      "governing_law": "Federal No Surprises Act (effective January 1, 2022)",
+      "patient_protection": "Patients pay only in-network cost-sharing for out-of-network air ambulance transport; disputes resolved via federal IDR.",
+      "applies_to": "Commercial & self-funded ERISA health plans nationwide."
+    },
+    "ground_ambulance_ems_texas": {
+      "governing_law": "Texas Senate Bill 2476 (effective Jan 1, 2024; extended to September 1, 2027 by S.B. 916 [2025])",
+      "patient_protection": "Prohibits balance billing beyond in-network copay, coinsurance, and deductible.",
+      "plan_payment_rate": "Local government rate filed with TDI, or the lesser of billed charges or 325% of Medicare allowable rate.",
+      "applies_to": "Texas state-regulated plans (~16% of Texans), ERS, TRS-Care, TRS-ActiveCare, and self-funded ERISA plans opting into Texas law via H.B. 1592.",
+      "mirror_image_gap_warning": "Self-funded ERISA plans that have NOT opted into Texas law under H.B. 1592 remain uncovered for out-of-network ground ambulance rides."
+    }
+  },
+  "sources": [
+    "https://vigilantbillingms.us/medical-billing/texas-balance-billing-and-surprise-billing-protections-explained/",
+    "https://wisehealthins.com/surprise-medical-bills-houston-no-surprises-act-2026/",
+    "https://zanexmed.com/ground-ambulance-billing-texas/"
+  ]
+}

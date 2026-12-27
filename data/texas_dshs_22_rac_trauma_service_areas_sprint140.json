@@ -1,0 +1,38 @@
+{
+  "dataset_id": "texas_dshs_22_rac_trauma_service_areas_sprint140",
+  "sprint": 140,
+  "release_candidate": "v15.0-rc8",
+  "generated_date": "2026-12-27",
+  "title": "Texas DSHS 22 Regional Advisory Councils (RACs) & Trauma Service Areas (TSA-A through TSA-V)",
+  "statutory_authority": "Texas Health & Safety Code Chapter 773 (Omnibus Rural Health Care Rescue Act of 1989) & 25 TAC §157.122",
+  "total_trauma_service_areas": 22,
+  "trauma_service_areas": [
+    { "tsa": "TSA-A", "hub": "Amarillo / Canyon", "rac": "Panhandle RAC" },
+    { "tsa": "TSA-B", "hub": "Lubbock", "rac": "South Plains EMS / TSA-B RAC (BRAC)" },
+    { "tsa": "TSA-C", "hub": "Wichita Falls", "rac": "North Texas RAC (NTRAC)" },
+    { "tsa": "TSA-D", "hub": "Abilene", "rac": "Big Country RAC" },
+    { "tsa": "TSA-E", "hub": "Dallas / Fort Worth", "rac": "North Central Texas Trauma RAC (NCTTRAC)" },
+    { "tsa": "TSA-F", "hub": "Texarkana", "rac": "Northeast Texas RAC" },
+    { "tsa": "TSA-G", "hub": "Tyler", "rac": "Piney Woods RAC" },
+    { "tsa": "TSA-H", "hub": "Lufkin / Nacogdoches", "rac": "Deep East Texas RAC (TSA-H)" },
+    { "tsa": "TSA-I", "hub": "El Paso", "rac": "Far West Texas & Southern New Mexico Trauma RAC" },
+    { "tsa": "TSA-J", "hub": "Midland / Odessa", "rac": "Texas 'J' RAC (17 West TX counties; 325-456-2370)" },
+    { "tsa": "TSA-K", "hub": "San Angelo", "rac": "Concho Valley RAC" },
+    { "tsa": "TSA-L", "hub": "Belton", "rac": "Central Texas RAC" },
+    { "tsa": "TSA-M", "hub": "Waco", "rac": "Heart of Texas RAC" },
+    { "tsa": "TSA-N", "hub": "Bryan / College Station", "rac": "Brazos Valley RAC" },
+    { "tsa": "TSA-O", "hub": "Austin / Cedar Park", "rac": "Capital Area Trauma RAC (CATRAC)" },
+    { "tsa": "TSA-P", "hub": "San Antonio", "rac": "Southwest Texas RAC (STRAC — 22 counties, 74 hospitals, 2 Level I Trauma, 16 PCI, 12 Stroke)" },
+    { "tsa": "TSA-Q", "hub": "Houston", "rac": "Southeast Texas RAC (SETRAC; Duty Officer 281-822-4444 Opt. 2)" },
+    { "tsa": "TSA-R", "hub": "Galveston / Beaumont", "rac": "East Texas Gulf Coast RAC" },
+    { "tsa": "TSA-S", "hub": "Victoria", "rac": "Golden Crescent RAC" },
+    { "tsa": "TSA-T", "hub": "Laredo", "rac": "Seven Flags RAC" },
+    { "tsa": "TSA-U", "hub": "Corpus Christi", "rac": "Coastal Bend RAC" },
+    { "tsa": "TSA-V", "hub": "Harlingen", "rac": "Lower Rio Grande Valley RAC" }
+  ],
+  "source_urls": [
+    "https://www.dshs.texas.gov/dshs-ems-trauma-systems/regional-advisory-councils",
+    "https://www.texasjrac.org/about-us/",
+    "https://www.strac.org/about/"
+  ]
+}

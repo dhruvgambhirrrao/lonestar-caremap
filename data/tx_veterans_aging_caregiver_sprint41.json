@@ -1,0 +1,66 @@
+{
+  "dataset_id": "tx_veterans_aging_caregiver_sprint41",
+  "sprint": "Sprint 41 (v4.7 \u2014 Phase 11)",
+  "title": "Texas Veterans, Rural Older Adults (Area Agencies on Aging / HICAP) & Caregiver Safety-Net Layer",
+  "last_verified": "2026-12-26",
+  "scope": "Verified Texas Veterans Commission healthcare advocacy, VA 24/7 telehealth & crisis lifelines, Texas HHSC Area Agencies on Aging (28 AAAs covering all 254 counties), Texas HICAP free Medicare counseling, and rural caregiver respite support.",
+  "records": [
+    {
+      "id": "tvc-healthcare-advocacy",
+      "name": "Texas Veterans Commission (TVC) \u2014 Health Care Advocacy Program",
+      "group": "veterans",
+      "category": "Statewide VA Health Navigation",
+      "phone": "Toll-Free: 1-800-252-VETS (8387) | Direct: (512) 937-7274",
+      "email": "healthcare@tvc.texas.gov",
+      "url": "https://tvc.texas.gov/health-care-advocacy/",
+      "secondary_url": "https://tvc.texas.gov/health-care-advocacy/advocates/",
+      "services": "Free navigation across Texas (Lufkin, Houston, Beaumont, El Paso, Laredo, Lubbock, Big Spring, Odessa, Kerrville, Austin, San Antonio, Dallas, Waco, Corpus Christi) for VA enrollment, appointments, billing issues, pharmacy assistance, and Care in the Community."
+    },
+    {
+      "id": "veterans-crisis-line-988",
+      "name": "Veterans Crisis Line (24/7 Confidential Support)",
+      "group": "veterans",
+      "category": "24/7 Veteran Crisis & Family Support",
+      "phone": "Dial 988 then Press 1 | Text 838255 | TTY: 1-800-799-4889",
+      "url": "https://www.veteranscrisisline.net/",
+      "services": "Free, confidential 24/7/365 crisis support for Veterans, service members, National Guard/Reserve, and their families or caregivers\u2014no VA benefits or health care enrollment required."
+    },
+    {
+      "id": "va-health-connect-rural",
+      "name": "VA Health Connect (24/7 Rural Telehealth & Nurse Triage)",
+      "group": "veterans",
+      "category": "24/7 Rural Telehealth & Tele-Emergency",
+      "phone": "1-800-698-2411 (or local VA Medical Center: 1 Pharmacy, 2 Scheduling, 3 Nurse Triage)",
+      "url": "https://www.va.gov/initiatives/va-health-connect/",
+      "services": "24/7/365 clinical nurse triage, virtual clinic visits, tele-emergency care evaluations, and pharmacy assistance built for rural veterans and those facing travel barriers to VA clinics."
+    },
+    {
+      "id": "va-caregiver-women-homeless",
+      "name": "VA Caregiver Support, Women Veterans & Homeless Veteran Lines",
+      "group": "veterans",
+      "category": "Veteran Caregivers, Respite & Transition",
+      "phone": "Caregiver Support: 1-855-260-3274 (M-F 8 AM-8 PM ET) | Women Veterans: 1-855-829-6636 | Homeless Veterans 24/7: 1-877-424-3838 (Press 1)",
+      "url": "https://www.mentalhealth.va.gov/get-help/index.asp",
+      "services": "VA Caregiver Support coaching and respite care connections, Women Veterans Call Center navigation, Vet Center 24/7 counseling (1-877-927-8387), and 24/7 housing crisis support."
+    },
+    {
+      "id": "tx-hhsc-aaa-hicap",
+      "name": "Texas HHSC Area Agencies on Aging (AAA) & Texas HICAP Medicare Counseling",
+      "group": "aging",
+      "category": "Older Adults 60+ & Free Medicare Counseling",
+      "phone": "1-800-252-9240 (28 Texas AAAs covering all 254 counties) | Medicare: 1-800-633-4227",
+      "url": "https://www.hhs.texas.gov/providers/long-term-care-providers/area-agencies-aging-aaa",
+      "services": "Free statewide support for Texans age 60+ and caregivers: unbiased Texas HICAP (SHIP) Medicare & Part D counseling, benefits/legal assistance, care coordination, nutrition/meals, in-home support, and caregiver respite vouchers."
+    },
+    {
+      "id": "tx-dshs-alzheimers-respite",
+      "name": "Texas DSHS Alzheimer's Resources, 24/7 Helpline & Take Time Texas Respite",
+      "group": "aging",
+      "category": "Dementia Support & Rural Family Caregiver Respite",
+      "phone": "Alzheimer's 24/7 Helpline: 1-800-272-3900 (TDD: 1-866-403-3073) | AAA Respite: 1-800-252-9240 | TX Health Help: (346) 699-7222",
+      "url": "https://www.dshs.texas.gov/alzheimers-disease/resources-and-support-services",
+      "secondary_url": "https://texashealthhelp.com/resources/respite-care-texas",
+      "services": "24/7 dementia and caregiver support, Take Time Texas Lifespan Respite directory, and navigation for STAR+PLUS / Medicaid waiver respite across rural Texas."
+    }
+  ]
+}

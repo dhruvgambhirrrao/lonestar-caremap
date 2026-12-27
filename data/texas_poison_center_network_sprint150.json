@@ -1,0 +1,102 @@
+{
+  "metadata": {
+    "dataset_id": "texas_poison_center_network_sprint150",
+    "title": "Texas Poison Center Network (TPCN) — 6 Regional Centers & 24/7 Free Multilingual Toxicology Hotline",
+    "sprint": 150,
+    "release_candidate": "v16.0-rc8",
+    "geographic_scope": "Statewide Texas (254/254 counties via 6 regional centers with automatic call rollover)",
+    "last_verified": "2026-12-27",
+    "pii_contained": false,
+    "sources": [
+      {
+        "name": "Texas Poison Center Network (Official Portal)",
+        "url": "https://poisoncontrol.org/"
+      },
+      {
+        "name": "Texas Commission on State Emergency Communications (CSEC) — Poison Control Program",
+        "url": "https://www.csec.texas.gov/s/poison-control-program?language=en_US"
+      },
+      {
+        "name": "Texas Poison Center Network — 24/7 Experts Overview",
+        "url": "https://poisoncontrol.org/poison-center-experts-available-around-the-clock/"
+      }
+    ]
+  },
+  "statewide_hotline": {
+    "phone": "1-800-222-1222",
+    "tty": "1-800-222-1222",
+    "availability": "24/7/365",
+    "cost": "Free",
+    "confidential": true,
+    "multilingual_support": true,
+    "rollover_routing": "Automatic call rollover across all 6 Texas centers so callers never receive a busy signal.",
+    "online_triage_portal": "https://poisoncontrol.org/",
+    "statewide_metrics_2025": {
+      "total_calls_answered": 253636,
+      "home_calls_treated_safely_at_home_pct": 93,
+      "exposures_by_ingestion_pct": 84
+    }
+  },
+  "regional_centers": [
+    {
+      "id": "central_texas_poison_center",
+      "name": "Central Texas Poison Center",
+      "host_institution": "Scott & White Memorial Hospital",
+      "address": "Temple, TX",
+      "city": "Temple",
+      "state": "TX",
+      "hotline": "1-800-222-1222",
+      "source_url": "https://www.csec.texas.gov/s/poison-control-program?language=en_US"
+    },
+    {
+      "id": "north_texas_poison_center",
+      "name": "North Texas Poison Center",
+      "host_institution": "Dallas County Hospital District",
+      "address": "5200 Harry Hines Blvd., Dallas, TX",
+      "city": "Dallas",
+      "state": "TX",
+      "hotline": "1-800-222-1222",
+      "source_url": "https://www.csec.texas.gov/s/poison-control-program?language=en_US"
+    },
+    {
+      "id": "texas_panhandle_poison_center",
+      "name": "Texas Panhandle Poison Center",
+      "host_institution": "Texas Tech University Health Sciences Center",
+      "address": "1501 Coulter St. South, Amarillo, TX",
+      "city": "Amarillo",
+      "state": "TX",
+      "hotline": "1-800-222-1222",
+      "source_url": "https://www.csec.texas.gov/s/poison-control-program?language=en_US"
+    },
+    {
+      "id": "southeast_texas_poison_center",
+      "name": "Southeast Texas Poison Center",
+      "host_institution": "University of Texas Medical Branch (UTMB)",
+      "address": "301 University Blvd., Galveston, TX",
+      "city": "Galveston",
+      "state": "TX",
+      "hotline": "1-800-222-1222",
+      "source_url": "https://www.csec.texas.gov/s/poison-control-program?language=en_US"
+    },
+    {
+      "id": "south_texas_poison_center",
+      "name": "South Texas Poison Center",
+      "host_institution": "UT Health Science Center at San Antonio",
+      "address": "7703 Floyd Curl Dr., San Antonio, TX",
+      "city": "San Antonio",
+      "state": "TX",
+      "hotline": "1-800-222-1222",
+      "source_url": "https://www.csec.texas.gov/s/poison-control-program?language=en_US"
+    },
+    {
+      "id": "west_texas_regional_poison_center",
+      "name": "West Texas Regional Poison Center",
+      "host_institution": "University Medical Center / El Paso County Hospital District",
+      "address": "4815 Alameda Ave., El Paso, TX",
+      "city": "El Paso",
+      "state": "TX",
+      "hotline": "1-800-222-1222",
+      "source_url": "https://www.csec.texas.gov/s/poison-control-program?language=en_US"
+    }
+  ]
+}

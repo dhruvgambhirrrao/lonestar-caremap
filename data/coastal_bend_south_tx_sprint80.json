@@ -1,0 +1,108 @@
+{
+  "sprint": "Sprint 80",
+  "release_tag": "v10.0-rc8",
+  "region": "South Texas & Coastal Bend Final Coverage",
+  "verified_date": "2026-12-26",
+  "new_counties": ["Bee", "Aransas", "Calhoun", "Lavaca", "DeWitt", "Jackson", "Goliad"],
+  "zero_hospital_deserts": [
+    {
+      "desert_number": 48,
+      "county": "Aransas",
+      "state": "TX",
+      "nearest_hospital": "Refugio County Memorial Hospital (Refugio County, 20 beds)",
+      "source_url": "https://rhtcompass.com/tx/counties/aransas"
+    }
+  ],
+  "closure_alerts": [
+    {
+      "facility_name": "Goliad Family Practice Clinic",
+      "county": "Goliad",
+      "status": "Permanently Closed (Announced October 9, 2026 by Cuero Regional Hospital)",
+      "transition_clinics": [
+        "Cuero Medical Clinic (361) 275-3466",
+        "Parkside Family Clinic (361) 275-2800",
+        "Yorktown Medical Clinic (361) 564-9230"
+      ],
+      "official_url": "https://www.cueroregionalhospital.org/news-center/releases/cuero-regional-hospital-announces-closure-of-goliad-family-practice-clinic/"
+    }
+  ],
+  "clinics": [
+    {
+      "name": "Community Action Corporation of South Texas — Beeville",
+      "type": "FQHC",
+      "county": "Bee",
+      "address": "301 S. Hillside Dr., Beeville, TX 78102",
+      "phone": "(361) 362-0307",
+      "hours": "Mon–Fri 8:00 AM–12:00 PM, 1:00 PM–5:00 PM; 3rd Sat 8:00 AM–12:00 PM",
+      "services": ["Family Medicine", "Pediatrics", "Women's Health", "Behavioral Health", "340B Discount Pharmacy"],
+      "official_url": "https://cacost.org/programs/fqhc/"
+    },
+    {
+      "name": "Coastal Plains Integrated Health — Bee County Clinic",
+      "type": "Integrated Behavioral & Primary Health Clinic",
+      "county": "Bee",
+      "address": "2808 Industrial Loop, Beeville, TX 78102",
+      "phone": "(361) 358-8000",
+      "crisis_hotline": "1-800-841-6467 (24/7)",
+      "hours": "Mon–Fri 8:00 AM–5:00 PM",
+      "official_url": "https://coastalplainsctr.org/bee/"
+    },
+    {
+      "name": "Coastal Plains Integrated Health — Aransas County Clinic",
+      "type": "Integrated Behavioral & Primary Health Clinic",
+      "county": "Aransas",
+      "address": "620 E. Concho St., Rockport, TX 78382",
+      "phone": "(361) 727-0988",
+      "crisis_hotline": "1-800-841-6467 (24/7)",
+      "hours": "Mon–Fri 8:00 AM–5:00 PM",
+      "official_url": "https://coastalplainsctr.org/aransas/"
+    },
+    {
+      "name": "Memorial Medical Clinic — Main Campus",
+      "type": "Rural Health Clinic (Sliding Fee Scale)",
+      "county": "Calhoun",
+      "address": "1016 N. Virginia St., Port Lavaca, TX 77979",
+      "phone": "(361) 552-0325",
+      "hours": "Mon–Fri 7:00 AM–5:00 PM, Sat 8:00 AM–12:00 PM (walk-ins welcomed)",
+      "sliding_fee": "Accepts all patients regardless of ability to pay; Sliding Fee Scale based on family size and income; English & Spanish patient packets",
+      "official_url": "https://www.mmcportlavaca.com/getpage.php?name=memorial-medical-clinic"
+    },
+    {
+      "name": "Lavaca Family Health Clinic",
+      "type": "Rural Health Clinic",
+      "county": "Lavaca",
+      "address": "1406 N. Texana St., Hallettsville, TX 77964",
+      "phone": "(361) 798-1200",
+      "hours": "Mon & Thu 8:00 AM–6:00 PM; Tue, Wed & Fri 8:00 AM–5:00 PM",
+      "services": ["Primary Care", "Same-Day Appointments", "Adult & Child Immunizations", "Chronic Care Coordination"],
+      "official_url": "https://www.lavacamedcen.com/getpage.php?name=Lavaca_Family_Health_Clinic"
+    },
+    {
+      "name": "Cuero Medical Clinic (Cuero Regional Hospital)",
+      "type": "Rural Health Clinic (Serving DeWitt & Displaced Goliad Patients)",
+      "county": "DeWitt",
+      "address": "2500 N. Esplanade St., Ste. 102, Cuero, TX 77954",
+      "phone": "(361) 275-3466",
+      "hours": "Mon–Fri 8:00 AM–5:00 PM",
+      "official_url": "https://www.cueroregionalhospital.org/news-center/releases/cuero-regional-hospital-announces-closure-of-goliad-family-practice-clinic/"
+    },
+    {
+      "name": "Parkside Family Clinic (Cuero Regional Hospital)",
+      "type": "Rural Health Clinic (OB & Family Medicine Transition Site for Goliad)",
+      "county": "DeWitt",
+      "address": "1109 E. Broadway St., Cuero, TX 77954",
+      "phone": "(361) 275-2800",
+      "hours": "Mon–Fri 8:00 AM–5:00 PM",
+      "official_url": "https://www.cueroregionalhospital.org/provider-directory/directory/angela-watts-powell/"
+    },
+    {
+      "name": "Jackson County Medical Clinic (Jackson County Hospital District)",
+      "type": "Rural Health Clinic",
+      "county": "Jackson",
+      "address": "1013 S. Wells St., Edna, TX 77957",
+      "phone": "(361) 782-7820",
+      "hours": "Mon–Thu 7:00 AM–6:00 PM, Fri 7:00 AM–5:00 PM, Sat 8:00 AM–1:00 PM",
+      "official_url": "https://www.chamberofcommerce.com/united-states/texas/edna/medical-clinic/2004969041-jackson-county-hospital-district"
+    }
+  ]
+}

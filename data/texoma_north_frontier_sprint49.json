@@ -1,0 +1,204 @@
+{
+  "meta": {
+    "sprint": 49,
+    "version": "v6.2",
+    "title": "Texoma & North Texas Frontier Rural Corridor Expansion",
+    "verified_date": "2026-12-26",
+    "new_counties": [
+      "Grayson County",
+      "Wichita County",
+      "Wilbarger County",
+      "Jack County",
+      "Montague County",
+      "Wise County",
+      "Young County"
+    ],
+    "new_zero_hospital_deserts": []
+  },
+  "clinics": [
+    {
+      "name": "Grayson County Health Clinic",
+      "county": "Grayson County",
+      "region": "North Texas",
+      "type": "Charity",
+      "address": "809 Gallagher Dr., Ste. D, Sherman, TX 75090",
+      "phone": "(903) 771-2846",
+      "hours": "Mon\u2013Tue 7:00 AM\u20137:00 PM; Wed\u2013Thu 7:00 AM\u20135:00 PM; Fri 8:00 AM\u20135:00 PM; Sat 8:00 AM\u201312:00 PM",
+      "eligibility": "Sliding-fee / safety-net care for uninsured and low-income Grayson County residents",
+      "services": [
+        "Primary Care",
+        "Chronic Disease / Diabetes",
+        "Extended Evening & Saturday Hours",
+        "Preventive Screenings"
+      ],
+      "url": "http://graysonclinic.com/"
+    },
+    {
+      "name": "Community Healthcare Center \u2014 Wichita Falls Main & TodayCare Walk-In",
+      "county": "Wichita County",
+      "region": "North Texas",
+      "type": "FQHC",
+      "address": "200 Martin Luther King Jr. Blvd., Wichita Falls, TX 76301",
+      "phone": "(940) 766-6306",
+      "hours": "Mon\u2013Fri 7:45 AM\u20134:45 PM (closed 12\u20131 PM); Sat 8:30 AM\u201312:00 PM",
+      "eligibility": "HRSA Section 330 FQHC sliding-fee scale; uninsured, Medicaid, Medicare welcome",
+      "services": [
+        "Primary Care",
+        "TodayCare Walk-In",
+        "On-Site 340B Pharmacy",
+        "Lab & X-Ray",
+        "Saturday Hours"
+      ],
+      "url": "https://www.chcwf.com/directions-hours/"
+    },
+    {
+      "name": "Community Healthcare Center \u2014 Women's Health Center (Denver Campus)",
+      "county": "Wichita County",
+      "region": "North Texas",
+      "type": "FQHC",
+      "address": "804 Denver St., Wichita Falls, TX 76301",
+      "phone": "(940) 766-6306",
+      "hours": "Mon\u2013Fri 7:45 AM\u20134:45 PM (closed 12\u20131 PM)",
+      "eligibility": "FQHC sliding-fee scale; Medicaid, CHIP Perinatal, Healthy Texas Women, uninsured welcome",
+      "services": [
+        "Women's Health",
+        "Prenatal / Maternal Care",
+        "Preventive Screenings"
+      ],
+      "url": "https://www.chcwf.com/directions-hours/"
+    },
+    {
+      "name": "Community Healthcare Center \u2014 Juarez Medical Clinic",
+      "county": "Wichita County",
+      "region": "North Texas",
+      "type": "FQHC",
+      "address": "1000A Juarez St., Wichita Falls, TX 76301",
+      "phone": "(940) 766-6306",
+      "hours": "Mon\u2013Wed & Fri 7:45 AM\u20134:45 PM (closed 12\u20131 PM; closed Thu)",
+      "eligibility": "FQHC sliding-fee scale; uninsured welcome",
+      "services": [
+        "Primary Care",
+        "Chronic Disease Management",
+        "Bilingual Services"
+      ],
+      "url": "https://www.chcwf.com/directions-hours/"
+    },
+    {
+      "name": "Community Healthcare Center \u2014 Phyllis Hiraki Dental Clinic",
+      "county": "Wichita County",
+      "region": "North Texas",
+      "type": "FQHC",
+      "address": "110 Lee St., Wichita Falls, TX 76301",
+      "phone": "(940) 766-6306",
+      "hours": "Mon\u2013Fri 7:45 AM\u20134:45 PM (closed 12\u20131 PM); 1st & 3rd Sat 8:30 AM\u201312:00 PM",
+      "eligibility": "FQHC sliding-fee dental scale; Medicaid, CHIP, uninsured welcome",
+      "services": [
+        "Dental Care",
+        "Preventive & Urgent Dental",
+        "Saturday Hours"
+      ],
+      "url": "https://www.chcwf.com/directions-hours/"
+    },
+    {
+      "name": "Community Healthcare Center \u2014 Pediatrics at Zundy",
+      "county": "Wichita County",
+      "region": "North Texas",
+      "type": "FQHC",
+      "address": "2412 Avenue H, Wichita Falls, TX 76309",
+      "phone": "(940) 397-2597",
+      "hours": "Mon\u2013Fri 7:45 AM\u20134:45 PM (closed 12\u20131 PM)",
+      "eligibility": "FQHC sliding-fee scale; Texas Health Steps, CHIP, uninsured welcome",
+      "services": [
+        "Pediatrics",
+        "Well-Child Visits",
+        "Immunizations"
+      ],
+      "url": "https://www.chcwf.com/directions-hours/"
+    },
+    {
+      "name": "Community Healthcare Center at Wilbarger General",
+      "county": "Wilbarger County",
+      "region": "North Texas",
+      "type": "FQHC",
+      "address": "4301 College Dr., Room 600, Vernon, TX 76384",
+      "phone": "(940) 766-6306",
+      "hours": "Mon & Fri 7:45 AM\u20134:30 PM (closed 12:15\u20131:00 PM)",
+      "eligibility": "FQHC sliding-fee scale; uninsured, Medicaid, Medicare welcome",
+      "services": [
+        "Primary Care",
+        "Chronic Disease Management",
+        "Preventive Care"
+      ],
+      "url": "https://www.chcwf.com/directions-hours/"
+    },
+    {
+      "name": "Faith Community Rural Health Clinic \u2014 Jacksboro",
+      "county": "Jack County",
+      "region": "North Texas",
+      "type": "Rural Health Clinic",
+      "address": "215 Chisholm Trail, Jacksboro, TX 76458",
+      "phone": "(940) 567-5528",
+      "hours": "Mon\u2013Fri 8:00 AM\u20135:00 PM",
+      "eligibility": "CMS Rural Health Clinic with hospital financial assistance; Medicaid, Medicare, self-pay",
+      "services": [
+        "Primary Care",
+        "Same-Day Appointments",
+        "Obstetrics",
+        "Well-Child & Well-Woman",
+        "Lab, EKG & X-Ray"
+      ],
+      "url": "https://www.fchtexas.com/clinics/"
+    },
+    {
+      "name": "Faith Community Rural Health Clinic \u2014 Bowie",
+      "county": "Montague County",
+      "region": "North Texas",
+      "type": "Rural Health Clinic",
+      "address": "1010 N. Mill St., Bowie, TX 76230",
+      "phone": "(940) 872-1121",
+      "hours": "Mon\u2013Fri 8:00 AM\u20135:00 PM",
+      "eligibility": "Rural Health Clinic with financial assistance; Medicaid, Medicare, self-pay",
+      "services": [
+        "Family & Internal Medicine",
+        "Same-Day Appointments",
+        "Obstetrics",
+        "Lab, EKG & X-Ray"
+      ],
+      "url": "https://www.fchtexas.com/clinics/"
+    },
+    {
+      "name": "Faith Community Rural Health Clinic \u2014 Alvord",
+      "county": "Wise County",
+      "region": "North Texas",
+      "type": "Rural Health Clinic",
+      "address": "115 E. Bypass US Hwy. 287, Alvord, TX 76225",
+      "phone": "(940) 427-2858",
+      "hours": "Mon\u2013Fri 8:00 AM\u20135:00 PM",
+      "eligibility": "Rural Health Clinic with financial assistance; Medicaid, Medicare, self-pay",
+      "services": [
+        "Walk-In Primary Care",
+        "Family Medicine",
+        "Well-Child & Well-Woman",
+        "Vaccines & EKG"
+      ],
+      "url": "https://www.fchtexas.com/clinics/"
+    },
+    {
+      "name": "Faith Community Rural Health Clinic \u2014 Graham",
+      "county": "Young County",
+      "region": "North Texas",
+      "type": "Rural Health Clinic",
+      "address": "1005 State Hwy. 16 South, Graham, TX 76450",
+      "phone": "(940) 282-2512",
+      "hours": "Mon\u2013Fri 8:00 AM\u20137:00 PM",
+      "eligibility": "Rural Health Clinic; Medicaid, Medicare, self-pay accepted",
+      "services": [
+        "Extended-Hours Walk-In Primary Care",
+        "Family Medicine",
+        "Obstetrics",
+        "Lab, EKG & X-Ray"
+      ],
+      "url": "https://www.fchtexas.com/clinics/"
+    }
+  ]
+}

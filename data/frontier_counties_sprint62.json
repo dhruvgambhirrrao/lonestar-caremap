@@ -1,0 +1,169 @@
+{
+  "metadata": {
+    "sprint": 62,
+    "version": "v8.5",
+    "title": "Texas Frontier & Heartland West Multi-Region Expansion (186 Counties / 73.2% TX)",
+    "status": "Commit-Ready Staged JSON",
+    "new_clinics_count": 10,
+    "new_counties": [
+      "Blanco County",
+      "Ward County",
+      "Mitchell County",
+      "Martin County",
+      "Schleicher County",
+      "Sutton County",
+      "Stephens County",
+      "Collingsworth County",
+      "Clay County"
+    ],
+    "new_deserts": [
+      {
+        "county": "Blanco County",
+        "desert_number": 29,
+        "verification_url": "https://rhtcompass.com/tx/counties/blanco"
+      }
+    ]
+  },
+  "clinics": [
+    {
+      "name": "Blanco Regional Clinic PA",
+      "county": "Blanco County",
+      "region": "Central Texas",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "825 4th St., Blanco, TX 78606",
+      "phone": "(830) 833-5581",
+      "hours": "Mon–Fri 7:30 AM–5:00 PM (closed 12:00–1:30 PM lunch)",
+      "eligibility": "Full-spectrum rural family medicine serving Blanco County (Zero-Hospital Desert #29); newborns through adults; telemedicine available",
+      "services": ["Family Medicine", "Pediatrics", "Preventive Screenings", "Immunizations", "Telemedicine"],
+      "lat": 30.0980,
+      "lng": -98.4214,
+      "url": "https://www.blancoclinic.com/contact-us.html"
+    },
+    {
+      "name": "Sandhills Family Clinic (Ward Memorial Hospital)",
+      "county": "Ward County",
+      "region": "Permian Basin & Concho Valley",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "813 E. 4th St., Monahans, TX 79756",
+      "phone": "(432) 943-2068",
+      "hours": "Mon–Thu 8:00 AM–7:00 PM; Fri 8:00 AM–5:00 PM",
+      "eligibility": "Hospital-district primary care & behavioral health clinic with extended evening hours Mon–Thu",
+      "services": ["Primary Care", "Family Medicine", "Behavioral Health", "Podiatry", "Evening Clinic"],
+      "lat": 31.5943,
+      "lng": -102.8927,
+      "url": "https://www.wardmemorial.com/getpage.php?name=clinics"
+    },
+    {
+      "name": "Sandhills Family Clinic East (Ward Memorial Hospital)",
+      "county": "Ward County",
+      "region": "Permian Basin & Concho Valley",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "921 E. 4th St., Monahans, TX 79756",
+      "phone": "(432) 943-2057",
+      "hours": "Mon–Thu 8:00 AM–5:00 PM; Fri 8:00 AM–12:00 PM; Sun 8:00 AM–5:00 PM (Sunday Clinic)",
+      "eligibility": "Hospital-district family clinic offering Sunday primary care access for Ward County residents",
+      "services": ["Primary Care", "Family Medicine", "Sunday Clinic", "Acute Care"],
+      "lat": 31.5945,
+      "lng": -102.8902,
+      "url": "https://www.wardmemorial.com/getpage.php?name=clinics"
+    },
+    {
+      "name": "Family Medical Associates Clinic (Mitchell County Hospital)",
+      "county": "Mitchell County",
+      "region": "Permian Basin & Concho Valley",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "997 W. Interstate 20, Colorado City, TX 79512",
+      "phone": "(325) 728-2693",
+      "hours": "Mon–Fri 8:00 AM–5:00 PM",
+      "eligibility": "Hospital-district family medicine & school-based telehealth clinic serving Mitchell County; Medicaid & Medicare accepted",
+      "services": ["Primary Care", "Pediatrics", "Preventive Care", "School-Based Telehealth", "Chronic Care"],
+      "lat": 32.3982,
+      "lng": -100.8754,
+      "url": "https://mitchellcountyhospital.com/family-medical-associates-clinic/"
+    },
+    {
+      "name": "Martin County Hospital District — Family Clinic",
+      "county": "Martin County",
+      "region": "Permian Basin & Concho Valley",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "600 Interstate 20 E., Bldg. 2, Stanton, TX 79782",
+      "phone": "(432) 607-3243",
+      "hours": "Mon–Fri 8:00 AM–5:00 PM (Express Care in same building)",
+      "eligibility": "Hospital-district primary care with financial assistance & Good Faith Estimates; on-site lab, imaging & diabetes education",
+      "services": ["Primary Care", "Chronic Care Management", "Diabetes Education", "Women's Health", "Telehealth"],
+      "lat": 32.1293,
+      "lng": -101.7879,
+      "url": "https://www.martincountyhospital.org/find-your-care/family-clinic/"
+    },
+    {
+      "name": "Schleicher County Family Clinic (Schleicher County Medical Center)",
+      "county": "Schleicher County",
+      "region": "Permian Basin & Concho Valley",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "100 N. US Hwy. 277, Eldorado, TX 76936",
+      "phone": "(325) 853-3137",
+      "hours": "Mon–Fri 8:00 AM–5:00 PM (office staff available 12:00–1:00 PM)",
+      "eligibility": "Hospital-affiliated Rural Health Clinic serving Eldorado & Schleicher County; Medicaid, Medicare & self-pay",
+      "services": ["Primary Care", "Family Medicine", "Preventive Care", "Chronic Disease Management"],
+      "lat": 30.8602,
+      "lng": -100.6009,
+      "url": "https://scmchealth.com/"
+    },
+    {
+      "name": "Sonora Medical Clinic",
+      "county": "Sutton County",
+      "region": "Permian Basin & Concho Valley",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "301 Hudspeth St., Ste. B, Sonora, TX 76950",
+      "phone": "(325) 387-7911",
+      "hours": "Mon–Fri 8:00 AM–5:00 PM",
+      "eligibility": "Rural family medicine clinic adjacent to Lillian M. Hudspeth Memorial Hospital serving Sutton County",
+      "services": ["Primary Care", "Family Medicine", "Preventive Care", "Acute Care"],
+      "lat": 30.5668,
+      "lng": -100.6434,
+      "url": "https://nursa.com/facilities/sonora-medical-clinic"
+    },
+    {
+      "name": "Breckenridge Medical Center (Stephens Memorial Hospital)",
+      "county": "Stephens County",
+      "region": "North Texas",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "101 S. Hartford St., Breckenridge, TX 76424",
+      "phone": "(254) 559-3363",
+      "hours": "Open 7 Days a Week (Mon–Fri 8:00 AM–5:00 PM; weekend walk-in clinic)",
+      "eligibility": "Hospital-district Rural Health Clinic serving pre-scheduled and walk-in patients 7 days a week",
+      "services": ["Primary Care", "Walk-In Care", "Specialty Care Coordination", "On-Site Lab"],
+      "lat": 32.7557,
+      "lng": -98.9023,
+      "url": "https://smhtx.com/"
+    },
+    {
+      "name": "Collingsworth Family Medicine (Collingsworth General Hospital)",
+      "county": "Collingsworth County",
+      "region": "Panhandle & Plains",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "1011 15th St., Wellington, TX 79095",
+      "phone": "(806) 447-5311",
+      "hours": "Mon–Fri 8:00 AM–5:00 PM",
+      "eligibility": "Hospital-district Rural Health Clinic accepting Medicaid, Medicare, Tricare & major plans; local prenatal & obstetric care",
+      "services": ["Primary Care", "Prenatal & Obstetrics", "Diabetes & Hypertension", "Immunizations", "Chronic Care"],
+      "lat": 34.8559,
+      "lng": -100.2137,
+      "url": "https://collingsworthgeneral.net/clinic/"
+    },
+    {
+      "name": "Clay County Memorial Hospital — Family Medicine Clinic",
+      "county": "Clay County",
+      "region": "North Texas",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "102 S. Archer St., Henrietta, TX 76365",
+      "phone": "(940) 538-0454",
+      "hours": "Mon–Thu 8:00 AM–5:00 PM; Fri 8:00 AM–12:00 PM",
+      "eligibility": "Hospital-district Rural Health Clinic with bilingual family medicine physician; Traditional Medicaid, Medicare & Tricare accepted",
+      "services": ["Primary Care", "Family Medicine", "Bilingual Care", "Preventive Care"],
+      "lat": 33.8165,
+      "lng": -98.1950,
+      "url": "https://ccmhospital.com/clinic/"
+    }
+  ]
+}

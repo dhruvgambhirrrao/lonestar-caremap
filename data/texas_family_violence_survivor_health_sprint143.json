@@ -1,0 +1,42 @@
+{
+  "dataset_id": "texas_family_violence_survivor_health_sprint143",
+  "sprint": 143,
+  "release_candidate": "v16.0-rc1",
+  "generated_date": "2026-12-27",
+  "title": "Texas Rural Domestic Violence, Sexual Assault & Survivor Health Safety-Net Layer",
+  "programs": [
+    {
+      "program_id": "tx_hhsc_family_violence",
+      "name": "Texas HHSC Family Violence Program",
+      "statutory_authority": "Texas Human Resources Code Chapter 51",
+      "eligibility": "Free, voluntary, trauma-informed services for adults and children experiencing family or dating violence — NO income eligibility requirements.",
+      "core_services": [
+        "24-hour emergency temporary shelter (365 days/year) and non-residential support centers",
+        "Emergency transportation and access to emergency medical care",
+        "Physical, behavioral, and mental health advocacy and counseling",
+        "Civil and criminal legal advocacy and court accompaniment",
+        "Ongoing safety planning and children's advocacy"
+      ],
+      "source_urls": [
+        "https://www.hhs.texas.gov/services/family-safety-resources/family-violence-program"
+      ]
+    },
+    {
+      "program_id": "crisis_and_coalition_hotlines",
+      "name": "24/7 Confidential Survivor Hotlines & Statewide Coalitions",
+      "hotlines": {
+        "national_domestic_violence_hotline": "800-799-7233 (800-799-SAFE) — 24/7, 200+ languages",
+        "tdd_tty": "800-787-3224",
+        "sms_text": "Text 'START' to 88788",
+        "texas_council_on_family_violence_tcfv": "512-794-1133",
+        "texas_association_against_sexual_assault_taasa": "512-474-7190 (includes free/confidential SALSA legal aid)",
+        "texas_abuse_hotline": "800-252-5400"
+      },
+      "source_urls": [
+        "https://www.healthytexaswomen.org/health-topics/family-violence",
+        "https://www.txnp.uscourts.gov/content/abuse-victims",
+        "https://www.getchildsupportsafely.org/safety-resources"
+      ]
+    }
+  ]
+}

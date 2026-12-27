@@ -1,0 +1,24 @@
+{
+  "dataset_id": "github_actions_link_health_governance_sprint130",
+  "sprint": 130,
+  "release_candidate": "v14.0-rc8",
+  "generated_date": "2026-12-27",
+  "title": "LoneStar CareMap Automated Link-Health & Quarterly Data-Freshness Governance Spec",
+  "workflows": [
+    {
+      "workflow_name": "monthly-link-health-audit.yml",
+      "cron_schedule": "0 6 1 * *",
+      "purpose": "Validates JSON syntax across all data/*.json modules and performs HTTP HEAD/GET link-health checks on every official clinic and program URL; opens a labeled GitHub Issue if any URL returns 404/410/5xx."
+    },
+    {
+      "workflow_name": "quarterly-cdc-places-refresh.yml",
+      "cron_schedule": "0 7 1 1,4,7,10 *",
+      "purpose": "Queries CDC PLACES Socrata API (https://data.cdc.gov/resource/i46a-9kgh.json?stateabbr=TX) to detect new annual release vintages and opens a draft PR with updated county prevalence diffs."
+    }
+  ],
+  "governance_standards": {
+    "secrets_required": false,
+    "zero_pii_ci_check": true,
+    "rfc7946_geojson_lint": true
+  }
+}

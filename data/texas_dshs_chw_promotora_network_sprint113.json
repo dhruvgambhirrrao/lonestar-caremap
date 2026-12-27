@@ -1,0 +1,30 @@
+{
+  "dataset_id": "texas_dshs_chw_promotora_network_sprint113",
+  "sprint": 113,
+  "release_candidate": "v13.0-rc1",
+  "generated_date": "2026-12-27",
+  "title": "Texas Rural Community Health Worker (CHW) & Promotora Certification Network Layer",
+  "program": {
+    "agency": "Texas Department of State Health Services (DSHS)",
+    "name": "Community Health Worker (CHW) / Promotora Training and Certification Program",
+    "mandate": "Voluntary for uncompensated CHWs; required for CHWs providing services for compensation in Texas.",
+    "initial_certification": {
+      "minimum_age": 16,
+      "residency": "Proof of Texas residency (or military member, veteran, or military spouse alternative certification/exemption)",
+      "pathway_1_training": "Complete a DSHS-certified 180-hour competency-based CHW training program",
+      "pathway_2_experience": "Document at least 1,000 hours of CHW service within the past 3 years verified by supervisor(s) or professional reference(s)",
+      "application_languages": ["English (online and downloadable)", "Spanish (downloadable)"]
+    },
+    "renewal": {
+      "cycle_years": 2,
+      "required_ceus": "At least 20 hours of continuing education units (CEUs) every 2 years (free CEU courses posted on DSHS CHW Training webpage)",
+      "recommended_submission_window": "4 months before expiration date",
+      "extension_policy": "Up to one 90-day written extension per 2-year certification period via chw@dshs.texas.gov"
+    },
+    "contact_email": "chw@dshs.texas.gov",
+    "source_urls": [
+      "https://www.dshs.texas.gov/community-health-worker/becoming-a-community-health-worker",
+      "https://www.dshs.texas.gov/community-health-worker/becoming-a-community-health-worker/chw-certification-renewal"
+    ]
+  }
+}

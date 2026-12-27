@@ -1,0 +1,599 @@
+{
+  "meta": {
+    "sprint": 32,
+    "version": "v3.5",
+    "title": "Texas Rural Medical Transportation (Medicaid MTP), Demand-Response Transit & Mobile/Telehealth Lifelines",
+    "last_verified": "2026-12-25",
+    "total_records": 16,
+    "zero_hospital_deserts_covered": 17,
+    "mco_brokers": [
+      {
+        "plan": "Superior HealthPlan",
+        "broker": "SafeRide",
+        "phone": "1-855-932-2318"
+      },
+      {
+        "plan": "UnitedHealthcare",
+        "broker": "SafeRide",
+        "phone": "1-888-462-6050"
+      },
+      {
+        "plan": "Molina Healthcare",
+        "broker": "SafeRide",
+        "phone": "1-866-462-4857"
+      },
+      {
+        "plan": "Texas Children's Health Plan",
+        "broker": "SafeRide",
+        "phone": "1-888-583-0110"
+      },
+      {
+        "plan": "Community Health Choice",
+        "broker": "MTM",
+        "phone": "1-844-572-8194"
+      },
+      {
+        "plan": "Blue Cross Blue Shield TX",
+        "broker": "MTM",
+        "phone": "1-866-824-1565"
+      },
+      {
+        "plan": "Driscoll Health Plan",
+        "broker": "SafeRide",
+        "phone": "1-833-694-5881"
+      },
+      {
+        "plan": "El Paso Health",
+        "broker": "MTM",
+        "phone": "1-833-931-3844"
+      },
+      {
+        "plan": "Wellpoint (STAR)",
+        "broker": "MTM",
+        "phone": "1-833-721-8184"
+      }
+    ]
+  },
+  "resources": [
+    {
+      "id": "mtp-statewide",
+      "name": "Texas HHSC Nonemergency Medical Transportation (MTP \u2014 Fee-for-Service)",
+      "category": "Medicaid MTP & Statewide",
+      "region": "Statewide",
+      "counties": [
+        "All 254 Texas Counties"
+      ],
+      "phone": "1-877-633-8747",
+      "altPhone": "1-877-MED-TRIP",
+      "hours": "Mon\u2013Fri 8:00 AM\u20135:00 PM local time",
+      "bookingNotice": "Call >=2 workdays ahead (local) or >=5 days ahead (out-of-county); same-day urgent/discharge/pharmacy approval available",
+      "eligibility": "Medicaid (fee-for-service), Children with Special Health Care Needs (CSHCN), and Indigent Cancer Patients with no other ride",
+      "services": "Free rides to doctors, dentists, hospitals & pharmacies; gas-money reimbursement via Individual Transportation Participant (ITP); meals & lodging for youth <=20",
+      "url": "https://www.hhs.texas.gov/services/health/medicaid-chip/medicaid-chip-members/nonemergency-medical-transportation-program"
+    },
+    {
+      "id": "mtp-mco-directory",
+      "name": "Texas Medicaid Health Plan (MCO) Direct Ride Brokers (MTM & SafeRide)",
+      "category": "Medicaid MTP & Statewide",
+      "region": "Statewide",
+      "counties": [
+        "All 254 Texas Counties (STAR / STAR+PLUS / STAR Kids)"
+      ],
+      "phone": "1-855-932-2318",
+      "altPhone": "UHC: 1-888-462-6050 | Molina: 1-866-462-4857 | TCHP: 1-888-583-0110 | CHC: 1-844-572-8194 | BCBSTX: 1-866-824-1565",
+      "hours": "Mon\u2013Fri 8:00 AM\u20135:00 PM (Where's My Ride lines open during trips)",
+      "bookingNotice": "Call your Medicaid health plan's ride broker >=2 business days ahead (5 days out-of-county)",
+      "eligibility": "Texas Medicaid Managed Care (STAR, STAR+PLUS, STAR Kids) members",
+      "services": "Superior (SafeRide 1-855-932-2318), UnitedHealthcare (1-888-462-6050), Molina (1-866-462-4857), Texas Children's (1-888-583-0110), Community Health Choice (1-844-572-8194), BCBSTX (1-866-824-1565), Driscoll (1-833-694-5881), El Paso Health (1-833-931-3844), Wellpoint STAR (1-833-721-8184)",
+      "url": "https://www.hhs.texas.gov/services/health/medicaid-chip/medicaid-chip-members/nonemergency-medical-transportation-program/health-plan-transportation-contact-information"
+    },
+    {
+      "id": "211-tx-rides",
+      "name": "2-1-1 Texas \u2014 Uninsured & Rural Medical Ride Referrals",
+      "category": "Medicaid MTP & Statewide",
+      "region": "Statewide",
+      "counties": [
+        "All 254 Texas Counties"
+      ],
+      "phone": "2-1-1",
+      "altPhone": "1-877-541-7905",
+      "hours": "24/7 Statewide (English & Spanish)",
+      "bookingNotice": "Call anytime for local county transit, senior rides, and charity gas/ride vouchers",
+      "eligibility": "Open to all uninsured, underinsured, and rural Texas residents (no Medicaid required)",
+      "services": "Connects callers to county rural transit, Area Agency on Aging senior rides, and faith-based/nonprofit medical transport programs",
+      "url": "https://www.211texas.org/guided-search/"
+    },
+    {
+      "id": "tx-health-help",
+      "name": "Texas Health Help \u2014 Free Rural Medical Ride Navigation (501c3)",
+      "category": "Medicaid MTP & Statewide",
+      "region": "Statewide",
+      "counties": [
+        "Rural & Underserved Texas (incl. Brazoria & Gulf Coast)"
+      ],
+      "phone": "(346) 699-7222",
+      "altPhone": "Free & confidential navigator line",
+      "hours": "1\u20132 business day navigator follow-up",
+      "bookingNotice": "Have appointment date/time, clinic address, and mobility needs ready",
+      "eligibility": "Free, confidential ride-booking help for uninsured, senior, disabled, or rural Texans",
+      "services": "Community navigators match callers to Medicaid MTP, rural county transit, senior ride programs, or clinic vouchers at $0 cost",
+      "url": "https://texashealthhelp.com/resources/transportation-help-texas"
+    },
+    {
+      "id": "brazos-transit",
+      "name": "Brazos Transit District (BTD) \u2014 Demand & Response",
+      "category": "Rural Transit",
+      "region": "East Texas",
+      "counties": [
+        "San Jacinto County",
+        "Leon County",
+        "Tyler County",
+        "Jasper County",
+        "Newton County",
+        "Polk County",
+        "Walker County",
+        "Montgomery County",
+        "Brazos County",
+        "Grimes County",
+        "Burleson County",
+        "Angelina County",
+        "Sabine County",
+        "Houston County"
+      ],
+      "phone": "(800) 272-0039",
+      "altPhone": "(979) 778-4480 | Lufkin: (936) 639-2641",
+      "hours": "Mon\u2013Fri daytime demand-response",
+      "bookingNotice": "Schedule 1 to 7 days in advance; Spanish assistance at (979) 778-0607",
+      "eligibility": "General public demand-response (covers San Jacinto, Leon & Newton zero-hospital deserts)",
+      "services": "Curb-to-curb ADA wheelchair-accessible public transit for medical clinics, pharmacies & county seats across Deep East TX & Brazos Valley",
+      "url": "https://www.btd.org/wp-content/uploads/2021/08/DRRiderGuide.pdf"
+    },
+    {
+      "id": "gobus-etcog",
+      "name": "GoBus Transit (East Texas Council of Governments \u2014 ETCOG)",
+      "category": "Rural Transit",
+      "region": "East Texas",
+      "counties": [
+        "Smith County",
+        "Gregg County",
+        "Cherokee County"
+      ],
+      "phone": "1-800-590-3371",
+      "altPhone": "(903) 215-8870",
+      "hours": "Mon\u2013Fri 6:30 AM\u20135:30 PM",
+      "bookingNotice": "Call dispatch or book online in advance; Tue/Thu trips into Tyler & Longview hubs",
+      "eligibility": "Open to the general public across 14 East Texas counties",
+      "services": "Rural curb-to-curb medical & community transit linking rural East Texas towns to Tyler & Longview safety-net clinics",
+      "url": "https://www.gobustransit.com/contact"
+    },
+    {
+      "id": "sett-setrpc",
+      "name": "South East Texas Transit (SETT \u2014 SETRPC)",
+      "category": "Rural Transit",
+      "region": "Coastal Bend & Gulf Coast",
+      "counties": [
+        "Hardin County",
+        "Jefferson County"
+      ],
+      "phone": "(409) 899-8444",
+      "altPhone": "SETRPC Transit Admin",
+      "hours": "Mon\u2013Fri 8:00 AM\u20134:00 PM",
+      "bookingNotice": "Call at least 24 hours in advance",
+      "eligibility": "Rural public curb-to-curb transit for Hardin & rural Western Jefferson counties ($1.00 in-county / $1.50 cross-county)",
+      "services": "Low-cost rural demand-response connecting Silsbee, Lumberton & rural Jefferson residents to Beaumont/Port Arthur clinics",
+      "url": "http://www.setrpc.org/wp-content/uploads/2018/02/Inventory-Report-FINAL.pdf"
+    },
+    {
+      "id": "colorado-valley-transit",
+      "name": "Colorado Valley Transit (CVT) \u2014 Waller County Demand Response",
+      "category": "Rural Transit",
+      "region": "Greater Houston",
+      "counties": [
+        "Waller County"
+      ],
+      "phone": "(800) 548-1068",
+      "altPhone": "(979) 732-6281",
+      "hours": "Transit Mon\u2013Fri 6:00 AM\u20136:00 PM (Office 8:00 AM\u20135:00 PM)",
+      "bookingNotice": "Call toll-free dispatch in advance to schedule medical rides",
+      "eligibility": "Public, senior & disability rural transit serving Waller County (Zero-Hospital Desert #17)",
+      "services": "Demand-response rural rides connecting Brookshire, Hempstead & Waller County residents to clinics and nearby regional hospitals",
+      "url": "http://gotransit.org/waller"
+    },
+    {
+      "id": "swart-transit",
+      "name": "Southwest Area Regional Transit District (SWART)",
+      "category": "Rural Transit",
+      "region": "South Texas",
+      "counties": [
+        "Zavala County",
+        "Kinney County",
+        "La Salle County",
+        "Dimmit County",
+        "Maverick County",
+        "Val Verde County"
+      ],
+      "phone": "(800) 499-1617",
+      "altPhone": "(830) 278-4155",
+      "hours": "Mon\u2013Fri 8:00 AM\u20135:00 PM",
+      "bookingNotice": "Call at least 24 hours (1 business day) in advance",
+      "eligibility": "General public door-to-door & paratransit across 8-county Middle Rio Grande area (covers Zavala, Kinney & La Salle zero-hospital deserts); $0 free Veterans rides",
+      "services": "Local and out-of-county non-emergency medical transportation, ADA paratransit, and senior rides (Crystal City, Eagle Pass, Uvalde, Del Rio)",
+      "url": "https://paseoswart.org/"
+    },
+    {
+      "id": "real-transit",
+      "name": "Rural Economic Assistance League \u2014 REAL Transit",
+      "category": "Rural Transit",
+      "region": "South Texas",
+      "counties": [
+        "Brooks County",
+        "Duval County",
+        "San Patricio County"
+      ],
+      "phone": "(361) 668-3158",
+      "altPhone": "Falfurrias: (361) 325-3625 | Sinton: (361) 364-0154",
+      "hours": "Mon\u2013Fri daytime demand-response",
+      "bookingNotice": "Schedule at least 24 hours in advance",
+      "eligibility": "Rural public transportation serving Brooks & Duval zero-hospital deserts plus Coastal Bend counties",
+      "services": "Demand-response medical and community rides connecting Falfurrias, Benavides, Alice & Sinton clinics",
+      "url": "https://www.txdot.gov/discover/texas-transit-agencies.html"
+    },
+    {
+      "id": "valley-metro-lrgvdc",
+      "name": "Valley Metro (LRGVDC) \u2014 RGV & Zapata Demand Response",
+      "category": "Rural Transit",
+      "region": "South Texas",
+      "counties": [
+        "Willacy County",
+        "Zapata County",
+        "Hidalgo County",
+        "Cameron County",
+        "Starr County"
+      ],
+      "phone": "1-800-574-8322",
+      "altPhone": "Willacy Office: (956) 689-3412",
+      "hours": "Mon\u2013Sat 6:00 AM\u20138:00 PM (Starr Mon\u2013Fri 7 AM\u20135 PM)",
+      "bookingNotice": "Requires 24-hour advance reservation for curb-to-curb demand-response",
+      "eligibility": "General public rural & regional transit covering Willacy & Zapata zero-hospital deserts plus Hidalgo, Cameron & Starr",
+      "services": "Curb-to-curb demand-response and regional RGV Metro Express routes linking rural colonias to Su Clinica, NCV & Gateway clinics",
+      "url": "https://www.lrgvdc.org/valleymetro.html"
+    },
+    {
+      "id": "trax-west-tx",
+      "name": "TRAX Rural Public Transportation (West Texas Opportunities)",
+      "category": "Rural Transit",
+      "region": "West Texas",
+      "counties": [
+        "Presidio County",
+        "Hudspeth County"
+      ],
+      "phone": "(855) 879-8729",
+      "altPhone": "855-TRY-TRAX (Marfa Office: 1412 W. Berlin St.)",
+      "hours": "Mon\u2013Fri daytime demand-response",
+      "bookingNotice": "Call toll-free in advance; fares confirmed by dispatch when booking",
+      "eligibility": "Public demand-response for anyone in Presidio County (Zero-Hospital Desert) & Big Bend / Far West TX",
+      "services": "Rural dial-a-ride transportation for medical appointments, pharmacies & regional hospital transfers in Presidio and Marfa",
+      "url": "https://projectamistad.org/wp-content/uploads/2026/09/Amistad_20Draft_20Final_20Plan_Vol1_Coordinated_20Plan_for_20public_20review.pdf.pdf"
+    },
+    {
+      "id": "panhandle-transit",
+      "name": "Panhandle Transit (Panhandle Community Services)",
+      "category": "Rural Transit",
+      "region": "Panhandle & Plains",
+      "counties": [
+        "Briscoe County",
+        "Donley County",
+        "Hall County",
+        "Potter County",
+        "Deaf Smith County",
+        "Childress County"
+      ],
+      "phone": "(800) 800-6162",
+      "altPhone": "(806) 372-2531",
+      "hours": "Dispatch Mon\u2013Fri 8:00 AM\u20135:00 PM",
+      "bookingNotice": "Call at least 24 hours in advance",
+      "eligibility": "Open to the general public across 26 Texas Panhandle counties (covers Briscoe, Donley & Hall zero-hospital deserts)",
+      "services": "Curb-to-curb demand-response public transit for medical visits, clinics & pharmacies across the Texas Panhandle",
+      "url": "https://www.pcsvcs.org/services/transit"
+    },
+    {
+      "id": "sharp-lines-rpmc",
+      "name": "SHARP Lines Rural Public Transportation (Rolling Plains Mgmt Corp.)",
+      "category": "Rural Transit",
+      "region": "Panhandle & Plains",
+      "counties": [
+        "Foard County",
+        "Hardeman County"
+      ],
+      "phone": "(800) 633-0852",
+      "altPhone": "(940) 684-1572 (Crowell Office)",
+      "hours": "Mon\u2013Fri 8:00 AM\u20135:00 PM",
+      "bookingNotice": "Call in advance; wheelchair-lift equipped vans & service animals welcome",
+      "eligibility": "Public & HHSC Medicaid NEMT transit across Foard (Zero-Hospital Desert), Hardeman, Cottle, Baylor & Wilbarger counties",
+      "services": "Demand-response rides to rural medical clinics, pharmacies & regional hospitals in Crowell, Quanah & Wichita Falls",
+      "url": "https://www.navigatelifetexas.org/en/services-groups-events/services/sharp-lines-rural-public-transportation"
+    },
+    {
+      "id": "spartan-spcaa",
+      "name": "SPARTAN Public Transportation (South Plains Community Action)",
+      "category": "Rural Transit",
+      "region": "Panhandle & Plains",
+      "counties": [
+        "Kent County",
+        "Hockley County",
+        "Dawson County",
+        "Floyd County"
+      ],
+      "phone": "(806) 894-3800",
+      "altPhone": "1105 W. Hwy 114, Levelland, TX 79336",
+      "hours": "Mon\u2013Fri daytime demand-response",
+      "bookingNotice": "Call dispatch in advance to schedule rural medical rides",
+      "eligibility": "Rural demand-response public transit serving Kent County (Zero-Hospital Desert) & South Plains communities",
+      "services": "Curb-to-curb rural transportation linking Levelland, Lamesa, Jayton & South Plains patients to FQHCs and regional hospitals",
+      "url": "https://members.swta.org/directory/FindStartsWith?term=%23%21"
+    },
+    {
+      "id": "tamu-mobile-telehealth",
+      "name": "Texas A&M Health Mobile Clinic & Telehealth Institute (Free/Rural Care)",
+      "category": "Mobile & Telehealth",
+      "region": "East Texas",
+      "counties": [
+        "Leon County",
+        "Houston County",
+        "Burleson County",
+        "Grimes County",
+        "Brazos County",
+        "Statewide (FarmHope)"
+      ],
+      "phone": "(979) 436-0582",
+      "altPhone": "Brazos Valley Mobile: (979) 436-0587 | Free Telehealth Counseling: (979) 436-0700 / (888) 522-8262",
+      "hours": "Scheduled rural mobile stops & remote telehealth appointments",
+      "bookingNotice": "Call to check Centerville (Leon Co. desert), Crockett/Grapeland (Houston Co.) & Brazos Valley mobile dates or free telehealth intake",
+      "eligibility": "Rural residents, uninsured/underinsured TVFC & Adult Safety Net vaccine patients, plus free counseling for Burleson/Grimes/Leon & TX farm/ag families (FarmHope)",
+      "services": "Mobile primary care, chronic diabetes & heart disease management, on-site labs, telehealth follow-ups, home visits & free telebehavioral health counseling",
+      "url": "https://health.tamu.edu/care/mobile-clinic/index.html"
+    }
+  ],
+  "county_transit_map": {
+    "San Jacinto County": {
+      "agency": "Brazos Transit District",
+      "phone": "(800) 272-0039",
+      "url": "https://www.btd.org/wp-content/uploads/2021/08/DRRiderGuide.pdf"
+    },
+    "Leon County": {
+      "agency": "Brazos Transit District",
+      "phone": "(800) 272-0039",
+      "url": "https://www.btd.org/wp-content/uploads/2021/08/DRRiderGuide.pdf"
+    },
+    "Tyler County": {
+      "agency": "Brazos Transit District",
+      "phone": "(800) 272-0039",
+      "url": "https://www.btd.org/wp-content/uploads/2021/08/DRRiderGuide.pdf"
+    },
+    "Jasper County": {
+      "agency": "Brazos Transit District",
+      "phone": "(800) 272-0039",
+      "url": "https://www.btd.org/wp-content/uploads/2021/08/DRRiderGuide.pdf"
+    },
+    "Newton County": {
+      "agency": "Brazos Transit District",
+      "phone": "(800) 272-0039",
+      "url": "https://www.btd.org/wp-content/uploads/2021/08/DRRiderGuide.pdf"
+    },
+    "Polk County": {
+      "agency": "Brazos Transit District",
+      "phone": "(800) 272-0039",
+      "url": "https://www.btd.org/wp-content/uploads/2021/08/DRRiderGuide.pdf"
+    },
+    "Walker County": {
+      "agency": "Brazos Transit District",
+      "phone": "(800) 272-0039",
+      "url": "https://www.btd.org/wp-content/uploads/2021/08/DRRiderGuide.pdf"
+    },
+    "Montgomery County": {
+      "agency": "Brazos Transit District",
+      "phone": "(800) 272-0039",
+      "url": "https://www.btd.org/wp-content/uploads/2021/08/DRRiderGuide.pdf"
+    },
+    "Brazos County": {
+      "agency": "Brazos Transit District",
+      "phone": "(800) 272-0039",
+      "url": "https://www.btd.org/wp-content/uploads/2021/08/DRRiderGuide.pdf"
+    },
+    "Grimes County": {
+      "agency": "Brazos Transit District",
+      "phone": "(800) 272-0039",
+      "url": "https://www.btd.org/wp-content/uploads/2021/08/DRRiderGuide.pdf"
+    },
+    "Burleson County": {
+      "agency": "Brazos Transit District",
+      "phone": "(800) 272-0039",
+      "url": "https://www.btd.org/wp-content/uploads/2021/08/DRRiderGuide.pdf"
+    },
+    "Angelina County": {
+      "agency": "Brazos Transit District",
+      "phone": "(800) 272-0039",
+      "url": "https://www.btd.org/wp-content/uploads/2021/08/DRRiderGuide.pdf"
+    },
+    "Sabine County": {
+      "agency": "Brazos Transit District",
+      "phone": "(800) 272-0039",
+      "url": "https://www.btd.org/wp-content/uploads/2021/08/DRRiderGuide.pdf"
+    },
+    "Houston County": {
+      "agency": "Brazos Transit District",
+      "phone": "(800) 272-0039",
+      "url": "https://www.btd.org/wp-content/uploads/2021/08/DRRiderGuide.pdf"
+    },
+    "Smith County": {
+      "agency": "GoBus Transit",
+      "phone": "1-800-590-3371",
+      "url": "https://www.gobustransit.com/contact"
+    },
+    "Gregg County": {
+      "agency": "GoBus Transit",
+      "phone": "1-800-590-3371",
+      "url": "https://www.gobustransit.com/contact"
+    },
+    "Cherokee County": {
+      "agency": "GoBus Transit",
+      "phone": "1-800-590-3371",
+      "url": "https://www.gobustransit.com/contact"
+    },
+    "Hardin County": {
+      "agency": "South East Texas Transit",
+      "phone": "(409) 899-8444",
+      "url": "http://www.setrpc.org/wp-content/uploads/2018/02/Inventory-Report-FINAL.pdf"
+    },
+    "Jefferson County": {
+      "agency": "South East Texas Transit",
+      "phone": "(409) 899-8444",
+      "url": "http://www.setrpc.org/wp-content/uploads/2018/02/Inventory-Report-FINAL.pdf"
+    },
+    "Waller County": {
+      "agency": "Colorado Valley Transit",
+      "phone": "(800) 548-1068",
+      "url": "http://gotransit.org/waller"
+    },
+    "Zavala County": {
+      "agency": "Southwest Area Regional Transit District",
+      "phone": "(800) 499-1617",
+      "url": "https://paseoswart.org/"
+    },
+    "Kinney County": {
+      "agency": "Southwest Area Regional Transit District",
+      "phone": "(800) 499-1617",
+      "url": "https://paseoswart.org/"
+    },
+    "La Salle County": {
+      "agency": "Southwest Area Regional Transit District",
+      "phone": "(800) 499-1617",
+      "url": "https://paseoswart.org/"
+    },
+    "Dimmit County": {
+      "agency": "Southwest Area Regional Transit District",
+      "phone": "(800) 499-1617",
+      "url": "https://paseoswart.org/"
+    },
+    "Maverick County": {
+      "agency": "Southwest Area Regional Transit District",
+      "phone": "(800) 499-1617",
+      "url": "https://paseoswart.org/"
+    },
+    "Val Verde County": {
+      "agency": "Southwest Area Regional Transit District",
+      "phone": "(800) 499-1617",
+      "url": "https://paseoswart.org/"
+    },
+    "Brooks County": {
+      "agency": "REAL Transit",
+      "phone": "(361) 668-3158",
+      "url": "https://www.txdot.gov/discover/texas-transit-agencies.html"
+    },
+    "Duval County": {
+      "agency": "REAL Transit",
+      "phone": "(361) 668-3158",
+      "url": "https://www.txdot.gov/discover/texas-transit-agencies.html"
+    },
+    "San Patricio County": {
+      "agency": "REAL Transit",
+      "phone": "(361) 668-3158",
+      "url": "https://www.txdot.gov/discover/texas-transit-agencies.html"
+    },
+    "Willacy County": {
+      "agency": "Valley Metro",
+      "phone": "1-800-574-8322",
+      "url": "https://www.lrgvdc.org/valleymetro.html"
+    },
+    "Zapata County": {
+      "agency": "Valley Metro",
+      "phone": "1-800-574-8322",
+      "url": "https://www.lrgvdc.org/valleymetro.html"
+    },
+    "Hidalgo County": {
+      "agency": "Valley Metro",
+      "phone": "1-800-574-8322",
+      "url": "https://www.lrgvdc.org/valleymetro.html"
+    },
+    "Cameron County": {
+      "agency": "Valley Metro",
+      "phone": "1-800-574-8322",
+      "url": "https://www.lrgvdc.org/valleymetro.html"
+    },
+    "Starr County": {
+      "agency": "Valley Metro",
+      "phone": "1-800-574-8322",
+      "url": "https://www.lrgvdc.org/valleymetro.html"
+    },
+    "Presidio County": {
+      "agency": "TRAX Rural Public Transportation",
+      "phone": "(855) 879-8729",
+      "url": "https://projectamistad.org/wp-content/uploads/2026/09/Amistad_20Draft_20Final_20Plan_Vol1_Coordinated_20Plan_for_20public_20review.pdf.pdf"
+    },
+    "Hudspeth County": {
+      "agency": "TRAX Rural Public Transportation",
+      "phone": "(855) 879-8729",
+      "url": "https://projectamistad.org/wp-content/uploads/2026/09/Amistad_20Draft_20Final_20Plan_Vol1_Coordinated_20Plan_for_20public_20review.pdf.pdf"
+    },
+    "Briscoe County": {
+      "agency": "Panhandle Transit",
+      "phone": "(800) 800-6162",
+      "url": "https://www.pcsvcs.org/services/transit"
+    },
+    "Donley County": {
+      "agency": "Panhandle Transit",
+      "phone": "(800) 800-6162",
+      "url": "https://www.pcsvcs.org/services/transit"
+    },
+    "Hall County": {
+      "agency": "Panhandle Transit",
+      "phone": "(800) 800-6162",
+      "url": "https://www.pcsvcs.org/services/transit"
+    },
+    "Potter County": {
+      "agency": "Panhandle Transit",
+      "phone": "(800) 800-6162",
+      "url": "https://www.pcsvcs.org/services/transit"
+    },
+    "Deaf Smith County": {
+      "agency": "Panhandle Transit",
+      "phone": "(800) 800-6162",
+      "url": "https://www.pcsvcs.org/services/transit"
+    },
+    "Childress County": {
+      "agency": "Panhandle Transit",
+      "phone": "(800) 800-6162",
+      "url": "https://www.pcsvcs.org/services/transit"
+    },
+    "Foard County": {
+      "agency": "SHARP Lines Rural Public Transportation",
+      "phone": "(800) 633-0852",
+      "url": "https://www.navigatelifetexas.org/en/services-groups-events/services/sharp-lines-rural-public-transportation"
+    },
+    "Hardeman County": {
+      "agency": "SHARP Lines Rural Public Transportation",
+      "phone": "(800) 633-0852",
+      "url": "https://www.navigatelifetexas.org/en/services-groups-events/services/sharp-lines-rural-public-transportation"
+    },
+    "Kent County": {
+      "agency": "SPARTAN Public Transportation",
+      "phone": "(806) 894-3800",
+      "url": "https://members.swta.org/directory/FindStartsWith?term=%23%21"
+    },
+    "Hockley County": {
+      "agency": "SPARTAN Public Transportation",
+      "phone": "(806) 894-3800",
+      "url": "https://members.swta.org/directory/FindStartsWith?term=%23%21"
+    },
+    "Dawson County": {
+      "agency": "SPARTAN Public Transportation",
+      "phone": "(806) 894-3800",
+      "url": "https://members.swta.org/directory/FindStartsWith?term=%23%21"
+    },
+    "Floyd County": {
+      "agency": "SPARTAN Public Transportation",
+      "phone": "(806) 894-3800",
+      "url": "https://members.swta.org/directory/FindStartsWith?term=%23%21"
+    }
+  }
+}

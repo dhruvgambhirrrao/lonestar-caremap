@@ -1,0 +1,42 @@
+{
+  "dataset_id": "texas_disaster_medical_shelter_stear_dialysis_sprint110",
+  "sprint": 110,
+  "release_candidate": "v12.0-rc10",
+  "generated_date": "2026-12-27",
+  "title": "Texas Rural Disaster, Hurricane & Extreme-Heat Medical Shelter Preparedness Layer (STEAR & ESRD Network 14)",
+  "programs": [
+    {
+      "program_id": "tdem_stear",
+      "name": "State of Texas Emergency Assistance Registry (STEAR)",
+      "agency": "Texas Division of Emergency Management (TDEM)",
+      "cost": "Free for individuals and local governments",
+      "who_should_register": [
+        "People with disabilities",
+        "Medically fragile individuals requiring additional medical assistance during emergencies",
+        "People with limited mobility or communication barriers",
+        "Individuals needing evacuation transportation or personal care assistance"
+      ],
+      "registration_channels": {
+        "online_portal": "https://stear.texas.gov/",
+        "phone": "2-1-1 (or video telephone relay at 877-541-7905)",
+        "tdem_support_phones": ["512-424-2208", "512-913-2353"],
+        "email": "stear@tdem.texas.gov"
+      },
+      "renewal_policy": "Information is retained for 1 year; registrants must re-register annually or update via 2-1-1 if moving.",
+      "important_disclaimer": "Registering in STEAR informs local emergency planners and responders but does not guarantee receipt of a specific service during an emergency.",
+      "source_urls": [
+        "https://www.tdem.texas.gov/response/state-of-texas-emergency-assistance-registry",
+        "https://stear.texas.gov/"
+      ]
+    },
+    {
+      "program_id": "esrd_network_14_texas",
+      "name": "ESRD Network 14 — Texas Emergency Dialysis Support Hotline",
+      "scope": "Emergency backup dialysis chair coordination for Texas kidney-failure patients displaced by hurricanes, grid outages, or extreme heatwaves",
+      "hotline": "877-886-4435",
+      "source_urls": [
+        "https://www.cms.gov/newsroom/press-releases/cms-offers-comprehensive-support-louisiana-texas-hurricane-laura"
+      ]
+    }
+  ]
+}

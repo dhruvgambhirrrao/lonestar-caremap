@@ -1,0 +1,29 @@
+{
+  "dataset_id": "texas_dshs_diabetes_prevention_dpp_sprint129",
+  "sprint": 129,
+  "release_candidate": "v14.0-rc7",
+  "generated_date": "2026-12-27",
+  "title": "Texas DSHS Diabetes Prevention and Control Program & CDC National DPP Layer",
+  "texas_burden_metrics": {
+    "adults_with_prediabetes": "More than 2 million Texas adults",
+    "adults_with_type_2_diabetes": "Over 2.5 million Texas adults",
+    "dpp_risk_reduction": "Up to 58% reduction in Type 2 diabetes risk through CDC-recognized National DPP lifestyle change programs (in-person or online); 5–7% weight loss reduces risk by 50%"
+  },
+  "dshs_funded_regional_hubs": [
+    { "organization": "UT Health Science Center at Tyler (UT Health-Tyler)", "counties": "Camp, Cherokee, Smith, and Wood counties" },
+    { "organization": "Northeast Texas Public Health District", "counties": "Smith and Wood counties" },
+    { "organization": "UTHealth Houston", "counties": "Greater Houston area and South Texas" },
+    { "organization": "UTMB", "counties": "Galveston County and Greater Houston area" },
+    { "organization": "City of El Paso Health Department", "counties": "El Paso County" },
+    { "organization": "City of Laredo Health Department", "counties": "Webb County" },
+    { "organization": "City of San Antonio Metropolitan Health District", "counties": "Bexar County" },
+    { "organization": "City of Houston Health Department", "counties": "Harris County" }
+  ],
+  "contact_email": "diabetes@dshs.texas.gov",
+  "source_urls": [
+    "https://www.dshs.texas.gov/diabetes/prevention",
+    "https://www.dshs.texas.gov/prediabetes",
+    "https://www.dshs.texas.gov/diabetes/about-diabetes-prevention-control-program",
+    "https://www.dshs.texas.gov/sites/default/files/txdiabetes/PDF/prediabtes%20brochure.pdf"
+  ]
+}

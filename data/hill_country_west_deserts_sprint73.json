@@ -1,0 +1,65 @@
+{
+  "metadata": {
+    "sprint": 73,
+    "version": "v10.0-rc1",
+    "title": "Hill Country Rim & West Texas Frontier Deserts",
+    "status": "Commit-Ready Staged JSON",
+    "new_clinics_count": 3,
+    "new_counties": [
+      "Menard County",
+      "Real County",
+      "Jeff Davis County"
+    ],
+    "new_deserts": [
+      {
+        "county": "Real County",
+        "desert_number": 37,
+        "verification_url": "https://rhtcompass.com/tx/counties/real"
+      }
+    ]
+  },
+  "clinics": [
+    {
+      "name": "Frontera Healthcare Network — Menard Clinic",
+      "county": "Menard County",
+      "region": "Permian Basin & Concho Valley",
+      "type": "FQHC",
+      "address": "119 S. Ellis St., Menard, TX 76859",
+      "phone": "(325) 396-4612",
+      "hours": "Mon–Tue & Thu 8:00 AM–5:00 PM; Wed 7:00 AM–5:00 PM; Fri 8:00 AM–4:00 PM (lunch 12:00–1:00 PM)",
+      "eligibility": "501(c)(3) HRSA FQHC with Sliding Fee Discount Program; bilingual English/Spanish; Medicaid & Medicare",
+      "services": ["Primary Care", "Family Medicine", "Pediatrics", "Preventive Care", "Chronic Care"],
+      "lat": 30.9177,
+      "lng": -99.7867,
+      "url": "https://www.fronterahcn.org/menard-clinic"
+    },
+    {
+      "name": "Rolling Hills Health (Community Health Development, Inc. — Leakey)",
+      "county": "Real County",
+      "region": "Central Texas",
+      "type": "FQHC",
+      "address": "140 W. Ranch Rd. 337, Leakey, TX 78873",
+      "phone": "(830) 232-6985",
+      "hours": "Mon–Tue & Thu–Fri 8:00 AM–5:00 PM; Wed 9:00 AM–6:00 PM (on-site pharmacy same hours)",
+      "eligibility": "HRSA FQHC Sliding Fee Discounts up to 200% FPL serving Real County (Zero-Hospital Desert #37); Medicaid, CHIP & Se Habla Español",
+      "services": ["Primary Care", "On-Site Pharmacy", "After-Hours Nurse Line", "Preventive Care", "Chronic Care"],
+      "lat": 29.7279,
+      "lng": -99.7634,
+      "url": "https://chdi4health.org/rolling-hills-health/"
+    },
+    {
+      "name": "Fort Davis Family Practice PA",
+      "county": "Jeff Davis County",
+      "region": "West Texas",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "1 Memorial Sq., Ste. 792, Fort Davis, TX 79734",
+      "phone": "(432) 426-3217",
+      "hours": "Mon–Fri 8:00 AM–5:00 PM",
+      "eligibility": "Frontier family medicine practice serving Jeff Davis County; English & Spanish spoken",
+      "services": ["Primary Care", "Family Medicine", "Preventive Care", "Chronic Disease Management"],
+      "lat": 30.5882,
+      "lng": -103.8946,
+      "url": "https://doctors.wellmedhealthcare.com/locations/details/6016"
+    }
+  ]
+}

@@ -1,0 +1,66 @@
+{
+  "metadata": {
+    "dataset_id": "texas_rural_340b_pharmacy_pap_layer_sprint160",
+    "title": "Texas Rural Pharmacy Deserts, HRSA 340B Drug Pricing & Prescription Assistance Programs (PAP) Layer",
+    "sprint": 160,
+    "release_candidate": "v17.0-rc8",
+    "geographic_scope": "Statewide Texas (rural safety-net pharmacies, FQHCs, CAHs, and uninsured patients)",
+    "last_verified": "2026-12-27",
+    "pii_contained": false,
+    "sources": [
+      {
+        "name": "HRSA — 340B Drug Pricing Program Eligibility & Registration",
+        "url": "https://www.hrsa.gov/opa/eligibility-and-registration"
+      },
+      {
+        "name": "Texas HHSC — Texas Cares Rx (Patient Assistance Program Navigators)",
+        "url": "https://www.hhs.texas.gov/services/financial/texas-cares-rx"
+      },
+      {
+        "name": "Texas A&M AgriLife Healthy Texas — Medication Assistance Program (MAP)",
+        "url": "https://healthytexas.tamu.edu/medication-assistance-2/"
+      }
+    ]
+  },
+  "programs": [
+    {
+      "id": "hrsa_340b_program",
+      "name": "HRSA 340B Drug Pricing Program",
+      "statutory_authority": "Section 340B(a)(4) of the Public Health Service Act",
+      "eligible_covered_entities": [
+        "Federally Qualified Health Centers (award recipients, look-alikes, Tribal and urban Indian health centers)",
+        "Ryan White HIV/AIDS Program grantees",
+        "Safety-net hospitals (Critical Access Hospitals, Disproportionate Share Hospitals, Rural Referral Centers, Sole Community Hospitals, Children's Hospitals, Freestanding Cancer Hospitals)",
+        "Specialized clinics (Title X family planning, STD, TB, Black Lung, and comprehensive hemophilia diagnostic treatment centers)"
+      ],
+      "compliance_requirement": "Covered entities must recertify eligibility annually in HRSA 340B OPAIS.",
+      "source_url": "https://www.hrsa.gov/opa/eligibility-and-registration"
+    },
+    {
+      "id": "texas_cares_rx",
+      "name": "Texas Cares Rx",
+      "administering_agency": "Texas Health and Human Services Commission (HHSC)",
+      "service_description": "Statewide network of volunteer Navigators connecting uninsured Texans who cannot afford medications to pharmaceutical manufacturer and nonprofit Patient Assistance Programs (PAPs) for low-cost or no-cost prescriptions.",
+      "general_eligibility": "Typically requires U.S. residency and lack of health insurance; specific income guidelines vary by manufacturer PAP.",
+      "source_url": "https://www.hhs.texas.gov/services/financial/texas-cares-rx"
+    },
+    {
+      "id": "healthy_texas_map",
+      "name": "Healthy Texas Medication Assistance Program (MAP)",
+      "administering_institution": "Texas A&M AgriLife Extension / Healthy Texas",
+      "service_description": "Provides 90-day supplies of free or low-cost maintenance medications (diabetes, high blood pressure, cholesterol, respiratory illness, mental health, and other chronic conditions) with refill coordination and no cap on the number of covered medications.",
+      "who_is_served": [
+        "Uninsured or underinsured Texans of all ages",
+        "Medicare Part D recipients in the coverage gap"
+      ],
+      "required_documents": [
+        "State-issued photo ID or driver's license",
+        "Social Security card",
+        "Proof of income (recent tax return, paycheck stubs, or Social Security award letter)",
+        "Prescribing physician"
+      ],
+      "contact_phones": ["1-866-524-1408", "956-668-6300"],
+      "source_url": "https://healthytexas.tamu.edu/medication-assistance-2/"
+    }
+  ]
+}

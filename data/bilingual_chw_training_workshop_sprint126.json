@@ -1,0 +1,19 @@
+{
+  "dataset_id": "bilingual_chw_training_workshop_sprint126",
+  "sprint": 126,
+  "release_candidate": "v14.0-rc4",
+  "generated_date": "2026-12-27",
+  "title": "Bilingual (EN/ES) Community Health Worker (CHW) & Promotora LoneStar CareMap Field Training Workshop",
+  "duration_minutes": 60,
+  "target_audience": "Texas DSHS-certified CHWs, Promotoras, rural librarians, church health ministries, and AHEC student navigators",
+  "slide_curriculum": [
+    { "slide": 1, "minutes": 5, "title_en": "Welcome & Texas 254-County Care Desert Overview", "title_es": "Bienvenida y Panorama de los 254 Condados de Texas" },
+    { "slide": 2, "minutes": 8, "title_en": "Offline Mobile Setup (PWA on 3G Phones, Zero-PII Privacy)", "title_es": "Configuración Móvil Sin Conexión (PWA y Cero Datos Personales)" },
+    { "slide": 3, "minutes": 10, "title_en": "Hands-On Lab 1: Finding Sliding-Fee FQHCs, Dental Schools & 340B Rx", "title_es": "Práctica 1: Clínicas de Tarifa Variable, Escuelas Dentales y Medicinas 340B" },
+    { "slide": 4, "minutes": 10, "title_en": "Hands-On Lab 2: Running the 5-Question Zero-PII Eligibility Screener", "title_es": "Práctica 2: Uso del Evaluador de Elegibilidad Sin Datos Personales" },
+    { "slide": 5, "minutes": 8, "title_en": "Maternal, Pediatric & Cancer Pathways (CHIP Perinatal, THSteps, BCCS, WIC)", "title_es": "Rutas Maternas, Pediátricas y de Cáncer (CHIP Perinatal, THSteps, BCCS, WIC)" },
+    { "slide": 6, "minutes": 7, "title_en": "Crisis, SUD & Disaster Readiness (9-8-8, OSAR, STEAR & Dialysis 877-886-4435)", "title_es": "Crisis, OSAR y Preparación ante Desastres (9-8-8, STEAR y Diálisis)" },
+    { "slide": 7, "minutes": 7, "title_en": "Solving Last-Mile Barriers: NEMT Rides (877-MED-TRIP), Food Banks & Legal Aid", "title_es": "Superando Barreras: Transporte NEMT, Bancos de Alimentos y Ayuda Legal" },
+    { "slide": 8, "minutes": 5, "title_en": "Printing Bilingual County One-Pagers & Feedback Loop", "title_es": "Impresión de Guías Bilingües por Condado y Retroalimentación" }
+  ]
+}

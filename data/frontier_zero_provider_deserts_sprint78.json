@@ -1,0 +1,92 @@
+{
+  "sprint": "Sprint 78",
+  "release_tag": "v10.0-rc6",
+  "region": "Frontier & Zero-Provider Texas Care Deserts",
+  "verified_date": "2026-12-26",
+  "new_counties": ["Kenedy", "Roberts", "Coke", "Glasscock", "Loving", "Borden"],
+  "zero_hospital_deserts": [
+    {
+      "desert_number": 40,
+      "county": "Kenedy",
+      "state": "TX",
+      "population": 350,
+      "svi": 0.67,
+      "uninsured_pct": 35.8,
+      "local_providers": 0,
+      "nearest_hospital_note": "44.5 miles away in Kleberg County",
+      "nearest_safety_net_clinic": "Community Action Corporation of South Texas — Kingsville",
+      "source_url": "https://rhtcompass.com/tx/counties/kenedy"
+    },
+    {
+      "desert_number": 41,
+      "county": "Roberts",
+      "state": "TX",
+      "population": 827,
+      "svi": 0.06,
+      "uninsured_pct": 9.5,
+      "hpsa": ["Primary Care", "Dental", "Mental Health"],
+      "source_url": "https://rhtcompass.com/tx/counties/roberts"
+    },
+    {
+      "desert_number": 42,
+      "county": "Coke",
+      "state": "TX",
+      "population": 3285,
+      "svi": 0.64,
+      "hpsa": ["Primary Care", "Mental Health"],
+      "nearest_safety_net_clinic": "La Esperanza Clinic — San Angelo",
+      "source_url": "https://rhtcompass.com/tx/counties/coke"
+    },
+    {
+      "desert_number": 43,
+      "county": "Glasscock",
+      "state": "TX",
+      "population": 1116,
+      "svi": 0.28,
+      "hpsa": ["Primary Care", "Mental Health"],
+      "source_url": "https://rhtcompass.com/tx/counties/glasscock"
+    },
+    {
+      "desert_number": 44,
+      "county": "Loving",
+      "state": "TX",
+      "population": 64,
+      "svi": 0.44,
+      "hpsa": ["Primary Care", "Mental Health"],
+      "source_url": "https://rhtcompass.com/tx/counties/loving"
+    },
+    {
+      "desert_number": 45,
+      "county": "Borden",
+      "state": "TX",
+      "population": 631,
+      "svi": 0.03,
+      "hpsa": ["Primary Care", "Mental Health"],
+      "source_url": "https://rhtcompass.com/tx/counties/borden"
+    }
+  ],
+  "regional_hub_clinics": [
+    {
+      "name": "Community Action Corporation of South Texas — Kingsville",
+      "type": "FQHC (Regional Hub Serving Kenedy County Desert)",
+      "county": "Kleberg",
+      "serves_desert_counties": ["Kenedy"],
+      "address": "1311 E. General Cavazos Blvd., Ste. 303 & Ste. C, Kingsville, TX 78363",
+      "phone": "(361) 592-3237",
+      "hours": "Family/Dental: Mon–Fri 8:00 AM–12:00 PM, 1:00 PM–5:00 PM (3rd Sat 8:00 AM–12:00 PM); Pediatric: Mon–Fri 8:00 AM–5:00 PM",
+      "sliding_fee_and_pharmacy": "Sliding-fee FQHC; uninsured/underinsured enrolled patients qualify for discounted 340B prescriptions via Enrollment Office (361) 664-1417 opt. #6",
+      "official_url": "https://cacost.org/programs/fqhc/"
+    },
+    {
+      "name": "La Esperanza Clinic — San Angelo (Lake View & West)",
+      "type": "FQHC (Regional Concho Valley Hub Serving Coke County Desert)",
+      "county": "Tom Green",
+      "serves_desert_counties": ["Coke"],
+      "address": "35 E. 31st St., San Angelo, TX (Lake View) / 34 Buick St., San Angelo, TX (West)",
+      "phone": "(325) 658-5339",
+      "hours": "Mon–Fri 8:00 AM–5:00 PM",
+      "sliding_fee_and_pharmacy": "Sliding Fee Scale based on household size and income (proof of income required); free Medicaid/Medicare/insurance enrollment assistance",
+      "official_url": "https://www.esperanzahealth.org/faq/sliding-fee-scale"
+    }
+  ]
+}

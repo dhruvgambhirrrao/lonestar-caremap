@@ -1,0 +1,20 @@
+{
+  "sprint": "Sprint 95",
+  "release_tag": "v11.0-rc8",
+  "module": "Rural Telehealth & Broadband Connectivity Gap Layer (Texas BEAD Overlay)",
+  "verified_date": "2026-12-26",
+  "texas_bead_program_status": {
+    "agency": "Texas Broadband Development Office (BDO), Texas Comptroller of Public Accounts",
+    "total_federal_allocation": "Up to $3.3 billion (Infrastructure Investment and Jobs Act)",
+    "final_proposal_approved_date": "2025-12-04",
+    "initial_award_scope": "~$1.26 billion federal BEAD + $177 million Texas Match Assistance Funding connecting >245,000 eligible locations statewide",
+    "post_award_change_approved_date": "2026-10-15",
+    "updated_award_scope": "$1.25 billion BEAD federal funding + $179 million state match funds expanding awards to additional eligible locations and Community Anchor Institutions (CAIs)",
+    "progress_map_launch": "Early 2027 (BEAD Location Progress Map)",
+    "source_url": "https://comptroller.texas.gov/programs/broadband/funding/bead/"
+  },
+  "telehealth_overlay_implications": [
+    "Prioritize audio-only telehealth and offline/printable pocket care cards in zero-hospital frontier counties awaiting BEAD infrastructure buildout (2026–2029).",
+    "Track BEAD Community Anchor Institution (CAI) awards to rural clinics, county courthouses, and public libraries as local telehealth access hubs."
+  ]
+}

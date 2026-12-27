@@ -1,0 +1,39 @@
+{
+  "dataset_id": "texas_hhsc_home_visiting_nfp_sprint134",
+  "sprint": 134,
+  "release_candidate": "v15.0-rc2",
+  "generated_date": "2026-12-27",
+  "title": "Texas Rural Maternal & Infant Home-Visiting Network (Nurse-Family Partnership & Texas Home Visiting)",
+  "programs": [
+    {
+      "program_id": "tx_nfp",
+      "name": "Texas Nurse-Family Partnership (NFP)",
+      "agency": "Texas HHSC Family Support Services (FSS)",
+      "eligibility": "Free, voluntary nurse home visiting for first-time, low-income mothers enrolled by their 28th week of pregnancy through the child's 2nd birthday.",
+      "fy2026_metrics": {
+        "counties_served": 28,
+        "community_grantees": 14,
+        "annual_budget": "$17,870,746",
+        "target_families_annually": 3045
+      },
+      "source_urls": [
+        "https://fss.hhs.texas.gov/programs/texas-nurse-family-partnership"
+      ]
+    },
+    {
+      "program_id": "tx_home_visiting",
+      "name": "Texas Home Visiting (THV)",
+      "agency": "Texas HHSC Family Support Services (FSS)",
+      "eligibility": "Expecting parents and primary caregivers of children age 0–5 (until 6th birthday or start of kindergarten, whichever occurs first) residing in a service delivery county.",
+      "fy2026_metrics": {
+        "counties_served": 58,
+        "grantees_and_subgrantees": "36 grantees and 19 subgrantees",
+        "annual_budget": "$41,378,772",
+        "target_families_annually": 9740
+      },
+      "source_urls": [
+        "https://fss.hhs.texas.gov/programs/texas-home-visiting"
+      ]
+    }
+  ]
+}

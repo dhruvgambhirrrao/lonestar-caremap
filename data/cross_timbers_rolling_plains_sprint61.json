@@ -1,0 +1,86 @@
+{
+  "metadata": {
+    "sprint": 61,
+    "version": "v8.4",
+    "title": "Cross Timbers & Rolling Plains Frontier Expansion",
+    "status": "Commit-Ready Staged JSON",
+    "new_clinics_count": 5,
+    "new_counties": [
+      "Baylor County",
+      "Throckmorton County",
+      "Stonewall County"
+    ]
+  },
+  "clinics": [
+    {
+      "name": "Seymour Hospital Rural Health Clinic",
+      "county": "Baylor County",
+      "region": "North Texas",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "201 N. Stadium Dr., Seymour, TX 76380",
+      "phone": "(940) 889-5583",
+      "hours": "Mon–Fri 8:00 AM–5:00 PM",
+      "eligibility": "Hospital-affiliated Rural Health Clinic; Medicaid, Medicare & rural self-pay accepted",
+      "services": ["Primary Care", "Family Medicine", "Preventive Care", "On-Site Pharmacy"],
+      "lat": 33.5887,
+      "lng": -99.2606,
+      "url": "https://seymourhospital.com/departments/rural-health-clinic/"
+    },
+    {
+      "name": "Throckmorton Rural Health Clinic (TCMH)",
+      "county": "Throckmorton County",
+      "region": "North Texas",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "802 N. Minter Ave., Throckmorton, TX 76483",
+      "phone": "(940) 849-2471",
+      "hours": "Mon–Fri 8:00 AM–5:00 PM",
+      "eligibility": "Critical Access Hospital Rural Health Clinic; Medicaid, Medicare & uninsured self-pay",
+      "services": ["Primary Care", "Family Medicine", "Acute Care", "Chronic Care"],
+      "lat": 33.1787,
+      "lng": -99.1779,
+      "url": "https://www.throckmortonhospital.com/"
+    },
+    {
+      "name": "Stonewall Rural Health Clinic (Stonewall Memorial)",
+      "county": "Stonewall County",
+      "region": "Permian Basin & Concho Valley",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "819 N. Broadway St., Aspermont, TX 79502",
+      "phone": "(940) 989-3551",
+      "hours": "Mon & Wed–Fri 8:00 AM–5:00 PM; Tue 8:00 AM–5:30 PM; Sat 8:00 AM–12:00 PM",
+      "eligibility": "Medicare-certified Rural Health Clinic with Saturday morning hours; Medicaid, Medicare & self-pay",
+      "services": ["Primary Care", "Family Medicine", "Preventive Care", "Saturday Clinic"],
+      "lat": 33.1404,
+      "lng": -100.2282,
+      "url": "https://www.stonewallhospital.org/rural-health-clinics/stonewall-rural-health-clinic/"
+    },
+    {
+      "name": "AccelHealth (Cross Timbers) — De Leon Clinic",
+      "county": "Comanche County",
+      "region": "Central Texas",
+      "type": "FQHC",
+      "address": "1100 W. Reynosa St., De Leon, TX 76444",
+      "phone": "(254) 893-5895",
+      "hours": "Mon & Wed–Fri 7:30 AM–5:30 PM; Tue 7:30 AM–7:00 PM",
+      "eligibility": "HRSA FQHC Sliding Fee Scale for low-income & uninsured families; Medicaid/CHIP accepted",
+      "services": ["Primary Care", "Pediatrics", "Dental", "Behavioral Health", "Immunizations"],
+      "lat": 32.1093,
+      "lng": -98.5376,
+      "url": "https://crosstimbersinc.org/application-for-sliding-fee/"
+    },
+    {
+      "name": "AccelHealth (Cross Timbers) — Stephenville Clinic",
+      "county": "Erath County",
+      "region": "North Texas",
+      "type": "FQHC",
+      "address": "135 River North Blvd., Stephenville, TX 76401",
+      "phone": "(254) 965-2810",
+      "hours": "Mon & Wed–Fri 7:30 AM–5:30 PM; Tue 7:30 AM–7:00 PM",
+      "eligibility": "HRSA FQHC Sliding Fee Scale; uninsured, Medicaid, CHIP & Medicare accepted",
+      "services": ["Primary Care", "Pediatrics", "Dental", "Behavioral Health", "Chronic Care"],
+      "lat": 32.2207,
+      "lng": -98.2023,
+      "url": "https://crosstimbersinc.org/application-for-sliding-fee/"
+    }
+  ]
+}

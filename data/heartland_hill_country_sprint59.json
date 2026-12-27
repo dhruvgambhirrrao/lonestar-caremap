@@ -1,0 +1,100 @@
+{
+  "metadata": {
+    "sprint": 59,
+    "version": "v8.2",
+    "title": "Hill Country West & Heartland Rural Corridor Expansion",
+    "status": "Commit-Ready Staged JSON",
+    "new_clinics_count": 6,
+    "new_counties": [
+      "Runnels County",
+      "Coleman County",
+      "Mills County"
+    ]
+  },
+  "clinics": [
+    {
+      "name": "Ballinger Hospital Clinic (RHC)",
+      "county": "Runnels County",
+      "region": "Permian Basin & Concho Valley",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "2001 Hutchings Ave., Ste. C, Ballinger, TX 76821",
+      "phone": "(325) 365-5737",
+      "hours": "Mon–Thu 8:00 AM–6:30 PM; Fri 8:00 AM–5:00 PM; Sat 8:00 AM–12:00 PM",
+      "eligibility": "Medicare-certified RHC (Ballinger Memorial Hospital District); Vaccines for Children, Medicaid, Medicare & self-pay",
+      "services": ["Primary Care", "Urgent Care", "Immunizations", "X-Ray", "Chronic Care"],
+      "lat": 31.7382,
+      "lng": -99.9473,
+      "url": "https://www.uborahealth.com/clinics/ballinger-hospital-clinic-458867"
+    },
+    {
+      "name": "Coleman Medical Associates (RHC)",
+      "county": "Coleman County",
+      "region": "Central Texas",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "310 S. Pecos St., Bldg. C, Coleman, TX 76834",
+      "phone": "(325) 625-3533",
+      "hours": "Mon–Fri 8:00 AM–5:00 PM",
+      "eligibility": "Medicare-certified RHC affiliated with Coleman County Medical Center; Medicaid, Medicare & self-pay",
+      "services": ["Primary Care", "Family Medicine", "Chronic Disease Management", "Preventive Care"],
+      "lat": 31.829,
+      "lng": -99.4234,
+      "url": "https://assets.app.uborahealth.com/resources/rural_health_clinic/brochures/coleman-medical-associates-673402.pdf"
+    },
+    {
+      "name": "Family Practice Clinic of Mills County (RHC)",
+      "county": "Mills County",
+      "region": "Central Texas",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "1501 W. Front St., Goldthwaite, TX 76844",
+      "phone": "(325) 648-2850",
+      "hours": "Mon 8:00 AM–7:00 PM; Tue–Fri 8:00 AM–5:00 PM",
+      "eligibility": "Medicare-certified RHC (Hamilton Healthcare System); Medicaid, Medicare & rural self-pay accepted",
+      "services": ["Primary Care", "Family Medicine", "Preventive Care", "Chronic Care"],
+      "lat": 31.4496,
+      "lng": -98.5703,
+      "url": "https://hamiltonhospital.org/fpc-of-mills-county/"
+    },
+    {
+      "name": "Family Practice Rural Health Clinic — Hamilton",
+      "county": "Hamilton County",
+      "region": "Central Texas",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "303 N. Brown St., Hamilton, TX 76531",
+      "phone": "(254) 386-1700",
+      "hours": "Mon–Thu 7:00 AM–7:00 PM; Fri 7:00 AM–5:00 PM",
+      "eligibility": "Hamilton Healthcare System RHC; extended 12-hour weekday hours; Medicaid, Medicare & counseling",
+      "services": ["Family Medicine", "Pediatrics", "Behavioral Health", "Immunizations", "Minor Emergency"],
+      "lat": 31.7038,
+      "lng": -98.1239,
+      "url": "https://hamiltonhospital.org/rural-health-clinic/"
+    },
+    {
+      "name": "Hamilton Healthcare System — Hico Clinic (RHC)",
+      "county": "Hamilton County",
+      "region": "Central Texas",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "104 Walnut St., Hico, TX 76457",
+      "phone": "(254) 796-4224",
+      "hours": "Mon–Tue & Thu–Fri 8:00 AM–5:00 PM; Wed 9:00 AM–5:00 PM",
+      "eligibility": "Rural Health Clinic serving northern Hamilton County; Medicaid, Medicare & self-pay",
+      "services": ["Primary Care", "Family Medicine", "Preventive Care"],
+      "lat": 31.9835,
+      "lng": -98.0339,
+      "url": "https://hamiltonhospital.org/contact/"
+    },
+    {
+      "name": "AdventHealth Family Medicine Rural Health Clinic — Lampasas",
+      "county": "Lampasas County",
+      "region": "Central Texas",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "187 PR 4060, Lampasas, TX 76550",
+      "phone": "(512) 556-3621",
+      "hours": "Mon–Fri 8:00 AM–5:00 PM; Sat 9:00 AM–12:00 PM",
+      "eligibility": "Hospital-affiliated Rural Health Clinic (AdventHealth Rollins Brook); Medicaid, Medicare & charity care",
+      "services": ["Primary Care", "Family Medicine", "Saturday Acute Care", "Chronic Care"],
+      "lat": 31.0638,
+      "lng": -98.1817,
+      "url": "https://business.lampasaschamber.org/list/member/adventhealth-family-medicine-rural-health-clinic-inc-58"
+    }
+  ]
+}

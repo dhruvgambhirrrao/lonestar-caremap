@@ -1,0 +1,131 @@
+{
+  "sprint": 37,
+  "version": "v4.3",
+  "title": "Texas Rural Maternal, Prenatal & OB-GYN Desert Deep-Dive Safety-Net Dataset",
+  "updated": "2026-12-26",
+  "benchmarks": {
+    "txMaternityCareDesertCountiesPct": 50.8,
+    "txLowModerateAccessCountiesPct": 13.0,
+    "txPretermBirthPct2024": 11.1,
+    "txUninsuredWomenChildbearingPct2023": 21.6,
+    "txInadequatePrenatalCarePct": 20.4,
+    "chronicConditionPretermRiskIncreasePct": 43,
+    "ruralTxCountiesWithoutHospitalObPct": 58,
+    "ruralMothersOver30MinPct": 28,
+    "desertTravelDistanceMultiplier": 4.5,
+    "careMapZeroHospitalDesertCounties": 19,
+    "sources": [
+      {
+        "label": "March of Dimes PeriStats Texas State Summary (2026)",
+        "url": "https://www.marchofdimes.org/peristats/state-summaries/texas?top=23&lev=1&stop=641&reg=99&sreg=48&obj=9&slev=4"
+      },
+      {
+        "label": "March of Dimes Texas Maternity Care Deserts Report",
+        "url": "https://www.marchofdimes.org/peristats/reports/texas/maternity-care-deserts?ref%3Dautonomynews.co"
+      },
+      {
+        "label": "2025 Rural Texas Maternal Health Rescue Plan (ARCHI / Texas A&M RCHI)",
+        "url": "https://architexas.org/programs/maternal-health/rural-texas-maternal-health-plan-2025.pdf"
+      },
+      {
+        "label": "UTHealth Houston Dell Center Maternity & Perinatal Care Deserts",
+        "url": "https://sph.uth.edu/research/centers/dell/webinars/docs/Maternity+and+Perinatal+Care+Deserts+091124.pdf"
+      }
+    ]
+  },
+  "zeroHospitalCountiesCovered": [
+    "Zavala County",
+    "Zapata County",
+    "Willacy County",
+    "Presidio County",
+    "Brooks County",
+    "Duval County",
+    "La Salle County",
+    "Newton County",
+    "Jeff Davis County",
+    "San Jacinto County",
+    "Hudspeth County",
+    "Foard County",
+    "Briscoe County",
+    "Kinney County",
+    "Leon County",
+    "Waller County",
+    "Donley County",
+    "Terrell County",
+    "Kent County"
+  ],
+  "records": [
+    {
+      "name": "Texas WIC (Women, Infants & Children \u2014 Prenatal Nutrition & Lactation)",
+      "category": "Prenatal Nutrition & Breastfeeding",
+      "coverage": "Statewide (all 254 TX counties)",
+      "phone": "1-800-942-3678 (Text: 1-855-960-4551)",
+      "eligibility": "Pregnant, postpartum (up to 6 mo), breastfeeding (up to 1 yr), and children <5 at <=185% FPL (unborn baby counts in household size; U.S. citizenship not required; auto-eligible with Medicaid/SNAP/TANF).",
+      "services": "Healthy food benefits, 1-on-1 nutrition counseling, free IBCLC lactation consultants, peer breastfeeding counselors, breast pumps & iron checks.",
+      "url": "https://texaswic.org/apply"
+    },
+    {
+      "name": "National Maternal Mental Health Hotline (HRSA MCHB)",
+      "category": "24/7 Perinatal Mental Health",
+      "coverage": "Statewide 24/7 (Call, Text & Chat)",
+      "phone": "1-833-TLC-MAMA (1-833-852-6262)",
+      "eligibility": "Free and confidential for any pregnant or postpartum woman, partner, or family member in Texas.",
+      "services": "24/7 licensed/trained counselors in English, Spanish, and 60+ interpreter languages for postpartum depression, anxiety, and local care referrals.",
+      "url": "https://mchb.hrsa.gov/programs-impact/national-maternal-mental-health-hotline"
+    },
+    {
+      "name": "MotherToBaby Texas TIPS (UTHealth Houston McGovern Medical School)",
+      "category": "Medication & Pregnancy Exposure Line",
+      "coverage": "Statewide Texas (Mon\u2013Fri 8 AM\u20135 PM CDT)",
+      "phone": "1-855-884-7248 (Text: 855-999-3525)",
+      "eligibility": "Free, confidential bilingual (EN/ES) counseling for pregnant/breastfeeding Texans and clinicians.",
+      "services": "Evidence-based guidance on prescription/OTC medications (including blood pressure, diabetes & insulin regimens), chronic conditions, and environmental exposures during pregnancy and lactation.",
+      "url": "https://med.uth.edu/texastips/sample-page-2/"
+    },
+    {
+      "name": "Texas Nurse-Family Partnership (Texas HHSC Family Support Services)",
+      "category": "Prenatal & Infant Home Visiting",
+      "coverage": "28 Texas Counties (14 community grantees; FY26 target 3,045 families)",
+      "phone": "2-1-1 (press 1) for local grantee referral",
+      "eligibility": "First-time, low-income pregnant mothers enrolling by 28th week of pregnancy.",
+      "services": "Free, voluntary registered-nurse home visits from pregnancy through child's 2nd birthday covering prenatal care, premature birth prevention, well-child visits & breastfeeding.",
+      "url": "https://fss.hhs.texas.gov/programs/texas-nurse-family-partnership"
+    },
+    {
+      "name": "Texas Home Visiting Program (Texas HHSC Family Support Services)",
+      "category": "Expecting & Early Childhood Home Visiting",
+      "coverage": "58 Texas Counties (36 grantees, 19 subgrantees)",
+      "phone": "2-1-1 (press 1) for local grantee referral",
+      "eligibility": "Expecting parents and caregivers of children ages 0\u20135 in participating Texas counties.",
+      "services": "Free evidence-based home visiting supporting prenatal health, maternal stress reduction, breastfeeding support, and early childhood development.",
+      "url": "https://fss.hhs.texas.gov/programs/texas-home-visiting"
+    },
+    {
+      "name": "Hear Her Texas \u2014 Urgent Maternal Warning Signs (Texas DSHS)",
+      "category": "Maternal Safety & Postpartum Warning Signs",
+      "coverage": "Statewide Texas (English & Spanish)",
+      "phone": "911 for emergencies; TitleV@dshs.texas.gov",
+      "eligibility": "All pregnant and postpartum Texans (through 12 months postpartum) and support networks.",
+      "services": "Bilingual urgent maternal warning signs guide (severe headache, vision changes, high blood pressure/preeclampsia, chest pain, heavy bleeding) and provider communication tools.",
+      "url": "https://www.dshs.texas.gov/maternal-child-health"
+    },
+    {
+      "name": "Texas DSHS Resources for Moms & Moms-to-Be (Title V & Milk Banks)",
+      "category": "Statewide Maternal & Newborn Supports",
+      "coverage": "Statewide Texas",
+      "phone": "2-1-1 Texas / TitleV@dshs.texas.gov",
+      "eligibility": "Expectant and postpartum Texas families (Thriving Texas Families & Title V MCH supports).",
+      "services": "Links to HMBANA Texas donor human milk banks, Thriving Texas Families (car seats, cribs, diapers, formula, maternity clothes), and Safe Infant Sleep resources.",
+      "url": "https://www.dshs.texas.gov/maternal-child-health/healthy-texas-mothers-babies/moms-to-be/resources-moms-moms-to-be"
+    },
+    {
+      "name": "Texas HHSC Medicaid for Pregnant Women & CHIP Perinatal Enrollment Hub",
+      "category": "Prenatal & 12-Month Postpartum Coverage",
+      "coverage": "Statewide Texas (Online, Mail, Fax & In-Person)",
+      "phone": "2-1-1 (press 1) / 1-800-925-9126 (Fax: 1-877-447-2839)",
+      "eligibility": "Medicaid for Pregnant Women <=198% FPL ($2,634/mo for 1; $5,445/mo for 4; 12-mo postpartum); CHIP Perinatal <=202% FPL ($2,687/mo for 1; $5,555/mo for 4; uninsured regardless of immigration status).",
+      "services": "Form H1205 via YourTexasBenefits.com covering prenatal visits, vitamins, labor & delivery, prescriptions, and newborn coverage.",
+      "url": "https://www.hhs.texas.gov/providers/health-services-providers/chip-perinatal-providers/chip-perinatal-faqs"
+    }
+  ]
+}

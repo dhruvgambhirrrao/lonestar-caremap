@@ -1,0 +1,75 @@
+{
+  "dataset_id": "tx_disaster_ckm_continuity_sprint39",
+  "sprint": "Sprint 39 (v4.5 \u2014 Phase 11 Launch)",
+  "title": "Texas Rural Disaster Preparedness, STEAR Registry & CKM Chronic-Care Continuity Layer",
+  "last_verified": "2026-12-26",
+  "scope": "Statewide Texas rural & uninsured disaster continuity lifelines for medically fragile, dialysis (ESRD), insulin-dependent diabetes, and electric-dependent CKM patients during hurricanes, winter freezes, and grid outages.",
+  "records": [
+    {
+      "id": "tx-stear-tdem",
+      "name": "State of Texas Emergency Assistance Registry (STEAR \u2014 TDEM)",
+      "category": "Emergency Registry & Evacuation Assistance",
+      "phone": "2-1-1 (Video Relay: 877-541-7905; STEAR Desk: 512-424-2208 / 512-913-2353)",
+      "email": "stear@tdem.texas.gov",
+      "url": "https://www.tdem.texas.gov/response/state-of-texas-emergency-assistance-registry",
+      "secondary_url": "https://stear.texas.gov/",
+      "bilingual": true,
+      "eligibility": "Free, confidential statewide registry for Texans with disabilities, medically fragile individuals, and people with access/functional needs (limited mobility, communication barriers, medical assistance, evacuation transportation, or personal care assistance).",
+      "key_disclosure": "Registration is free and confidential, but does not guarantee a specific emergency service; available assistance varies by local jurisdiction."
+    },
+    {
+      "id": "tx-esrd-network-14-teec",
+      "name": "ESRD Network 14 (Texas) & Texas ESRD Emergency Coalition (TEEC)",
+      "category": "Emergency Dialysis Continuity",
+      "phone": "Patient Toll-Free: 1-877-886-4435 | TEEC Emergency Hotline: 1-866-407-3773 (press 2 for Spanish) | Providers: 972-503-3215",
+      "email": "nw14info@allianthealth.org",
+      "url": "https://quality.allianthealth.org/topic/esrd-nw14/",
+      "secondary_url": "https://www.cms.gov/about-cms/contact/directory/esrd-network-texas-network-14/1552111",
+      "bilingual": true,
+      "eligibility": "Texas end-stage renal disease (ESRD) hemodialysis and peritoneal dialysis patients needing emergency clinic rerouting, disaster coordination, or bilingual support (Dallas HQ: 4099 McEwen Rd., Ste. 820, Dallas, TX 75244).",
+      "key_disclosure": "Use TEEC hotline (1-866-407-3773) if your home dialysis clinic closes during a hurricane, flood, or power outage."
+    },
+    {
+      "id": "kcer-nkf-cares-dialysis",
+      "name": "KCER Emergency Dialysis Hotline & NKF Cares Patient Helpline",
+      "category": "National & Disaster Dialysis Backup",
+      "phone": "KCER Emergency Dialysis: 1-866-901-3773 | NKF Cares: 1-855-653-2273 (Mon-Fri 9 AM-5 PM ET)",
+      "email": "nkfcares@kidney.org",
+      "url": "https://www.kidney.org/kidney-health/emergency-resources",
+      "bilingual": true,
+      "eligibility": "Kidney Community Emergency Response (KCER) assists hurricane- or disaster-affected dialysis patients who cannot reach their usual clinic; NKF Cares provides kidney patient guidance.",
+      "key_disclosure": "Keep your dialysis prescription, dry weight, hepatitis status, and recent lab summary in a waterproof pouch for emergency placement."
+    },
+    {
+      "id": "tx-puct-critical-care-utility",
+      "name": "Texas PUCT Critical Care & Chronic Condition Electric Utility Designation",
+      "category": "Power-Outage Medical Device Protection",
+      "phone": "CenterPoint: 713-945-6353 | Oncor: 888-313-6862 | AEP Texas: 877-547-5513 | TNMP: 800-738-5579 | LP&L: 806-775-2524 | Nueces Electric: 800-632-9288",
+      "url": "https://www.puc.texas.gov/consumer-help/electricity/medical-condition/",
+      "secondary_url": "https://ftp.puc.texas.gov/public/puct-info/industry/electric/forms/critical/ccform.pdf",
+      "bilingual": true,
+      "eligibility": "Residential customers whose physician completes and submits the PUCT-approved Critical Care / Chronic Condition form (English & Spanish) directly to their electric transmission/distribution utility.",
+      "key_disclosure": "Provides advance notice of planned interruptions/suspensions and certain disconnection protections, but does NOT guarantee uninterrupted power or waive electric bills\u2014maintain a backup power plan."
+    },
+    {
+      "id": "fda-emergency-insulin-storage",
+      "name": "FDA Emergency Insulin Storage & Product Switching Guidance",
+      "category": "Insulin Cold-Chain & Power Outage Safety",
+      "phone": "Lilly: 1-800-545-5979 | Novo Nordisk: 1-800-727-6500 | Sanofi: 1-800-633-1610",
+      "url": "https://www.fda.gov/drugs/emergency-preparedness-drugs/information-regarding-insulin-storage-and-switching-between-products-emergency",
+      "bilingual": false,
+      "eligibility": "All insulin-dependent diabetes patients facing refrigeration loss or disaster supply disruption.",
+      "key_disclosure": "Keep insulin cool and away from direct heat/sunlight; never freeze (discard frozen insulin; discard insulin-pump insulin exposed above 98.6 F). In an emergency without refrigeration, insulin exposed above 86 F may be used temporarily while monitoring blood sugar closely, then replaced once properly stored insulin is available."
+    },
+    {
+      "id": "cdc-storm-diabetes-assistance",
+      "name": "CDC Managing Insulin in an Emergency & Storm Diabetes Assistance Lines",
+      "category": "Storm Diabetes Supply & Clinical Hotlines",
+      "phone": "Patients: 1-800-DIABETES (1-800-342-2382, Mon-Fri 9 AM-7 PM ET) | Providers: 1-314-INSULIN (314-467-8546, Mon-Fri 9 AM-6 PM ET)",
+      "url": "https://www.cdc.gov/diabetes/articles/managing-insulin-in-emergency.html",
+      "bilingual": false,
+      "eligibility": "Storm-affected people with diabetes needing emergency guidance or assistance, and healthcare providers requesting emergency diabetes supplies.",
+      "key_disclosure": "Follow CDC/FDA insulin temperature safety rules during prolonged outages and contact 1-800-DIABETES for storm-impacted patient support."
+    }
+  ]
+}

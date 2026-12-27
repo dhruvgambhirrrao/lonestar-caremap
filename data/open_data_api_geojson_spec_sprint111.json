@@ -1,0 +1,56 @@
+{
+  "dataset_id": "open_data_api_geojson_spec_sprint111",
+  "sprint": 111,
+  "release_candidate": "v12.0-rc11",
+  "generated_date": "2026-12-27",
+  "title": "LoneStar CareMap v12.0 Open-Data Static API & RFC 7946 GeoJSON Release Specification",
+  "geospatial_standard": {
+    "rfc": "IETF RFC 7946 (August 2016)",
+    "coordinate_reference_system": "WGS 84 / CRS84 ([longitude, latitude]) — legacy 'crs' member omitted per RFC 7946",
+    "polygon_winding": "Counter-clockwise exterior rings, clockwise interior holes",
+    "coordinate_precision_decimals": 6,
+    "texas_state_fips_prefix": "48",
+    "source_urls": [
+      "https://geojson.org/",
+      "https://gdal.org/en/stable/development/rfc/rfc65_rfc7946_geojson.html"
+    ]
+  },
+  "static_endpoints": [
+    {
+      "path": "/api/v12/tx_counties_254.geojson",
+      "geometry_type": "MultiPolygon / Polygon FeatureCollection",
+      "key_properties": ["fips", "county_name", "region", "zero_hospital_desert", "verified_clinic_count", "uninsured_rate_pct", "cdc_places_updated"]
+    },
+    {
+      "path": "/api/v12/tx_clinics_400.geojson",
+      "geometry_type": "Point FeatureCollection",
+      "key_properties": ["clinic_id", "name", "clinic_type", "county_fips", "address", "phone", "sliding_fee_available", "official_url", "last_verified"]
+    },
+    {
+      "path": "/api/v12/overlays/{layer_slug}.json",
+      "layer_slugs": [
+        "maternal_ob_deserts",
+        "lmha_988_crisis",
+        "esrd_khc_cihcp_adrc",
+        "sb827_insulin_340b",
+        "tx_bead_telehealth",
+        "charity_care_501r_ch311",
+        "dental_hpsas",
+        "ambulance_nsa_sb2476",
+        "va_community_care_tvc",
+        "border_colonia_fqhcs",
+        "cancer_screening_bccs_cprit",
+        "pediatric_chip_perinatal_thsteps",
+        "pharmacy_desert_telepharmacy",
+        "senior_ltc_aaa_starplus_pace",
+        "disaster_stear_esrd_net14"
+      ]
+    }
+  ],
+  "developer_guarantees": {
+    "authentication_required": false,
+    "pii_contained": false,
+    "gzip_shard_budget_kb": 150,
+    "cors_enabled_static_host": true
+  }
+}

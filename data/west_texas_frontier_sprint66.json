@@ -1,0 +1,58 @@
+{
+  "metadata": {
+    "sprint": 66,
+    "version": "v9.3",
+    "title": "Trans-Pecos & Far West Texas Frontier (200+ Texas Counties Milestone)",
+    "status": "Commit-Ready Staged JSON",
+    "new_clinics_count": 3,
+    "new_counties": [
+      "Crockett County",
+      "Hudspeth County",
+      "Terrell County"
+    ]
+  },
+  "clinics": [
+    {
+      "name": "Family Health Center of Ozona (Crockett County)",
+      "county": "Crockett County",
+      "region": "West Texas",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "102 Ave. H, Ozona, TX 76943",
+      "phone": "(325) 392-3788",
+      "hours": "Mon–Fri (call (325) 392-3788 for appointment schedule)",
+      "eligibility": "County-supported primary care clinic serving Ozona & Crockett County",
+      "services": ["Primary Care", "Family Medicine", "Preventive Care", "Chronic Care"],
+      "lat": 30.7088,
+      "lng": -101.2015,
+      "url": "https://www.co.crockett.tx.us/page/HealthCenter"
+    },
+    {
+      "name": "Sierra Blanca Family Health Center (Project Vida)",
+      "county": "Hudspeth County",
+      "region": "West Texas",
+      "type": "FQHC",
+      "address": "500 E. Walling St., Sierra Blanca, TX 79851",
+      "phone": "(915) 533-7057",
+      "hours": "Mon–Fri (call (915) 533-7057 for clinic schedule)",
+      "eligibility": "Tax-exempt FQHC / community health center providing sliding-fee primary care, prenatal & dental services in Hudspeth County",
+      "services": ["Primary Care", "Prenatal Care", "Dental", "Behavioral Health", "Preventive Checkups"],
+      "lat": 31.1743,
+      "lng": -105.3575,
+      "url": "https://www.healthcenterclinics.org/center/sierra-blanca-family-health-center/"
+    },
+    {
+      "name": "Terrell County Clinic — Sanderson",
+      "county": "Terrell County",
+      "region": "West Texas",
+      "type": "Rural Health Clinic (RHC)",
+      "address": "105 E. Hackberry St. (County Clinic Contact), Sanderson, TX 79848",
+      "phone": "(432) 345-2421",
+      "hours": "Call county clinic line (432) 345-2421 for visiting provider schedule",
+      "eligibility": "County-operated frontier primary care access point serving Sanderson & Terrell County",
+      "services": ["Primary Care", "Rural Outreach", "Preventive Care"],
+      "lat": 30.1424,
+      "lng": -102.3932,
+      "url": "https://www.co.terrell.tx.us/page/terrell.County.Clinic"
+    }
+  ]
+}

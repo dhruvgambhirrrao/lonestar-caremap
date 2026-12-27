@@ -1,0 +1,70 @@
+{
+  "dataset_id": "texas_hhsc_osar_sud_directory_sprint115",
+  "sprint": 115,
+  "release_candidate": "v13.0-rc3",
+  "generated_date": "2026-12-27",
+  "title": "Texas Rural Substance Use Disorder (SUD) & HHSC OSAR Regional Screening & Referral Directory",
+  "statewide_access": {
+    "description": "Free, confidential 24/7 substance use outreach, screening, assessment, and referral (OSAR) statewide.",
+    "statewide_referral": "2-1-1 Texas or 877-541-7905",
+    "source_url": "https://www.hhs.texas.gov/services/mental-health-substance-use/mental-health-substance-use-resources/outreach-screening-assessment-referral"
+  },
+  "verified_regional_hubs": [
+    {
+      "region": "Region 1 (Panhandle & South Plains)",
+      "provider": "StarCare Specialty Health System",
+      "city": "Lubbock, TX",
+      "osar_phone": "806-740-1421 / 844-472-8810",
+      "crisis_phone": "806-740-1414 / 800-687-7581",
+      "url": "https://www.starcarelubbock.org"
+    },
+    {
+      "region": "Region 2 (Northwest Texas / Big Country)",
+      "provider": "Abilene Recovery Council & Helen Farabee Centers",
+      "city": "Abilene & Wichita Falls, TX",
+      "osar_phone": "325-673-2242 ext. 100 (Abilene) / 940-224-6200 (Wichita Falls)",
+      "crisis_phone": "800-621-8504",
+      "url": "https://abirecovery.org/outreach-screening-assessment-and-referral/"
+    },
+    {
+      "region": "Region 3 (North Texas — West / Rural Ring)",
+      "provider": "Recovery Resource Council / MHMR Tarrant",
+      "city": "Fort Worth, TX",
+      "osar_phone": "817-332-6329",
+      "crisis_phone": "800-866-2465",
+      "url": "https://recoverycouncil.org/"
+    },
+    {
+      "region": "Region 3 (North Texas — Dallas / East Ring)",
+      "provider": "North Texas Behavioral Health Authority (NTBHA)",
+      "city": "Dallas, TX",
+      "osar_phone": "844-275-0600",
+      "crisis_phone": "866-260-8000",
+      "url": "https://ntbha.org"
+    },
+    {
+      "region": "Region 5 (Deep East Texas)",
+      "provider": "Burke",
+      "city": "Lufkin, TX",
+      "osar_phone": "866-242-4556 / 936-634-5010",
+      "crisis_phone": "800-392-8343",
+      "url": "https://myburke.org/services/substance-use-services/"
+    },
+    {
+      "region": "Region 6 (Gulf Coast & Rural Ring)",
+      "provider": "The Harris Center for Mental Health and IDD",
+      "city": "Houston, TX",
+      "osar_phone": "713-970-4400 (Option 6) / 866-970-4770",
+      "crisis_phone": "713-970-7000",
+      "url": "https://www.theharriscenter.org"
+    },
+    {
+      "region": "Region 11 (Rio Grande Valley / South Texas)",
+      "provider": "Tropical Texas Behavioral Health",
+      "city": "Edinburg, TX",
+      "osar_phone": "800-813-1233",
+      "crisis_phone": "877-289-7199",
+      "url": "https://www.ttbh.org/mental-health-services/osar-1"
+    }
+  ]
+}

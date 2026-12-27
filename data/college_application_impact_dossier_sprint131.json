@@ -1,0 +1,19 @@
+{
+  "dataset_id": "college_application_impact_dossier_sprint131",
+  "sprint": 131,
+  "release_candidate": "v14.0-rc9",
+  "generated_date": "2026-12-27",
+  "title": "LoneStar CareMap — Verified Impact Metrics Dossier (v14.0.0 GA — 60 Staged Modules)",
+  "headline_metrics": {
+    "texas_county_coverage": "254 / 254 Texas counties (100.0% statewide)",
+    "verified_safety_net_clinics": 400,
+    "verified_zero_hospital_deserts": 52,
+    "specialty_policy_and_sdoh_layers": 26,
+    "staged_json_modules_in_data": 60,
+    "committed_git_baseline": "v8.0.0 GA (commit 9f17ae1; 290 clinics / 157 counties / 13/13 E2E DOM tests PASS)",
+    "multistate_replication_footprint": "4 neighboring states (OK, NM, LA, AR — 249 additional jurisdictions; 503 total 5-state region)",
+    "accessibility_and_privacy": "WCAG 2.2 AA mobile-first, 3G offline PWA caching spec, zero-PII client-side eligibility screener",
+    "academic_readiness": "EQUATOR RECORD / medRxiv preprint readiness kit + 250-word structured abstract + review-ready partner drafts (TTUHSC, UNTHSC, TORCH)"
+  },
+  "concise_activity_description_150_chars": "Built open-source 254-county TX healthcare desert navigator (400 clinics, 52 deserts, 26 safety-net layers, WCAG 2.2 AA offline PWA, zero-PII screener)."
+}
